@@ -1,0 +1,11 @@
+city_state,City,State,Region,orders,customers,line_items,total_sales,total_profit,profit_margin_pct,avg_order_value,total_quantity,avg_discount_pct,loss_making_rows
+"New York City, New York",New York City,New York,East,450,355,915,256368.16,62036.98,24.2,569.71,3417,5.62,40
+"Los Angeles, California",Los Angeles,California,West,384,304,747,175851.34,30440.76,17.31,457.95,2879,7.43,37
+"Seattle, Washington",Seattle,Washington,West,212,188,428,119540.74,29156.1,24.39,563.87,1590,6.5,16
+"San Francisco, California",San Francisco,California,West,265,232,510,112669.09,17507.39,15.54,425.17,1935,6.67,24
+"Detroit, Michigan",Detroit,Michigan,Central,53,50,115,42446.94,13181.79,31.05,800.89,441,0.7,0
+"Lafayette, Indiana",Lafayette,Indiana,Central,7,7,12,19630.45,8976.1,45.73,2804.35,43,0.0,0
+"Newark, Delaware",Newark,Delaware,East,29,28,60,20448.05,8086.17,39.54,705.11,225,0.0,0
+"Atlanta, Georgia",Atlanta,Georgia,South,17,17,39,17197.84,6993.66,40.67,1011.64,156,0.0,0
+"Minneapolis, Minnesota",Minneapolis,Minnesota,Central,13,13,23,16870.54,6824.58,40.45,1297.73,80,0.0,0
+"San Diego, California",San Diego,California,West,88,86,170,47521.03,6377.2,13.42,540.01,670,8.0,12

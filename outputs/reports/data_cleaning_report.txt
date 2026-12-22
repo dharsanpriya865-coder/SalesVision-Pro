@@ -1,0 +1,48 @@
+SALESVISION PRO - PHASE 4 DATA CLEANING REPORT
+============================================================
+Original row count            : 9,994
+Removed row count             : 1
+Retained row count            : 9,993
+Modified unique rows (kept)   : 712
+Flagged unique rows (kept)    : 14
+Total audit log entries       : 737
+Output columns                : 21
+
+FINANCIAL RECONCILIATION
+------------------------------------------------------------
+Total Sales before cleaning   : $2,297,200.8603
+Total Sales after cleaning    : $2,296,919.4883
+Total Profit before cleaning  : $286,397.0217
+Total Profit after cleaning   : $286,409.0805
+
+REMOVED RECORD BREAKDOWN
+------------------------------------------------------------
+Exact duplicate transactions  : 1
+Invalid/unparseable dates     : 0
+Invalid numerical records     : 0
+Missing critical key fields   : 0
+
+MODIFICATIONS APPLIED
+------------------------------------------------------------
+Postal Codes zero-padded (5d) : 449
+Missing optional text imputed : 0
+Text normalization by column  : {'Product Name': 273}
+Date columns converted        : Order Date, Ship Date -> datetime64
+
+NEGATIVE PROFIT POLICY
+------------------------------------------------------------
+Negative profit rows preserved: 1,870
+Zero profit rows preserved    : 65
+Reason: Negative profit values represent genuine loss-making sales
+        (often linked to heavy discounts), not corrupt records.
+
+REMAINING SOURCE DATA QUALITY ISSUES (DOCUMENTED, NOT ALTERED)
+------------------------------------------------------------
+Retained split (Order ID, Product ID) pairs: 7 pairs (14 rows)
+Product IDs mapped to >1 Product Name      : 32
+Product Names mapped to >1 Product ID      : 16
+Customer IDs mapped to >1 Customer Name    : 0
+Order IDs with >1 Customer ID              : 0
+Order IDs with >1 Order Date               : 0
+Order IDs with >1 City                     : 0
+Single-country dataset (United States)     : True

@@ -1,0 +1,12 @@
+metric,value,notes
+row_count,9994,Total loaded records
+column_count,21,Total columns
+total_missing_values,0,Sum of nulls across all columns
+duplicate_rows_all_columns,0,Exact duplicates including Row ID
+duplicate_rows_excluding_row_id,1,Exact duplicate transactions across business columns
+duplicate_order_product_pairs,8,"Repeated (Order ID, Product ID) combinations"
+invalid_ship_before_order_count,0,Rows where Ship Date < Order Date
+whitespace_affected_cells,16,{'Product Name': 16}
+postal_codes_shorter_than_5_digits,449,East Coast ZIP codes losing leading zeros when parsed as int
+memory_usage_bytes,3502251,3.34 MiB (deep=True)
+negative_profit_rows,1871,Valid loss-making transactions (must be preserved)

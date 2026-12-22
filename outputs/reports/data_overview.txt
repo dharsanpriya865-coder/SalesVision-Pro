@@ -1,0 +1,63 @@
+SALESVISION PRO - PHASE 3 DATA OVERVIEW REPORT
+============================================================
+Source File            : data/raw/Sample_Superstore.csv
+Encoding               : cp1252
+Dimensions             : 9,994 rows x 21 columns
+Memory Usage           : 3,502,251 bytes (3.3400 MiB)
+Total Missing Values   : 0
+Duplicates (all cols)  : 0
+Duplicates (excl RowID): 1
+Dup (Order, Product)   : 8
+
+NUMERICAL COLUMNS
+------------------------------------------------------------
+Row ID, Postal Code, Sales, Quantity, Discount, Profit
+
+CATEGORICAL COLUMNS
+------------------------------------------------------------
+Order ID, Order Date, Ship Date, Ship Mode, Customer ID, Customer Name, Segment, Country, City, State, Region, Product ID, Category, Sub-Category, Product Name
+
+DATE RANGES
+------------------------------------------------------------
+Order Date: 2014-01-03 to 2017-12-30 (unparseable: 0)
+Ship Date: 2014-01-07 to 2018-01-05 (unparseable: 0)
+Rows with Ship Date < Order Date: 0
+
+COLUMN DATA TYPES & UNIQUE VALUES
+------------------------------------------------------------
+- Row ID          | dtype=int64    | missing=0    | unique=9994
+- Order ID        | dtype=str      | missing=0    | unique=5009
+- Order Date      | dtype=str      | missing=0    | unique=1237
+- Ship Date       | dtype=str      | missing=0    | unique=1334
+- Ship Mode       | dtype=str      | missing=0    | unique=4
+- Customer ID     | dtype=str      | missing=0    | unique=793
+- Customer Name   | dtype=str      | missing=0    | unique=793
+- Segment         | dtype=str      | missing=0    | unique=3
+- Country         | dtype=str      | missing=0    | unique=1
+- City            | dtype=str      | missing=0    | unique=531
+- State           | dtype=str      | missing=0    | unique=49
+- Postal Code     | dtype=int64    | missing=0    | unique=631
+- Region          | dtype=str      | missing=0    | unique=4
+- Product ID      | dtype=str      | missing=0    | unique=1862
+- Category        | dtype=str      | missing=0    | unique=3
+- Sub-Category    | dtype=str      | missing=0    | unique=17
+- Product Name    | dtype=str      | missing=0    | unique=1850
+- Sales           | dtype=float64  | missing=0    | unique=5825
+- Quantity        | dtype=int64    | missing=0    | unique=14
+- Discount        | dtype=float64  | missing=0    | unique=12
+- Profit          | dtype=float64  | missing=0    | unique=7287
+
+DATA QUALITY FLAGS DETECTED
+------------------------------------------------------------
+Leading/trailing whitespace issues: {'Product Name': 16}
+Postal codes shorter than 5 digits: 449
+
+STATISTICAL SUMMARY (NUMERICAL)
+------------------------------------------------------------
+     column  count         mean          std       min         25%        50%       75%       max  missing_count  negative_count  zero_count
+     Row ID 9994.0  4997.500000  2885.163629     1.000  2499.25000  4997.5000  7495.750  9994.000              0               0           0
+Postal Code 9994.0 55190.379428 32063.693350  1040.000 23223.00000 56430.5000 90008.000 99301.000              0               0           0
+      Sales 9994.0   229.858001   623.245101     0.444    17.28000    54.4900   209.940 22638.480              0               0           0
+   Quantity 9994.0     3.789574     2.225110     1.000     2.00000     3.0000     5.000    14.000              0               0           0
+   Discount 9994.0     0.156203     0.206452     0.000     0.00000     0.2000     0.200     0.800              0               0        4798
+     Profit 9994.0    28.656896   234.260108 -6599.978     1.72875     8.6665    29.364  8399.976              0            1871          65

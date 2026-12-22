@@ -1,0 +1,5 @@
+column,total_records,q1,q3,iqr,iqr_lower_fence,iqr_upper_fence,iqr_low_outliers,iqr_high_outliers,iqr_total_outliers,iqr_outlier_pct,zscore_outliers_abs_gt_3,zscore_outlier_pct
+Sales,9993,17.28,209.94,192.66,-271.71,498.93,0,1167,1167,11.68,127,1.27
+Profit,9993,1.731,29.364,27.633,-39.7185,70.8135,604,1277,1881,18.82,107,1.07
+Quantity,9993,2.0,5.0,3.0,-2.5,9.5,0,170,170,1.7,113,1.13
+Discount,9993,0.0,0.2,0.2,-0.3,0.5,0,856,856,8.57,300,3.0

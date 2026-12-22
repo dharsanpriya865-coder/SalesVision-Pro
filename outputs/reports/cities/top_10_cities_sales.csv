@@ -1,0 +1,11 @@
+city_state,City,State,Region,orders,customers,line_items,total_sales,total_profit,profit_margin_pct,avg_order_value,total_quantity,avg_discount_pct,loss_making_rows
+"New York City, New York",New York City,New York,East,450,355,915,256368.16,62036.98,24.2,569.71,3417,5.62,40
+"Los Angeles, California",Los Angeles,California,West,384,304,747,175851.34,30440.76,17.31,457.95,2879,7.43,37
+"Seattle, Washington",Seattle,Washington,West,212,188,428,119540.74,29156.1,24.39,563.87,1590,6.5,16
+"San Francisco, California",San Francisco,California,West,265,232,510,112669.09,17507.39,15.54,425.17,1935,6.67,24
+"Philadelphia, Pennsylvania",Philadelphia,Pennsylvania,East,265,239,537,109077.01,-13837.77,-12.69,411.61,1981,32.68,250
+"Houston, Texas",Houston,Texas,Central,188,172,377,64504.76,-10153.55,-15.74,343.11,1466,37.97,185
+"Chicago, Illinois",Chicago,Illinois,Central,171,155,314,48539.54,-6654.57,-13.71,283.86,1132,38.38,155
+"San Diego, California",San Diego,California,West,88,86,170,47521.03,6377.2,13.42,540.01,670,8.0,12
+"Detroit, Michigan",Detroit,Michigan,Central,53,50,115,42446.94,13181.79,31.05,800.89,441,0.7,0
+"Jacksonville, Florida",Jacksonville,Florida,South,38,38,75,39133.33,-2445.66,-6.25,1029.82,248,28.47,26

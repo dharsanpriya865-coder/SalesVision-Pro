@@ -1,0 +1,5 @@
+Region,orders,line_items,customers,total_sales,total_profit,total_quantity,avg_discount_pct,profit_margin_pct,avg_order_value
+West,1611,3203,686,725457.82,108418.45,12266,10.93,14.94,450.32
+East,1401,2847,674,678499.87,91534.84,10616,14.53,13.49,484.3
+Central,1175,2323,629,501239.89,39706.36,8780,24.04,7.92,426.59
+South,822,1620,512,391721.9,46749.43,6209,14.73,11.93,476.55

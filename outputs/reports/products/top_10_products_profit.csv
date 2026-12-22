@@ -1,0 +1,11 @@
+Product ID,Product Name,Category,Sub-Category,orders,line_items,total_sales,total_profit,total_quantity,avg_discount_pct,max_discount_pct,loss_making_rows,profit_margin_pct,avg_selling_price
+TEC-CO-10004722,Canon imageCLASS 2200 Advanced Copier,Technology,Copiers,5,5,61599.824,25199.928,20,12.0,40.0,0,40.91,3079.99
+OFF-BI-10003527,Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind,Office Supplies,Binders,10,10,27453.384,7753.039,31,24.0,80.0,2,28.24,885.59
+TEC-CO-10001449,Hewlett Packard LaserJet 3310 Copier,Technology,Copiers,8,8,18839.686,6983.8836,38,20.0,40.0,0,37.07,495.78
+TEC-CO-10003763,Canon PC1060 Personal Laser Copier,Technology,Copiers,4,4,11619.834,4570.9347,19,15.0,20.0,0,39.34,611.57
+TEC-MA-10001127,"HP Designjet T520 Inkjet Large Format Printer - 24"" Color",Technology,Machines,3,3,18374.895,4094.9766,12,16.67,50.0,1,22.29,1531.24
+TEC-MA-10003979,Ativa V4110MDD Micro-Cut Shredder,Technology,Machines,2,2,7699.89,3772.9461,11,0.0,0.0,0,49.0,699.99
+TEC-MA-10001047,"3D Systems Cube Printer, 2nd Generation, Magenta",Technology,Machines,2,2,14299.89,3717.9714,11,0.0,0.0,0,26.0,1299.99
+TEC-AC-10002049,Plantronics Savi W720 Multi-Device Wireless Headset System,Technology,Accessories,7,7,9367.29,3696.282,24,5.71,20.0,0,39.46,390.3
+OFF-BI-10001120,Ibico EPK-21 Electric Binding System,Office Supplies,Binders,3,3,15875.916,3345.2823,13,33.33,80.0,1,21.07,1221.22
+TEC-MA-10000045,Zebra ZM400 Thermal Label Printer,Technology,Machines,2,2,6965.7,3343.536,6,0.0,0.0,0,48.0,1160.95

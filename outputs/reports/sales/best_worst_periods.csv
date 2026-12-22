@@ -1,0 +1,13 @@
+granularity,metric,rank_type,period,value
+year,total_sales,best,2017,733215.26
+year,total_sales,worst,2015,470532.51
+year,total_profit,best,2017,93439.27
+year,total_profit,worst,2014,49556.03
+quarter,total_sales,best,2017-Q4,280054.07
+quarter,total_sales,worst,2015-Q1,68851.74
+quarter,total_profit,best,2016-Q4,38139.86
+quarter,total_profit,worst,2014-Q1,3811.23
+month,total_sales,best,2017-11,118447.82
+month,total_sales,worst,2014-02,4519.89
+month,total_profit,best,2016-12,17885.31
+month,total_profit,worst,2015-01,-3281.01

@@ -1,0 +1,9 @@
+risk_id,category,severity,evidence_metric,financial_exposure_usd,description
+RISK-01,Pricing & Discounting,Critical,"1,392 rows with Discount >= 30%; loss rate 96.77%",-135364.0,"Transactions discounted 30% or more generated $362,488.78 in sales but -$135,364.00 in net profit."
+RISK-02,Product Portfolio,High,"3 net-negative sub-categories (Tables, Bookcases, Supplies)",-22387.14,"Loss-making sub-categories combined for -$22,387.14 in net losses despite $368,519.07 in sales."
+RISK-03,Category Mix,High,Furniture margin 2.49% on 32.29% sales share,18463.33,"Furniture drives $741,718.42 in sales with only $18,463.33 profit (17.39% avg discount)."
+RISK-04,Regional Profitability,Medium,Central margin 7.92% vs best region 14.94%,39706.36,Central trails the highest-margin region by 7.02 percentage points (avg discount 24.04%).
+RISK-05,Geographic Losses,High,"138 loss-making (City, State) pairs; top 3: Philadelphia, Pennsylvania, Houston, Texas, San Antonio, Texas",-104900.34,"Net-negative cities totaled -$104,900.34 in losses; the 5 worst cities alone accounted for -$45,094.56."
+RISK-06,Customer Retention,High,126 At Risk customers (24.23% historical sales share),556527.14,"Descriptive RFM segmentation flags 126 previously active/high-value customers with low recency representing $556,527.14 in historical sales."
+RISK-07,SKU Economics,Medium,163 products >=75th pct sales with <5% margin or loss,-61195.82,"High-revenue low-margin products contribute $655,010.07 in sales but only -$61,195.82 net profit."
+RISK-08,Data Governance,Low,32 ambiguous Product IDs; 57 homonymous city names,0.0,"Reporting without composite keys ((Product ID, Product Name) and (City, State)) risks silently merging distinct SKUs or cities."

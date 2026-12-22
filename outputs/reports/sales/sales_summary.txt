@@ -1,0 +1,63 @@
+SALESVISION PRO - PHASE 7 SALES ANALYSIS SUMMARY
+=================================================================
+Total Sales              : $2,296,919.49
+Total Profit             : $286,409.08
+Profit Margin            : 12.47%
+Unique Orders            : 5,009
+Average Order Value (AOV): $458.56
+Units Sold               : 37,871
+
+YEAR-WISE PERFORMANCE
+-----------------------------------------------------------------
+ Order Year  orders  total_sales  total_profit  profit_margin_pct  yoy_sales_growth_pct
+       2014     969    483966.13      49556.03              10.24                   NaN
+       2015    1038    470532.51      61618.60              13.10                 -2.78
+       2016    1315    609205.60      81795.17              13.43                 29.47
+       2017    1687    733215.26      93439.27              12.74                 20.36
+
+REGION PERFORMANCE
+-----------------------------------------------------------------
+ Region  orders  total_sales  total_profit  profit_margin_pct
+   West    1611    725457.82     108418.45              14.94
+   East    1401    678499.87      91534.84              13.49
+Central    1175    501239.89      39706.36               7.92
+  South     822    391721.90      46749.43              11.93
+
+SEGMENT PERFORMANCE
+-----------------------------------------------------------------
+    Segment  orders  total_sales  total_profit  profit_margin_pct
+   Consumer    2586   1161401.34     134119.21              11.55
+  Corporate    1514    706146.37      91979.13              13.03
+Home Office     909    429371.78      60310.74              14.05
+
+BEST & WORST PERIODS
+-----------------------------------------------------------------
+granularity       metric rank_type  period     value
+       year  total_sales      best    2017 733215.26
+       year  total_sales     worst    2015 470532.51
+       year total_profit      best    2017  93439.27
+       year total_profit     worst    2014  49556.03
+    quarter  total_sales      best 2017-Q4 280054.07
+    quarter  total_sales     worst 2015-Q1  68851.74
+    quarter total_profit      best 2016-Q4  38139.86
+    quarter total_profit     worst 2014-Q1   3811.23
+      month  total_sales      best 2017-11 118447.82
+      month  total_sales     worst 2014-02   4519.89
+      month total_profit      best 2016-12  17885.31
+      month total_profit     worst 2015-01  -3281.01
+
+DISCOUNT IMPACT SUMMARY
+-----------------------------------------------------------------
+ Discount  line_items  total_sales  total_profit  profit_margin_pct  loss_rate_pct
+     0.00        4798   1087908.47     320987.60              29.51           0.00
+     0.10          94     54369.35       9029.18              16.61           4.26
+     0.15          52     27558.52       1418.99               5.15          32.69
+     0.20        3657    764594.37      90337.31              11.82          13.73
+     0.30         226    102945.28     -10357.22             -10.06          91.59
+     0.32          27     14493.46      -2391.14             -16.50         100.00
+     0.40         206    116417.78     -23057.05             -19.81          87.38
+     0.45          11      5484.97      -2493.11             -45.45         100.00
+     0.50          66     58918.54     -20506.43             -34.80         100.00
+     0.60         138      6644.70      -5944.66             -89.46         100.00
+     0.70         418     40620.28     -40075.36             -98.66         100.00
+     0.80         300     16963.76     -30539.04            -180.03         100.00

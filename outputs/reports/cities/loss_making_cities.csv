@@ -1,0 +1,139 @@
+city_state,City,State,Region,orders,customers,line_items,total_sales,total_profit,profit_margin_pct,avg_order_value,total_quantity,avg_discount_pct,loss_making_rows
+"Philadelphia, Pennsylvania",Philadelphia,Pennsylvania,East,265,239,537,109077.01,-13837.77,-12.69,411.61,1981,32.68,250
+"Houston, Texas",Houston,Texas,Central,188,172,377,64504.76,-10153.55,-15.74,343.11,1466,37.97,185
+"San Antonio, Texas",San Antonio,Texas,Central,27,27,59,21843.53,-7299.05,-33.42,809.02,247,38.31,33
+"Lancaster, Ohio",Lancaster,Ohio,East,15,15,31,8202.62,-7149.62,-87.16,546.84,121,31.29,13
+"Chicago, Illinois",Chicago,Illinois,Central,171,155,314,48539.54,-6654.57,-13.71,283.86,1132,38.38,155
+"Burlington, North Carolina",Burlington,North Carolina,South,7,7,11,12681.28,-5894.53,-46.48,1811.61,46,30.91,4
+"Louisville, Colorado",Louisville,Colorado,West,12,12,24,5070.42,-3406.21,-67.18,422.53,90,33.75,8
+"Dallas, Texas",Dallas,Texas,Central,80,77,157,20131.93,-2846.53,-14.14,251.65,555,35.86,73
+"Phoenix, Arizona",Phoenix,Arizona,West,29,28,63,11000.26,-2790.88,-25.37,379.32,224,35.4,27
+"Jacksonville, Florida",Jacksonville,Florida,South,38,38,75,39133.33,-2445.66,-6.25,1029.82,248,28.47,26
+"Newark, Ohio",Newark,Ohio,East,16,16,35,8128.07,-2292.41,-28.2,508.0,137,28.0,13
+"Aurora, Illinois",Aurora,Illinois,Central,20,20,34,7572.97,-1894.72,-25.02,378.65,128,39.41,21
+"Concord, North Carolina",Concord,North Carolina,South,5,5,8,5111.84,-1788.69,-34.99,1022.37,44,22.5,1
+"Memphis, Tennessee",Memphis,Tennessee,South,14,14,30,5942.34,-1479.04,-24.89,424.45,116,28.0,12
+"Springfield, Ohio",Springfield,Ohio,East,19,19,36,5613.17,-1420.16,-25.3,295.43,137,33.89,20
+"Medina, Ohio",Medina,Ohio,East,3,3,9,2477.72,-1343.04,-54.2,825.91,38,43.33,7
+"Round Rock, Texas",Round Rock,Texas,Central,3,3,7,4854.05,-1183.43,-24.38,1618.02,23,27.43,3
+"Knoxville, Tennessee",Knoxville,Tennessee,South,10,10,24,3928.17,-1165.08,-29.66,392.82,81,25.83,8
+"Miami, Florida",Miami,Florida,South,34,34,57,8673.07,-1150.37,-13.26,255.09,215,32.72,22
+"Rockford, Illinois",Rockford,Illinois,Central,8,8,11,3166.23,-1149.51,-36.31,395.78,64,50.91,7
+"Clarksville, Tennessee",Clarksville,Tennessee,South,3,3,7,2217.73,-1055.35,-47.59,739.24,27,27.14,3
+"Bethlehem, Pennsylvania",Bethlehem,Pennsylvania,East,2,2,5,1689.63,-1003.1,-59.37,844.82,18,38.0,4
+"Colorado Springs, Colorado",Colorado Springs,Colorado,West,9,9,25,3694.01,-956.68,-25.9,410.45,110,33.2,9
+"Pueblo, Colorado",Pueblo,Colorado,West,4,4,8,1686.94,-900.97,-53.41,421.73,42,51.25,5
+"Troy, Ohio",Troy,Ohio,East,8,8,14,3180.54,-874.59,-27.5,397.57,55,42.86,10
+"Springfield, Oregon",Springfield,Oregon,West,15,15,38,5761.26,-853.31,-14.81,384.08,163,28.95,10
+"Cleveland, Ohio",Cleveland,Ohio,East,21,21,42,6346.18,-848.01,-13.36,302.2,138,30.48,21
+"Huntsville, Texas",Huntsville,Texas,Central,10,10,26,6710.62,-843.43,-12.57,671.06,121,40.85,16
+"Nashville, Tennessee",Nashville,Tennessee,South,16,16,29,6070.86,-837.49,-13.8,379.43,114,26.9,7
+"Aurora, Colorado",Aurora,Colorado,West,15,15,34,4083.51,-797.02,-19.52,272.23,130,31.18,14
+"Columbus, Ohio",Columbus,Ohio,East,55,52,119,15619.42,-717.45,-4.59,283.99,462,32.1,50
+"Columbia, Tennessee",Columbia,Tennessee,South,10,10,18,5162.77,-664.26,-12.87,516.28,69,26.67,7
+"Lorain, Ohio",Lorain,Ohio,East,5,5,9,2015.11,-632.92,-31.41,403.02,35,30.0,3
+"Mesa, Arizona",Mesa,Arizona,West,14,14,28,4037.74,-559.23,-13.85,288.41,128,32.86,13
+"Greenville, North Carolina",Greenville,North Carolina,South,5,5,9,2117.83,-548.99,-25.92,423.57,27,28.89,4
+"Marion, Ohio",Marion,Ohio,East,8,8,14,3010.99,-544.65,-18.09,376.37,41,25.0,6
+"Oswego, Illinois",Oswego,Illinois,Central,1,1,3,321.98,-536.13,-166.51,321.98,13,60.0,2
+"Waco, Texas",Waco,Texas,Central,4,4,6,606.11,-520.1,-85.81,151.53,17,52.0,4
+"Carrollton, Texas",Carrollton,Texas,Central,8,8,15,2200.65,-470.21,-21.37,275.08,50,41.33,7
+"Yuma, Arizona",Yuma,Arizona,West,4,4,4,840.86,-465.99,-55.42,210.22,22,45.0,2
+"Tyler, Texas",Tyler,Texas,Central,2,2,5,347.21,-443.71,-127.79,173.6,16,64.0,4
+"Bloomington, Illinois",Bloomington,Illinois,Central,6,6,8,963.94,-432.13,-44.83,160.66,27,36.25,4
+"Charlotte, North Carolina",Charlotte,North Carolina,South,24,24,52,13693.34,-429.78,-3.14,570.56,243,29.42,15
+"Amarillo, Texas",Amarillo,Texas,Central,7,7,10,3773.06,-387.97,-10.28,539.01,32,27.2,4
+"Plano, Texas",Plano,Texas,Central,8,8,15,3530.37,-383.06,-10.85,441.3,48,27.47,6
+"Tamarac, Florida",Tamarac,Florida,South,2,2,4,1413.51,-351.9,-24.9,706.76,15,45.0,3
+"Dublin, Ohio",Dublin,Ohio,East,5,5,13,2379.16,-351.3,-14.77,475.83,51,34.62,5
+"Skokie, Illinois",Skokie,Illinois,Central,5,5,11,568.83,-346.87,-60.98,113.77,44,47.27,7
+"Pasadena, Texas",Pasadena,Texas,Central,9,9,17,2477.46,-340.1,-13.73,275.27,59,34.12,7
+"Toledo, Ohio",Toledo,Ohio,East,15,15,32,4466.05,-340.0,-7.61,297.74,122,33.75,14
+"Lakewood, Ohio",Lakewood,Ohio,East,13,13,17,1756.32,-336.61,-19.17,135.1,76,35.29,7
+"Tampa, Florida",Tampa,Florida,South,14,14,36,5196.08,-325.24,-6.26,371.15,105,33.33,15
+"Decatur, Illinois",Decatur,Illinois,Central,9,9,22,3169.47,-311.03,-9.81,352.16,77,30.0,9
+"Wheeling, Illinois",Wheeling,Illinois,Central,2,2,3,737.14,-293.32,-39.79,368.57,9,43.33,2
+"Reading, Pennsylvania",Reading,Pennsylvania,East,4,4,5,873.71,-268.76,-30.76,218.43,16,26.0,2
+"Salem, Oregon",Salem,Oregon,West,9,9,27,1404.7,-262.33,-18.68,156.08,101,26.67,9
+"Arlington, Texas",Arlington,Texas,Central,10,10,28,5847.77,-254.39,-4.35,584.78,131,38.21,16
+"Fort Collins, Colorado",Fort Collins,Colorado,West,5,5,7,935.25,-252.69,-27.02,187.05,20,34.29,3
+"Denver, Colorado",Denver,Colorado,West,17,17,44,12198.79,-244.92,-2.01,717.58,164,27.5,13
+"Park Ridge, Illinois",Park Ridge,Illinois,Central,3,3,3,685.0,-238.45,-34.81,228.33,17,33.33,1
+"Pharr, Texas",Pharr,Texas,Central,2,2,4,1540.71,-237.55,-15.42,770.35,22,32.5,4
+"Des Plaines, Illinois",Des Plaines,Illinois,Central,2,2,6,1493.21,-236.77,-15.86,746.61,24,43.33,5
+"Allentown, Pennsylvania",Allentown,Pennsylvania,East,2,2,7,853.25,-226.45,-26.54,426.63,20,27.14,3
+"Tigard, Oregon",Tigard,Oregon,West,3,3,8,1393.78,-216.29,-15.52,464.59,26,26.25,5
+"Bryan, Texas",Bryan,Texas,Central,2,2,6,616.66,-213.71,-34.66,308.33,27,61.67,6
+"Elmhurst, Illinois",Elmhurst,Illinois,Central,2,2,4,891.63,-212.13,-23.79,445.81,14,22.5,2
+"Lakeland, Florida",Lakeland,Florida,South,6,6,22,5606.89,-188.64,-3.36,934.48,74,27.95,6
+"Akron, Ohio",Akron,Ohio,East,10,10,21,2729.99,-186.64,-6.84,273.0,65,35.71,10
+"Champaign, Illinois",Champaign,Illinois,Central,1,1,1,151.96,-182.35,-120.0,151.96,5,60.0,1
+"El Paso, Texas",El Paso,Texas,Central,10,10,19,3546.06,-179.9,-5.07,354.61,65,30.53,10
+"Hialeah, Florida",Hialeah,Florida,South,10,10,18,2338.95,-179.23,-7.66,233.89,76,28.89,4
+"Redmond, Oregon",Redmond,Oregon,West,4,4,8,1043.03,-174.45,-16.73,260.76,42,36.25,4
+"Highland Park, Illinois",Highland Park,Illinois,Central,3,3,7,2035.1,-169.94,-8.35,678.37,28,41.43,5
+"Lancaster, Pennsylvania",Lancaster,Pennsylvania,East,8,7,10,1211.4,-168.89,-13.94,151.42,35,40.0,7
+"Parker, Colorado",Parker,Colorado,West,2,2,8,1067.94,-164.19,-15.37,533.97,24,45.0,5
+"Mcallen, Texas",Mcallen,Texas,Central,4,4,19,866.72,-163.87,-18.91,216.68,54,39.47,7
+"Fort Lauderdale, Florida",Fort Lauderdale,Florida,South,12,12,15,4929.53,-161.36,-3.27,410.79,65,30.0,6
+"Naperville, Illinois",Naperville,Illinois,Central,5,5,8,1288.3,-146.53,-11.37,257.66,33,43.75,5
+"Fairfield, Ohio",Fairfield,Ohio,East,10,10,17,3077.7,-129.29,-4.2,307.77,75,32.35,7
+"Freeport, Illinois",Freeport,Illinois,Central,2,2,4,215.82,-127.45,-59.05,107.91,12,45.0,2
+"Bristol, Tennessee",Bristol,Tennessee,South,4,4,5,436.6,-126.52,-28.98,109.15,14,50.0,3
+"Mentor, Ohio",Mentor,Ohio,East,1,1,6,693.13,-123.27,-17.79,693.13,15,25.0,2
+"Greensboro, North Carolina",Greensboro,North Carolina,South,8,8,13,2406.78,-122.95,-5.11,300.85,50,36.92,7
+"College Station, Texas",College Station,Texas,Central,2,2,3,291.04,-117.62,-40.41,145.52,19,43.33,2
+"Normal, Illinois",Normal,Illinois,Central,1,1,1,366.74,-110.02,-30.0,366.74,4,30.0,1
+"York, Pennsylvania",York,Pennsylvania,East,2,2,5,817.98,-102.17,-12.49,408.99,19,42.0,4
+"Irving, Texas",Irving,Texas,Central,5,5,8,605.5,-100.51,-16.6,121.1,23,27.5,4
+"Littleton, Colorado",Littleton,Colorado,West,1,1,1,72.29,-98.8,-136.67,72.29,1,70.0,1
+"Franklin, Tennessee",Franklin,Tennessee,South,6,6,11,948.23,-92.54,-9.76,158.04,31,30.91,6
+"Buffalo Grove, Illinois",Buffalo Grove,Illinois,Central,2,2,2,831.4,-89.65,-10.78,415.7,10,35.0,1
+"Scottsdale, Arizona",Scottsdale,Arizona,West,7,7,12,1466.31,-89.49,-6.1,209.47,55,32.5,3
+"Mesquite, Texas",Mesquite,Texas,Central,3,3,5,52.15,-87.62,-168.02,17.38,14,52.0,3
+"Grand Prairie, Texas",Grand Prairie,Texas,Central,7,7,13,1012.49,-85.23,-8.42,144.64,45,36.92,7
+"Peoria, Illinois",Peoria,Illinois,Central,4,4,7,501.48,-72.76,-14.51,125.37,23,60.0,7
+"Pembroke Pines, Florida",Pembroke Pines,Florida,South,4,4,14,1714.38,-72.45,-4.23,428.59,47,32.5,7
+"Odessa, Texas",Odessa,Texas,Central,4,3,5,976.12,-69.71,-7.14,244.03,22,36.0,3
+"Danville, Illinois",Danville,Illinois,Central,1,1,1,43.37,-69.4,-160.0,43.37,7,80.0,1
+"Mansfield, Texas",Mansfield,Texas,Central,2,2,2,558.88,-66.79,-11.95,279.44,13,25.0,1
+"Tucson, Arizona",Tucson,Arizona,West,13,12,32,6313.02,-64.97,-1.03,485.62,145,30.31,14
+"San Angelo, Texas",San Angelo,Texas,Central,2,2,4,650.64,-58.55,-9.0,325.32,13,42.5,4
+"Peoria, Arizona",Peoria,Arizona,West,5,5,16,1341.35,-55.11,-4.11,268.27,57,29.37,7
+"Laredo, Texas",Laredo,Texas,Central,4,4,13,1024.34,-54.61,-5.33,256.08,37,32.31,3
+"Daytona Beach, Florida",Daytona Beach,Florida,South,2,2,4,272.33,-52.33,-19.22,136.17,10,26.25,1
+"Ontario, California",Ontario,California,West,1,1,1,283.92,-46.14,-16.25,283.92,5,20.0,1
+"Hendersonville, Tennessee",Hendersonville,Tennessee,South,2,2,5,319.54,-45.39,-14.2,159.77,22,40.0,3
+"Jackson, Tennessee",Jackson,Tennessee,South,5,5,10,2117.21,-43.96,-2.08,423.44,48,22.0,2
+"Corpus Christi, Texas",Corpus Christi,Texas,Central,3,3,8,220.54,-43.73,-19.83,73.51,33,42.5,5
+"Allen, Texas",Allen,Texas,Central,2,2,4,290.21,-39.88,-13.74,145.1,13,37.5,3
+"Carol Stream, Illinois",Carol Stream,Illinois,Central,1,1,5,1305.81,-39.87,-3.05,1305.81,18,24.0,2
+"Commerce City, Colorado",Commerce City,Colorado,West,1,1,1,146.35,-32.93,-22.5,146.35,3,20.0,1
+"La Porte, Texas",La Porte,Texas,Central,1,1,2,30.39,-32.53,-107.03,30.39,6,70.0,2
+"Garland, Texas",Garland,Texas,Central,3,3,4,67.7,-32.37,-47.82,22.57,12,45.0,2
+"League City, Texas",League City,Texas,Central,2,2,6,875.37,-31.35,-3.58,437.68,25,23.33,2
+"Frankfort, Illinois",Frankfort,Illinois,Central,2,2,2,97.63,-26.06,-26.69,48.82,10,50.0,1
+"Woodstock, Illinois",Woodstock,Illinois,Central,3,3,3,857.25,-24.89,-2.9,285.75,15,43.33,2
+"Richardson, Texas",Richardson,Texas,Central,1,1,2,1288.46,-24.49,-1.9,1288.46,12,40.0,1
+"Boca Raton, Florida",Boca Raton,Florida,South,2,2,3,63.01,-22.65,-35.94,31.5,8,36.67,1
+"Austin, Texas",Austin,Texas,Central,18,18,39,6057.98,-20.39,-0.34,336.55,131,34.36,19
+"San Marcos, Texas",San Marcos,Texas,Central,1,1,4,108.44,-19.34,-17.84,108.44,12,30.0,3
+"Frisco, Texas",Frisco,Texas,Central,2,2,2,57.5,-18.8,-32.7,28.75,10,40.0,2
+"Romeoville, Illinois",Romeoville,Illinois,Central,1,1,1,8.95,-14.77,-165.0,8.95,2,80.0,1
+"Gastonia, North Carolina",Gastonia,North Carolina,South,1,1,4,895.06,-14.74,-1.65,895.06,16,32.5,2
+"Wilson, North Carolina",Wilson,North Carolina,South,3,3,6,368.73,-14.34,-3.89,122.91,20,36.67,4
+"Cuyahoga Falls, Ohio",Cuyahoga Falls,Ohio,East,3,3,3,29.09,-12.58,-43.22,9.7,13,53.33,2
+"Sanford, Florida",Sanford,Florida,South,1,1,2,225.55,-11.83,-5.24,225.55,9,45.0,2
+"Kent, Ohio",Kent,Ohio,East,3,3,5,346.3,-11.3,-3.26,115.43,20,24.0,2
+"Deer Park, Texas",Deer Park,Texas,Central,1,1,1,6.92,-10.39,-150.0,6.92,6,80.0,1
+"Missouri City, Texas",Missouri City,Texas,Central,1,1,1,6.37,-9.56,-150.0,6.37,7,80.0,1
+"Hamilton, Ohio",Hamilton,Ohio,East,3,3,4,328.22,-9.39,-2.86,109.41,13,20.0,1
+"Tinley Park, Illinois",Tinley Park,Illinois,Central,1,1,1,22.29,-8.92,-40.0,22.29,7,60.0,1
+"Bolingbrook, Illinois",Bolingbrook,Illinois,Central,3,3,6,218.31,-4.66,-2.14,72.77,23,40.0,2
+"Mason, Ohio",Mason,Ohio,East,1,1,3,94.26,-4.24,-4.49,94.26,7,53.33,2
+"Abilene, Texas",Abilene,Texas,Central,1,1,1,1.39,-3.76,-270.0,1.39,2,80.0,1
+"Ormond Beach, Florida",Ormond Beach,Florida,South,1,1,1,2.81,-1.97,-70.0,2.81,3,70.0,1
+"Pensacola, Florida",Pensacola,Florida,South,1,1,1,2.21,-1.48,-66.67,2.21,3,70.0,1
+"Elyria, Ohio",Elyria,Ohio,East,1,1,1,1.82,-1.4,-76.67,1.82,1,70.0,1
+"Altoona, Pennsylvania",Altoona,Pennsylvania,East,1,1,2,20.45,-1.18,-5.79,20.45,9,45.0,1
+"Hickory, North Carolina",Hickory,North Carolina,South,2,2,2,40.76,-1.1,-2.69,20.38,5,45.0,1

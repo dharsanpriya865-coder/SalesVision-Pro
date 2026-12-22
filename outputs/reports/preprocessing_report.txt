@@ -1,0 +1,29 @@
+SALESVISION PRO - PHASE 5 DATA PREPROCESSING REPORT
+============================================================
+Analytical output dimensions  : 9,993 rows x 28 columns
+Total missing values          : 0
+Order years covered           : [2014, 2015, 2016, 2017]
+Engineered features added     : Order Year, Order Month, Month Number, Quarter, Day, Day of Week, Shipping Days
+Validation passed             : True
+
+SCIKIT-LEARN ML PIPELINE VALIDATION (LEAKAGE-FREE)
+------------------------------------------------------------
+Example target column         : Profit
+Train/Test split              : 80/20 (random_state=42)
+Transformed train shape       : 7,994 rows x 60 features
+Transformed test shape        : 1,999 rows x 60 features
+Scaled numerical features     : 6 (Sales, Quantity, Discount, Order Year, Month Number, Day)
+One-hot categorical features  : 54 (from 8 columns)
+Train NaN values              : False
+Test NaN values               : False
+Train numeric max |mean|      : 1.912489e-14
+Train numeric std range       : [1.000000, 1.000000]
+
+EXCLUSIONS & TARGET LEAKAGE SAFEGUARDS
+------------------------------------------------------------
+Identifiers not encoded       : Row ID, Order ID, Customer ID, Customer Name, Product ID, Product Name, Postal Code
+Constant columns dropped      : Country
+High-cardinality geo excluded : City, State
+Post-shipment excluded (ML)   : Ship Date, Shipping Days
+Pipeline fit policy           : fit_transform() on train only; transform() on test
+ColumnTransformer remainder   : 'drop' (prevents accidental target/ID inclusion)

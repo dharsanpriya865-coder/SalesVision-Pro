@@ -1,0 +1,6 @@
+model,train_months,test_months,mae_usd,rmse_usd,mean_actual_test_usd,mae_pct_of_mean
+Random Forest (Lag + Calendar),24,12,11990.81,14994.15,61101.27,19.62
+Seasonal Naive (Lag 12),24,12,15467.89,18985.7,61101.27,25.32
+Ridge Regression (Lag + Calendar),24,12,16516.78,19588.04,61101.27,27.03
+3-Month Moving Average,24,12,18787.4,25181.42,61101.27,30.75
+Naive (Last Month),24,12,24148.23,28048.46,61101.27,39.52

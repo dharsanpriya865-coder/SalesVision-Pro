@@ -1,0 +1,49 @@
+ambiguity_type,key_value,distinct_count,mapped_values
+Product ID -> multiple Product Names,FUR-BO-10002213,2,"DMI Eclipse Executive Suite Bookcases | Sauder Forest Hills Library, Woodland Oak Finish"
+Product ID -> multiple Product Names,FUR-CH-10001146,2,"Global Task Chair, Black | Global Value Mid-Back Manager's Chair, Gray"
+Product ID -> multiple Product Names,FUR-FU-10001473,2,"DAX Wood Document Frame | Eldon Executive Woodline II Desk Accessories, Mahogany"
+Product ID -> multiple Product Names,FUR-FU-10004017,2,"Executive Impressions 13"" Chairman Wall Clock | Tenex Contemporary Contur Chairmats for Low and Medium Pile Carpet, Computer, 39"" x 49"""
+Product ID -> multiple Product Names,FUR-FU-10004091,2,"Eldon 200 Class Desk Accessories, Black | Howard Miller 13"" Diameter Goldtone Round Wall Clock"
+Product ID -> multiple Product Names,FUR-FU-10004270,2,"Eldon Image Series Desk Accessories, Burgundy | Executive Impressions 13"" Clairmont Wall Clock"
+Product ID -> multiple Product Names,FUR-FU-10004848,2,"DAX Solid Wood Frames | Howard Miller 13-3/4"" Diameter Brushed Chrome Round Wall Clock"
+Product ID -> multiple Product Names,FUR-FU-10004864,2,"Eldon 500 Class Desk Accessories | Howard Miller 14-1/2"" Diameter Chrome Round Wall Clock"
+Product ID -> multiple Product Names,OFF-AP-10000576,2,"Belkin 325VA UPS Surge Protector, 6' | Belkin 7 Outlet SurgeMaster II"
+Product ID -> multiple Product Names,OFF-AR-10001149,2,"Avery Hi-Liter Comfort Grip Fluorescent Highlighter, Yellow Ink | Sanford Colorific Colored Pencils, 12/Box"
+Product ID -> multiple Product Names,OFF-BI-10002026,2,Avery Arch Ring Binders | Ibico Recycled Linen-Style Covers
+Product ID -> multiple Product Names,OFF-BI-10004632,2,GBC Binding covers | Ibico Hi-Tech Manual Binding System
+Product ID -> multiple Product Names,OFF-BI-10004654,2,Avery Binding System Hidden Tab Executive Style Index Sets | VariCap6 Expandable Binder
+Product ID -> multiple Product Names,OFF-PA-10000357,2,"White Dual Perf Computer Printout Paper, 2700 Sheets, 1 Part, Heavyweight, 20 lbs., 14 7/8 x 11 | Xerox 1888"
+Product ID -> multiple Product Names,OFF-PA-10000477,2,Xerox 1952 | Xerox 22
+Product ID -> multiple Product Names,OFF-PA-10000659,2,"Adams Phone Message Book, Professional, 400 Message Capacity, 5 3/6” x 11” | TOPS Carbonless Receipt Book, Four 2-3/4 x 7-1/4 Money Receipts per Page"
+Product ID -> multiple Product Names,OFF-PA-10001166,2,Xerox 1932 | Xerox 2
+Product ID -> multiple Product Names,OFF-PA-10001970,2,Xerox 1881 | Xerox 1908
+Product ID -> multiple Product Names,OFF-PA-10002195,2,"RSVP Cards & Envelopes, Blank White, 8-1/2"" X 11"", 24 Cards/25 Envelopes/Set | Xerox 1966"
+Product ID -> multiple Product Names,OFF-PA-10002377,2,"Adams Telephone Message Book W/Dividers/Space For Phone Numbers, 5 1/4""X8 1/2"", 200/Messages | Xerox 1916"
+Product ID -> multiple Product Names,OFF-PA-10003022,2,Standard Line “While You Were Out” Hardbound Telephone Message Book | Xerox 1992
+Product ID -> multiple Product Names,OFF-ST-10001228,2,"Fellowes Personal Hanging Folder Files, Navy | Personal File Boxes with Fold-Down Carry Handle"
+Product ID -> multiple Product Names,OFF-ST-10004950,2,"Acco Perma 3000 Stacking Storage Drawers | Tenex Personal Filing Tote With Secure Closure Lid, Black/Frost"
+Product ID -> multiple Product Names,TEC-AC-10002049,2,Logitech G19 Programmable Gaming Keyboard | Plantronics Savi W720 Multi-Device Wireless Headset System
+Product ID -> multiple Product Names,TEC-AC-10002550,2,"Maxell 4.7GB DVD-RW 3/Pack | Memorex 25GB 6X Branded Blu-Ray Recordable Disc, 30/Pack"
+Product ID -> multiple Product Names,TEC-AC-10003832,2,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive | Logitech P710e Mobile Speakerphone
+Product ID -> multiple Product Names,TEC-MA-10001148,2,Okidata MB491 Multifunction Printer | Swingline SM12-08 MicroCut Jam Free Shredder
+Product ID -> multiple Product Names,TEC-PH-10001530,2,Cisco Unified IP Phone 7945G VoIP phone | Plantronics Voyager Pro Legend
+Product ID -> multiple Product Names,TEC-PH-10001795,2,ClearOne CHATAttach 160 - speaker phone | RCA H5401RE1 DECT 6.0 4-Line Cordless Handset With Caller ID/Call Waiting
+Product ID -> multiple Product Names,TEC-PH-10002200,2,Aastra 6757i CT Wireless VoIP phone | Samsung Galaxy Note 2
+Product ID -> multiple Product Names,TEC-PH-10002310,2,Panasonic KX T7731-B Digital phone | Plantronics Calisto P620-M USB Wireless Speakerphone System
+Product ID -> multiple Product Names,TEC-PH-10004531,2,AT&T CL2909 | OtterBox Commuter Series Case - iPhone 5 & 5s
+Product Name -> multiple Product IDs,Staples,10,OFF-FA-10000735 | OFF-FA-10001229 | OFF-FA-10001843 | OFF-FA-10002780 | OFF-FA-10002815 | OFF-FA-10002975 | OFF-FA-10003021 | OFF-FA-10003112 | OFF-FA-10003485 | OFF-FA-10003495
+Product Name -> multiple Product IDs,Staple envelope,9,OFF-EN-10001028 | OFF-EN-10001099 | OFF-EN-10001415 | OFF-EN-10001539 | OFF-EN-10001990 | OFF-EN-10002621 | OFF-EN-10003134 | OFF-EN-10003286 | OFF-EN-10004773
+Product Name -> multiple Product IDs,Easy-staple paper,8,OFF-PA-10000249 | OFF-PA-10000349 | OFF-PA-10000474 | OFF-PA-10000565 | OFF-PA-10001685 | OFF-PA-10002764 | OFF-PA-10003127 | OFF-PA-10004947
+Product Name -> multiple Product IDs,Staples in misc. colors,7,OFF-AR-10001166 | OFF-AR-10002280 | OFF-AR-10003087 | OFF-AR-10003631 | OFF-AR-10004062 | OFF-AR-10004707 | OFF-AR-10004790
+Product Name -> multiple Product IDs,Staple holder,3,OFF-AP-10001366 | OFF-AP-10002222 | OFF-AP-10004249
+Product Name -> multiple Product IDs,Staple remover,3,OFF-SU-10000946 | OFF-SU-10001225 | OFF-SU-10001935
+Product Name -> multiple Product IDs,"#10- 4 1/8"" x 9 1/2"" Recycled Envelopes",2,OFF-EN-10000461 | OFF-EN-10000781
+Product Name -> multiple Product IDs,Avery Non-Stick Binders,2,OFF-BI-10000829 | OFF-BI-10004140
+Product Name -> multiple Product IDs,Eldon Wave Desk Accessories,2,FUR-FU-10000023 | FUR-FU-10003981
+Product Name -> multiple Product IDs,KI Adjustable-Height Table,2,FUR-TA-10001039 | FUR-TA-10004086
+Product Name -> multiple Product IDs,Okidata C610n Printer,2,TEC-MA-10001856 | TEC-MA-10003230
+Product Name -> multiple Product IDs,"Peel & Seel Recycled Catalog Envelopes, Brown",2,OFF-EN-10002592 | OFF-EN-10003448
+Product Name -> multiple Product IDs,Prang Drawing Pencil Set,2,OFF-AR-10002766 | OFF-AR-10003251
+Product Name -> multiple Product IDs,Staple magnet,2,OFF-ST-10002562 | OFF-ST-10003221
+Product Name -> multiple Product IDs,Staple-based wall hangings,2,FUR-FU-10001940 | FUR-FU-10004351
+Product Name -> multiple Product IDs,Storex Dura Pro Binders,2,OFF-BI-10001922 | OFF-BI-10004364

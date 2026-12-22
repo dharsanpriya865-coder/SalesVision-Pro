@@ -1,0 +1,9 @@
+rfm_segment,customer_count,avg_recency_days,avg_frequency,avg_monetary,total_sales,total_profit,customer_share_pct,sales_share_pct
+Champions,92,25.87,9.66,5201.29,478518.79,61927.09,11.6,20.83
+Loyal Customers,151,52.68,8.28,2591.49,391314.9,42396.06,19.04,17.04
+Needs Attention,157,177.59,4.93,2342.7,367804.06,32697.67,19.8,16.01
+Potential Loyalists,84,27.88,5.63,4181.1,351212.81,49643.87,10.59,15.29
+At Risk (High Frequency),74,201.78,8.84,3823.08,282907.9,45843.86,9.33,12.32
+At Risk (High Value),52,297.58,5.58,5261.91,273619.24,44522.51,6.56,11.91
+Hibernating / Low Value,116,384.09,3.37,817.48,94827.43,4028.16,14.63,4.13
+Recent / Promising,67,25.18,4.28,846.48,56714.37,5349.98,8.45,2.47

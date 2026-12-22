@@ -1,0 +1,17 @@
+feature_x,feature_y,pearson_r,spearman_rho
+Sales,Sales,1.0,1.0
+Sales,Profit,0.4791,0.5187
+Sales,Quantity,0.2008,0.3276
+Sales,Discount,-0.0282,-0.0571
+Profit,Sales,0.4791,0.5187
+Profit,Profit,1.0,1.0
+Profit,Quantity,0.0662,0.2344
+Profit,Discount,-0.2195,-0.5432
+Quantity,Sales,0.2008,0.3276
+Quantity,Profit,0.0662,0.2344
+Quantity,Quantity,1.0,1.0
+Quantity,Discount,0.0087,-0.0007
+Discount,Sales,-0.0282,-0.0571
+Discount,Profit,-0.2195,-0.5432
+Discount,Quantity,0.0087,-0.0007
+Discount,Discount,1.0,1.0

@@ -1,0 +1,11 @@
+Customer ID,Customer Name,Segment,orders,line_items,first_order_date,last_order_date,total_sales,total_profit,total_quantity,avg_discount_pct,loss_making_rows,total_loss_amount,avg_order_value,profit_margin_pct,is_repeat_customer
+SM-20320,Sean Miller,Home Office,5,15,2014-03-18,2017-10-12,25043.05,-1980.74,50,24.67,5,-2076.96,5008.61,-7.91,True
+TC-20980,Tamara Chand,Corporate,5,12,2014-11-07,2016-11-26,19052.22,8981.32,42,11.67,1,-44.28,3810.44,47.14,True
+RB-19360,Raymond Buch,Consumer,6,18,2016-04-01,2017-09-25,15117.34,6976.1,71,9.44,1,-8.65,2519.56,46.15,True
+TA-21385,Tom Ashbrook,Home Office,4,10,2014-09-12,2017-10-22,14595.62,4703.79,36,8.0,1,-75.84,3648.9,32.23,True
+AB-10105,Adrian Barton,Consumer,10,20,2014-12-20,2017-11-19,14473.57,5444.81,73,24.0,7,-402.48,1447.36,37.62,True
+KL-16645,Ken Lonsdale,Consumer,12,29,2014-07-25,2017-11-13,14175.23,806.86,113,20.0,7,-545.02,1181.27,5.69,True
+SC-20095,Sanjit Chand,Consumer,9,22,2014-02-12,2017-01-15,14142.33,5757.41,87,6.36,2,-92.24,1571.37,40.71,True
+HL-15040,Hunter Lopez,Consumer,6,11,2014-01-20,2017-11-17,12873.3,5622.43,50,1.82,0,0.0,2145.55,43.68,True
+SE-20110,Sanjit Engle,Consumer,11,19,2014-04-11,2017-12-21,12209.44,2650.68,78,11.05,3,-608.32,1109.95,21.71,True
+CC-12370,Christopher Conant,Consumer,5,11,2016-05-23,2017-11-17,12129.07,2177.05,34,28.18,4,-34.21,2425.81,17.95,True

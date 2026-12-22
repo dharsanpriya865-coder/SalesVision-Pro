@@ -1,0 +1,11 @@
+Customer ID,Customer Name,Segment,orders,line_items,first_order_date,last_order_date,total_sales,total_profit,total_quantity,avg_discount_pct,loss_making_rows,total_loss_amount,avg_order_value,profit_margin_pct,is_repeat_customer
+TC-20980,Tamara Chand,Corporate,5,12,2014-11-07,2016-11-26,19052.22,8981.32,42,11.67,1,-44.28,3810.44,47.14,True
+RB-19360,Raymond Buch,Consumer,6,18,2016-04-01,2017-09-25,15117.34,6976.1,71,9.44,1,-8.65,2519.56,46.15,True
+SC-20095,Sanjit Chand,Consumer,9,22,2014-02-12,2017-01-15,14142.33,5757.41,87,6.36,2,-92.24,1571.37,40.71,True
+HL-15040,Hunter Lopez,Consumer,6,11,2014-01-20,2017-11-17,12873.3,5622.43,50,1.82,0,0.0,2145.55,43.68,True
+AB-10105,Adrian Barton,Consumer,10,20,2014-12-20,2017-11-19,14473.57,5444.81,73,24.0,7,-402.48,1447.36,37.62,True
+TA-21385,Tom Ashbrook,Home Office,4,10,2014-09-12,2017-10-22,14595.62,4703.79,36,8.0,1,-75.84,3648.9,32.23,True
+CM-12385,Christopher Martinez,Consumer,4,10,2015-03-16,2017-11-23,8954.02,3899.89,34,12.0,1,-4.04,2238.5,43.55,True
+KD-16495,Keith Dawkins,Corporate,12,28,2014-09-28,2017-09-09,8181.26,3038.63,84,8.75,2,-23.26,681.77,37.14,True
+AR-10540,Andy Reiter,Consumer,6,9,2014-11-25,2017-12-24,6608.45,2884.62,33,6.67,0,0.0,1101.41,43.65,True
+DR-12940,Daniel Raglin,Home Office,8,13,2014-03-28,2017-11-10,8350.87,2869.08,57,15.38,4,-423.59,1043.86,34.36,True

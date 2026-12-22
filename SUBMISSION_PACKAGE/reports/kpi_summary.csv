@@ -1,0 +1,30 @@
+domain,metric,value,unit,context
+overall,total_sales_usd,2296919.49,USD,Total revenue across retained transactions
+overall,total_profit_usd,286409.08,USD,Net profit including valid losses
+overall,profit_margin_pct,12.47,%,Revenue-weighted (Profit / Sales) * 100
+overall,total_unique_orders,5009.0,orders,Distinct Order IDs
+overall,average_order_value_usd,458.56,USD,Total Sales / unique Order IDs
+overall,total_units_sold,37871.0,units,Total Quantity sold
+overall,avg_discount_pct,15.62,%,Mean line-item discount
+time,best_year_sales,733215.26,USD,"2017 ($733,215.26)"
+time,best_month_sales,118447.82,USD,2017-11
+time,worst_month_sales,4519.89,USD,2014-02
+category,top_category_sales,836154.03,USD,Technology (17.40% margin)
+category,lowest_margin_category,2.49,%,"Furniture ($18,463.33 profit)"
+product,top_subcategory_profit,55617.82,USD,Copiers (37.20% margin)
+product,worst_subcategory_profit,-17725.48,USD,Tables (-8.56% margin)
+product,loss_making_products,304.0,products,"of 1,894 (Product ID, Name) pairs"
+product,high_sales_low_profit_products,163.0,products,Sales >= 75th pct & Margin < 5% or Profit <= 0
+losses,loss_making_line_items,1870.0,rows,18.71% of line items
+losses,total_gross_loss_usd,-156119.23,USD,Sum of Profit across all loss-making line items
+discount,heavy_discount_rows_ge_30pct,1392.0,rows,96.77% loss rate; margin -37.34%
+discount,heavy_discount_net_profit_usd,-135364.0,USD,Combined profit on Discount >= 30% rows
+region,top_region_sales,725457.82,USD,West (14.94% margin)
+region,lowest_margin_region,7.92,%,"Central ($39,706.36 profit)"
+segment,top_segment_sales,1161401.34,USD,Consumer (11.55% margin)
+customer,unique_customers,793.0,customers,Repeat rate 98.49%
+customer,top_20pct_customer_sales_share,48.14,%,Top 159 customers share of total sales
+customer,at_risk_rfm_sales_usd,556527.14,USD,126 customers in At Risk RFM segments
+city,top_city_sales,256368.16,USD,"New York City, New York (24.20% margin)"
+city,worst_city_profit,-13837.77,USD,"Philadelphia, Pennsylvania (-12.69% margin)"
+city,loss_making_cities,138.0,cities,"of 604 (City, State) pairs"

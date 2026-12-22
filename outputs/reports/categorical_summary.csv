@@ -1,0 +1,16 @@
+column,dtype,non_null_count,missing_count,unique_count,top_value,top_frequency,top_pct
+Order ID,str,9994,0,5009,CA-2017-100111,14,0.14
+Order Date,str,9994,0,1237,9/5/2016,38,0.38
+Ship Date,str,9994,0,1334,12/16/2015,35,0.35
+Ship Mode,str,9994,0,4,Standard Class,5968,59.72
+Customer ID,str,9994,0,793,WB-21850,37,0.37
+Customer Name,str,9994,0,793,William Brown,37,0.37
+Segment,str,9994,0,3,Consumer,5191,51.94
+Country,str,9994,0,1,United States,9994,100.0
+City,str,9994,0,531,New York City,915,9.16
+State,str,9994,0,49,California,2001,20.02
+Region,str,9994,0,4,West,3203,32.05
+Product ID,str,9994,0,1862,OFF-PA-10001970,19,0.19
+Category,str,9994,0,3,Office Supplies,6026,60.3
+Sub-Category,str,9994,0,17,Binders,1523,15.24
+Product Name,str,9994,0,1850,Staple envelope,48,0.48

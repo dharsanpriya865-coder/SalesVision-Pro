@@ -1,0 +1,126 @@
+SALESVISION PRO - PHASE 11 EXECUTIVE BUSINESS INSIGHTS REPORT
+========================================================================
+Data Source: data/processed/superstore_cleaned.csv (9,993 retained rows)
+Date Range : 2014-01-03 to 2017-12-30
+
+1. OVERALL BUSINESS KPIs
+------------------------------------------------------------------------
+- Total Sales               : $2,296,919.49
+- Total Profit              : $286,409.08
+- Overall Profit Margin     : 12.47% (revenue-weighted)
+- Unique Orders / AOV       : 5,009 orders | $458.56
+- Units Sold / Avg Discount : 37,871 units | 15.62%
+- Loss-Making Line Items    : 1,870 (18.71%) | -$156,119.23
+
+2. SALES & PROFIT PERFORMANCE INSIGHTS
+------------------------------------------------------------------------
+ Order Year  orders  total_sales  total_profit  profit_margin_pct  yoy_sales_growth_pct
+       2014     969    483966.13      49556.03              10.24                   NaN
+       2015    1038    470532.51      61618.60              13.10                 -2.78
+       2016    1315    609205.60      81795.17              13.43                 29.47
+       2017    1687    733215.26      93439.27              12.74                 20.36
+
+3. CATEGORY & SUB-CATEGORY INSIGHTS
+------------------------------------------------------------------------
+       Category  total_sales  total_profit  profit_margin_pct  sales_share_pct  avg_discount_pct
+     Technology    836154.03     145454.95              17.40            36.40             13.23
+      Furniture    741718.42      18463.33               2.49            32.29             17.39
+Office Supplies    719047.03     122490.80              17.04            31.30             15.73
+
+Bottom 5 Sub-Categories by Profit:
+Sub-Category  total_sales  total_profit  profit_margin_pct  avg_discount_pct
+      Tables    206965.53     -17725.48              -8.56             26.13
+   Bookcases    114880.00      -3472.56              -3.02             21.11
+    Supplies     46673.54      -1189.10              -2.55              7.68
+   Fasteners      3024.28        949.52              31.40              8.20
+    Machines    189238.63       3384.76               1.79             30.61
+
+4. LOSS-MAKING PRODUCTS & CITIES
+------------------------------------------------------------------------
+- Top Product by Sales      : Canon imageCLASS 2200 Advanced Copier [TEC-CO-10004722] ($61,599.82)
+- Worst Product by Profit   : Cubify CubeX 3D Printer Double Head Print [TEC-MA-10000418] (-$8,879.97)
+- Net-Negative Products     : 304 of 1,894 (Product ID, Name) pairs
+- High-Sales / Low-Profit   : 163 products
+- Net-Negative Cities       : 138 of 604 (City, State) pairs (-$104,900.34)
+Top 5 Loss-Making Cities:
+                city_state  orders  total_sales  total_profit  profit_margin_pct
+Philadelphia, Pennsylvania     265    109077.01     -13837.77             -12.69
+            Houston, Texas     188     64504.76     -10153.55             -15.74
+        San Antonio, Texas      27     21843.53      -7299.05             -33.42
+           Lancaster, Ohio      15      8202.62      -7149.62             -87.16
+         Chicago, Illinois     171     48539.54      -6654.57             -13.71
+
+5. CUSTOMER SEGMENT & RFM INSIGHTS
+------------------------------------------------------------------------
+    Segment  orders  customers  total_sales  total_profit  profit_margin_pct
+   Consumer    2586        409   1161401.34     134119.21              11.55
+  Corporate    1514        236    706146.37      91979.13              13.03
+Home Office     909        148    429371.78      60310.74              14.05
+
+RFM Snapshot Date: 2017-12-31 (descriptive only; not order-time ML features)
+             rfm_segment  customer_count  customer_share_pct  total_sales  sales_share_pct  total_profit
+               Champions              92               11.60    478518.79            20.83      61927.09
+         Loyal Customers             151               19.04    391314.90            17.04      42396.06
+         Needs Attention             157               19.80    367804.06            16.01      32697.67
+     Potential Loyalists              84               10.59    351212.81            15.29      49643.87
+At Risk (High Frequency)              74                9.33    282907.90            12.32      45843.86
+    At Risk (High Value)              52                6.56    273619.24            11.91      44522.51
+ Hibernating / Low Value             116               14.63     94827.43             4.13       4028.16
+      Recent / Promising              67                8.45     56714.37             2.47       5349.98
+
+6. REGIONAL PERFORMANCE INSIGHTS
+------------------------------------------------------------------------
+ Region  orders  customers  total_sales  total_profit  profit_margin_pct  avg_discount_pct
+   West    1611        686    725457.82     108418.45              14.94             10.93
+   East    1401        674    678499.87      91534.84              13.49             14.53
+Central    1175        629    501239.89      39706.36               7.92             24.04
+  South     822        512    391721.90      46749.43              11.93             14.73
+
+7. DISCOUNT & PROFITABILITY ANALYSIS
+------------------------------------------------------------------------
+          discount_band  line_items  total_sales  total_profit  loss_rows  profit_margin_pct  loss_rate_pct
+       0% (No Discount)        4798   1087908.47     320987.60          0              29.51           0.00
+           1%–20% (Low)        3803    846522.24     100785.47        523              11.91          13.75
+21%–40% (Moderate-High)         459    233856.53     -35805.41        414             -15.31          90.20
+            >40% (Deep)         933    128632.25     -99558.59        933             -77.40         100.00
+
+8. KEY BUSINESS RISKS & EVIDENCE-BASED RECOMMENDATIONS
+------------------------------------------------------------------------
+Risks:
+  [RISK-01 | Critical] Pricing & Discounting: Transactions discounted 30% or more generated $362,488.78 in sales but -$135,364.00 in net profit.
+  [RISK-02 | High] Product Portfolio: Loss-making sub-categories combined for -$22,387.14 in net losses despite $368,519.07 in sales.
+  [RISK-03 | High] Category Mix: Furniture drives $741,718.42 in sales with only $18,463.33 profit (17.39% avg discount).
+  [RISK-04 | Medium] Regional Profitability: Central trails the highest-margin region by 7.02 percentage points (avg discount 24.04%).
+  [RISK-05 | High] Geographic Losses: Net-negative cities totaled -$104,900.34 in losses; the 5 worst cities alone accounted for -$45,094.56.
+  [RISK-06 | High] Customer Retention: Descriptive RFM segmentation flags 126 previously active/high-value customers with low recency representing $556,527.14 in historical sales.
+  [RISK-07 | Medium] SKU Economics: High-revenue low-margin products contribute $655,010.07 in sales but only -$61,195.82 net profit.
+  [RISK-08 | Low] Data Governance: Reporting without composite keys ((Product ID, Product Name) and (City, State)) risks silently merging distinct SKUs or cities.
+
+Recommendations:
+  [REC-01 | P1 - Critical] Discount Guardrails: Enforce approval thresholds for line-item discounts above 20% and audit/eliminate blanket 30%–80% discounting unless justified by clearance or strategic contract terms.
+      Evidence: 0% discount margin is 29.51%, while Discount >= 30% covers 1,392 rows with 96.77% loss rate and -$135,364.00 net profit.
+      Caveat  : Capping discounts may reduce unit volume on price-sensitive SKUs; pilot A/B changes rather than assuming 100% loss elimination.
+  [REC-02 | P1 - Critical] Sub-Category Pricing & Assortment: Review supplier cost structure, shipping/fulfillment fees, and promotional rules for net-negative sub-categories before scaling sales volume.
+      Evidence: Net-negative sub-categories: Tables (-$17,725.48), Bookcases (-$3,472.56), Supplies (-$1,189.10).
+      Caveat  : Dataset does not separate unit COGS from freight cost; confirm true landed cost internally before discontinuing SKUs.
+  [REC-03 | P1 - High] City-Level Margin Turnaround: Audit discount policies, product mix, and fulfillment economics in the highest-loss cities to determine whether losses stem from localized promotions or heavy low-margin items.
+      Evidence: 138 loss-making cities totaling -$104,900.34; worst 3: Philadelphia, Pennsylvania (-$13,837.77), Houston, Texas (-$10,153.55), San Antonio, Texas (-$7,299.05).
+      Caveat  : Use (City, State) keys to avoid mixing homonymous cities across states.
+  [REC-04 | P2 - High] Customer Retention (RFM): Launch targeted win-back outreach for At Risk (High Value / High Frequency) cohorts and loyalty protection for Champions without relying on deep margin-eroding discounts.
+      Evidence: At Risk segments: 126 customers ($556,527.14 historical sales); Champions: 92 customers (20.83% sales share).
+      Caveat  : RFM is retrospective up to 2017-12-31; recompute on rolling windows for live campaigns.
+  [REC-05 | P2 - Medium] Regional Best-Practice Alignment: Benchmark discounting and category mix practices from higher-margin regions into Central to narrow the regional margin gap.
+      Evidence: Central margin is 7.92% (avg discount 24.04%) on $501,239.89 sales.
+      Caveat  : Regional demand elasticity and competitive intensity are not observed in the CSV.
+  [REC-06 | P2 - Medium] High-Sales / Low-Profit SKU Review: Prioritize repricing, bundling, or discount restrictions on high-volume SKUs generating <5% margin or net losses rather than focusing solely on top-line revenue.
+      Evidence: 163 high-sales/low-profit products generate $655,010.07 sales but only -$61,195.82 net profit.
+      Caveat  : Check whether specific SKUs act as intentional traffic/bundle drivers.
+  [REC-07 | P3 - Medium] Data & KPI Governance: Standardize master Product SKU IDs to resolve 1-to-many collisions and enforce composite (City, State) geographic keys across all dashboards and executive reporting.
+      Evidence: 32 Product IDs map to >1 name; 57 city names span >1 state.
+      Caveat  : Requires authoritative internal ERP/catalog mapping before altering historical records.
+
+DATA LIMITATIONS & TRANSPARENCY NOTE
+------------------------------------------------------------------------
+- Source data is Tableau's illustrative US retail benchmark (single country).
+- No unit COGS vs. freight cost breakdown exists in the dataset.
+- Recommendations do not claim guaranteed ROI; validate changes via controlled pilots.

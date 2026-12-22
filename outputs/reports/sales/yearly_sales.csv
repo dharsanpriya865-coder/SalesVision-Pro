@@ -1,0 +1,5 @@
+Order Year,orders,line_items,customers,total_sales,total_profit,total_quantity,avg_discount_pct,profit_margin_pct,avg_order_value,yoy_sales_growth_pct,yoy_profit_growth_pct
+2014,969,1992,595,483966.13,49556.03,7579,15.82,10.24,499.45,,
+2015,1038,2102,573,470532.51,61618.6,7979,15.56,13.1,453.31,-2.78,24.34
+2016,1315,2587,638,609205.6,81795.17,9837,15.47,13.43,463.27,29.47,32.74
+2017,1687,3312,693,733215.26,93439.27,12476,15.65,12.74,434.63,20.36,14.24

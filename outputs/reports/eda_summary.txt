@@ -1,0 +1,63 @@
+SALESVISION PRO - PHASE 6 EXPLORATORY DATA ANALYSIS SUMMARY
+=================================================================
+Dataset rows x cols      : 9,993 x 21
+Order Date range         : 2014-01-03 to 2017-12-30
+Unique orders / customers: 5,009 / 793
+Total Sales              : $2,296,919.49
+Total Profit             : $286,409.08
+Overall Profit Margin    : 12.47%
+
+KEY CORRELATIONS (PEARSON)
+-----------------------------------------------------------------
+Sales vs Profit          : r = 0.4791
+Discount vs Profit       : r = -0.2195
+
+NUMERICAL DESCRIPTIVE STATISTICS
+-----------------------------------------------------------------
+  column  count     mean      std       min     q1  median      q3       max     iqr  skewness  negative_count  zero_count
+   Sales   9993 229.8528 623.2761     0.444 17.280  54.480 209.940 22638.480 192.660   12.9721               0           0
+  Profit   9993  28.6610 234.2715 -6599.978  1.731   8.671  29.364  8399.976  27.633    7.5610            1870          65
+Quantity   9993   3.7898   2.2251     1.000  2.000   3.000   5.000    14.000   3.000    1.2784               0           0
+Discount   9993   0.1562   0.2065     0.000  0.000   0.200   0.200     0.800   0.200    1.6845               0        4798
+
+OUTLIER DETECTION (IQR & |Z-SCORE| > 3)
+-----------------------------------------------------------------
+  column  iqr_total_outliers  iqr_outlier_pct  zscore_outliers_abs_gt_3
+   Sales                1167            11.68                       127
+  Profit                1881            18.82                       107
+Quantity                 170             1.70                       113
+Discount                 856             8.57                       300
+
+CATEGORY SUMMARY
+-----------------------------------------------------------------
+       Category  total_sales  total_profit  profit_margin_pct
+      Furniture    741718.42      18463.33               2.49
+Office Supplies    719047.03     122490.81              17.04
+     Technology    836154.03     145454.95              17.40
+
+SEGMENT SUMMARY
+-----------------------------------------------------------------
+    Segment  orders  customers  total_sales  total_profit  total_quantity  profit_margin_pct
+   Consumer    2586        409 1161401.3450   134119.2092           19521              11.55
+  Corporate    1514        236  706146.3668    91979.1340           11608              13.03
+Home Office     909        148  429371.7765    60310.7373            6742              14.05
+
+REGION SUMMARY
+-----------------------------------------------------------------
+ Region  orders  customers  total_sales  total_profit  total_quantity  profit_margin_pct
+   West    1611        686  725457.8245   108418.4489           12266              14.94
+   East    1401        674  678499.8680    91534.8388           10616              13.49
+Central    1175        629  501239.8908    39706.3625            8780               7.92
+  South     822        512  391721.9050    46749.4303            6209              11.93
+
+MONTHLY EXTREMES
+-----------------------------------------------------------------
+Highest-sales month      : 2017-11 ($118,447.82)
+Lowest-sales month       : 2014-02 ($4,519.89)
+
+LOSS-MAKING TRANSACTIONS & PRODUCTS
+-----------------------------------------------------------------
+Loss-making line items   : 1,870 (18.71%)
+Total loss amount        : -$156,119.23
+Avg discount on losses   : 48.10%
+Net-negative products    : 304 of 1,894 (Product ID, Product Name) pairs

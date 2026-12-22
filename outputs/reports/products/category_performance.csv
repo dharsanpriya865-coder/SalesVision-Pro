@@ -1,0 +1,4 @@
+Category,orders,line_items,unique_product_ids,unique_product_pairs,total_sales,total_profit,total_quantity,avg_discount_pct,loss_making_rows,profit_margin_pct,sales_share_pct
+Technology,1544,1847,404,413,836154.03,145454.95,6939,13.23,271,17.4,36.4
+Furniture,1764,2120,375,383,741718.42,18463.33,8026,17.39,713,2.49,32.29
+Office Supplies,3742,6026,1083,1098,719047.03,122490.8,22906,15.73,886,17.04,31.3

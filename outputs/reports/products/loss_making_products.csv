@@ -1,0 +1,305 @@
+Product ID,Product Name,Category,Sub-Category,orders,line_items,total_sales,total_profit,total_quantity,avg_discount_pct,max_discount_pct,loss_making_rows,profit_margin_pct,avg_selling_price
+TEC-MA-10000418,Cubify CubeX 3D Printer Double Head Print,Technology,Machines,3,3,11099.963,-8879.9704,9,53.33,70.0,2,-80.0,1233.33
+TEC-MA-10000822,Lexmark MX611dhe Monochrome Laser Printer,Technology,Machines,4,4,16829.901,-4589.973,18,40.0,70.0,3,-27.27,934.99
+TEC-MA-10004125,Cubify CubeX 3D Printer Triple Head Print,Technology,Machines,1,1,7999.98,-3839.9904,4,50.0,50.0,1,-48.0,2000.0
+FUR-TA-10000198,Chromcraft Bull-Nose Wood Oval Conference Tables & Bases,Furniture,Tables,5,5,9917.64,-2876.1156,27,28.0,40.0,4,-29.0,367.32
+FUR-TA-10001889,Bush Advantage Collection Racetrack Conference Table,Furniture,Tables,7,7,9544.725,-1934.3976,33,35.0,50.0,6,-20.27,289.23
+OFF-BI-10004995,GBC DocuBind P400 Electric Binding System,Office Supplies,Binders,6,6,17965.068,-1878.1662,27,45.0,80.0,3,-10.45,665.37
+TEC-MA-10002412,Cisco TelePresence System EX90 Videoconferencing Unit,Technology,Machines,1,1,22638.48,-1811.0784,6,50.0,50.0,1,-8.0,3773.08
+OFF-SU-10002881,Martin Yale Chadless Opener Electric Letter Opener,Office Supplies,Supplies,6,6,16656.2,-1299.1836,22,10.0,20.0,3,-7.8,757.1
+FUR-TA-10001950,Balt Solid Wood Round Tables,Furniture,Tables,4,4,6518.754,-1201.0581,19,20.0,40.0,2,-18.42,343.09
+FUR-TA-10004289,BoxOffice By Design Rectangular and Half-Moon Meeting Room Tables,Furniture,Tables,3,3,1706.25,-1148.4375,15,48.33,50.0,3,-67.31,113.75
+FUR-TA-10004154,"Riverside Furniture Oval Coffee Table, Oval End Table, End Table with Drawer",Furniture,Tables,5,5,4446.175,-1147.4,25,30.0,40.0,4,-25.81,177.85
+TEC-MA-10002210,Epson TM-T88V Direct Thermal Printer - Monochrome - Desktop,Technology,Machines,2,2,1212.705,-1057.23,10,55.0,70.0,2,-87.18,121.27
+FUR-CH-10003312,Hon 2090 “Pillow Soft” Series Mid Back Swivel/Tilt Chairs,Furniture,Chairs,6,6,5282.424,-989.0496,24,21.67,30.0,6,-18.72,220.1
+FUR-BO-10001972,O'Sullivan 4-Shelf Bookcase in Odessa Pine,Furniture,Bookcases,7,7,2740.197,-975.0988,37,42.14,70.0,5,-35.58,74.06
+FUR-TA-10004256,Bretford “Just In Time” Height-Adjustable Multi-Task Work Tables,Furniture,Tables,4,4,5634.9,-964.194,17,22.5,50.0,3,-17.11,331.46
+TEC-MA-10001695,Zebra GK420t Direct Thermal/Thermal Transfer Printer,Technology,Machines,1,1,703.71,-938.28,6,70.0,70.0,1,-133.33,117.29
+OFF-AP-10002534,3.6 Cubic Foot Counter Height Office Refrigerator,Office Supplies,Appliances,5,5,2946.2,-872.0752,18,52.0,80.0,3,-29.6,163.68
+FUR-TA-10002958,"Bevis Oval Conference Table, Walnut",Furniture,Tables,8,8,6942.068,-856.0144,36,27.5,50.0,6,-12.33,192.84
+OFF-ST-10004459,Tennsco Single-Tier Lockers,Office Supplies,Storage,8,8,9158.296,-825.748,28,7.5,20.0,3,-9.02,327.08
+FUR-TA-10002533,BPI Conference Tables,Furniture,Tables,5,5,2241.8675,-795.9725,26,37.0,50.0,4,-35.5,86.23
+TEC-MA-10004679,StarTech.com 10/100 VDSL2 Ethernet Extender Kit,Technology,Machines,4,4,2330.65,-785.762,13,42.5,70.0,3,-33.71,179.28
+FUR-BO-10000780,O'Sullivan Plantations 2-Door Library in Landvery Oak,Furniture,Bookcases,5,5,2946.3668,-767.7436,22,33.2,50.0,5,-26.06,133.93
+FUR-BO-10003272,O'Sullivan Living Dimensions 5-Shelf Bookcases,Furniture,Bookcases,6,6,3420.7704,-755.7516,21,24.0,32.0,6,-22.09,162.89
+FUR-TA-10003954,Hon 94000 Series Round Tables,Furniture,Tables,5,5,7404.5,-681.214,30,16.0,40.0,3,-9.2,246.82
+FUR-BO-10004834,"Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish",Furniture,Bookcases,5,5,15610.9656,-669.5448,24,23.4,50.0,2,-4.29,650.46
+OFF-ST-10002574,"SAFCO Commercial Wire Shelving, Black",Office Supplies,Storage,10,10,4199.456,-635.444,35,14.0,20.0,7,-15.13,119.98
+FUR-BO-10004467,Bestar Classic Bookcase,Furniture,Bookcases,8,8,1897.8102,-612.9387,31,31.5,70.0,4,-32.3,61.22
+FUR-TA-10003238,"Chromcraft Bull-Nose Wood 48"" x 96"" Rectangular Conference Tables",Furniture,Tables,6,6,4297.644,-611.5878,11,33.33,50.0,5,-14.23,390.69
+FUR-TA-10001768,Hon Racetrack Conference Tables,Furniture,Tables,6,6,3963.901,-598.5228,22,28.33,40.0,4,-15.1,180.18
+FUR-TA-10000849,Bevis Rectangular Conference Tables,Furniture,Tables,4,4,1007.262,-586.8396,13,47.5,50.0,4,-58.26,77.48
+FUR-TA-10000577,Bretford CR4500 Series Slim Rectangular Table,Furniture,Tables,8,8,7242.768,-532.7613,29,26.25,45.0,5,-7.36,249.75
+FUR-FU-10001468,Tenex Antistatic Computer Chair Mats,Furniture,Furnishings,6,6,3317.012,-530.038,25,23.33,60.0,5,-15.98,132.68
+FUR-FU-10003806,"Tenex Chairmat w/ Average Lip, 45"" x 53""",Furniture,Furnishings,4,4,2058.496,-529.76,19,30.0,60.0,2,-25.74,108.34
+FUR-TA-10002041,"Bevis Round Conference Table Top, X-Base",Furniture,Tables,6,6,2671.421,-519.941,20,26.67,50.0,5,-19.46,133.57
+TEC-MA-10001681,Lexmark MarkNet N8150 Wireless Print Server,Technology,Machines,2,2,723.51,-506.457,6,70.0,70.0,2,-70.0,120.58
+FUR-CH-10003774,"Global Wood Trimmed Manager's Task Chair, Khaki",Furniture,Chairs,14,14,4166.884,-503.1194,59,22.86,30.0,12,-12.07,70.63
+FUR-CH-10003298,"Office Star - Contemporary Task Swivel chair with Loop Arms, Charcoal",Furniture,Chairs,9,9,3680.538,-491.175,35,18.89,30.0,8,-13.35,105.16
+FUR-TA-10002607,KI Conference Tables,Furniture,Tables,8,8,2140.878,-479.2164,44,32.5,50.0,7,-22.38,48.66
+FUR-CH-10002880,"Global High-Back Leather Tilter, Burgundy",Furniture,Chairs,14,14,5436.158,-474.7414,54,18.57,30.0,10,-8.73,100.67
+OFF-ST-10002743,SAFCO Boltless Steel Shelving,Office Supplies,Storage,10,10,4704.696,-470.4696,46,10.0,20.0,5,-10.0,102.28
+TEC-MA-10002073,"3D Systems Cube Printer, 2nd Generation, White",Technology,Machines,2,2,2339.982,-467.9964,3,35.0,50.0,1,-20.0,779.99
+OFF-BI-10004584,GBC ProClick 150 Presentation Binding System,Office Supplies,Binders,5,5,3222.996,-461.3308,22,50.0,80.0,3,-14.31,146.5
+FUR-CH-10000229,Global Enterprise Series Seating High-Back Swivel/Tilt Chairs,Furniture,Chairs,4,4,2032.35,-460.666,10,25.0,30.0,4,-22.67,203.24
+FUR-TA-10002228,"Bevis Traditional Conference Table Top, Plinth Base",Furniture,Tables,3,3,2033.496,-456.7032,9,33.33,40.0,3,-22.46,225.94
+FUR-TA-10001539,Chromcraft Rectangular Conference Tables,Furniture,Tables,9,9,4952.673,-450.243,30,32.22,50.0,5,-9.09,165.09
+TEC-MA-10001148,Swingline SM12-08 MicroCut Jam Free Shredder,Technology,Machines,3,3,2359.941,-447.9888,13,53.33,70.0,2,-18.98,181.53
+FUR-TA-10002356,Bevis Boat-Shaped Conference Table,Furniture,Tables,6,6,2542.467,-445.587,15,31.67,50.0,4,-17.53,169.5
+FUR-CH-10000863,Novimex Swivel Fabric Task Chair,Furniture,Chairs,8,8,2913.914,-445.391,25,20.0,30.0,6,-15.28,116.56
+TEC-MA-10001148,Okidata MB491 Multifunction Printer,Technology,Machines,2,2,2844.3,-434.13,9,45.0,70.0,1,-15.26,316.03
+OFF-SU-10000646,Premier Automatic Letter Opener,Office Supplies,Supplies,5,5,2836.366,-427.8586,14,12.0,20.0,3,-15.08,202.6
+FUR-BO-10001918,"Sauder Forest Hills Library with Doors, Woodland Oak Finish",Furniture,Bookcases,3,3,1014.174,-418.548,10,28.33,50.0,3,-41.27,101.42
+FUR-TA-10004442,Riverside Furniture Stanwyck Manor Table Series,Furniture,Tables,3,3,917.92,-415.9325,5,36.67,40.0,3,-45.31,183.58
+OFF-BI-10000778,GBC VeloBinder Electric Binding Machine,Office Supplies,Binders,4,4,496.018,-411.332,15,72.5,80.0,4,-82.93,33.07
+FUR-TA-10001932,"Chromcraft 48"" x 96"" Racetrack Double Pedestal Table",Furniture,Tables,6,6,5098.176,-404.0064,22,31.67,50.0,4,-7.92,231.74
+FUR-TA-10003715,Hon 2111 Invitation Series Corner Table,Furniture,Tables,4,4,3140.55,-401.9904,18,20.0,40.0,3,-12.8,174.48
+FUR-TA-10002530,"Iceberg OfficeWorks 42"" Round Tables",Furniture,Tables,7,7,3457.442,-392.548,30,20.0,50.0,4,-11.35,115.25
+TEC-PH-10002645,LG G2,Technology,Phones,1,1,1499.97,-374.9925,5,40.0,40.0,1,-25.0,299.99
+FUR-TA-10003469,Balt Split Level Computer Training Table,Furniture,Tables,5,5,1040.625,-357.975,12,38.0,50.0,5,-34.4,86.72
+FUR-FU-10003601,"Deflect-o RollaMat Studded, Beveled Mat for Medium Pile Carpeting",Furniture,Furnishings,6,6,1623.248,-343.0956,26,26.67,60.0,4,-21.14,62.43
+TEC-PH-10000038,Jawbone MINI JAMBOX Wireless Bluetooth Speaker,Technology,Phones,5,5,2027.304,-339.7104,18,16.0,20.0,4,-16.76,112.63
+OFF-ST-10001809,Fellowes Officeware Wire Shelving,Office Supplies,Storage,11,11,4509.466,-332.371,55,7.27,20.0,4,-7.37,81.99
+FUR-TA-10003008,"Lesro Round Back Collection Coffee Table, End Table",Furniture,Tables,8,8,2847.78,-328.59,20,28.75,50.0,6,-11.54,142.39
+FUR-TA-10003473,Bretford Rectangular Conference Table Tops,Furniture,Tables,12,12,12995.2915,-327.2331,46,24.58,50.0,5,-2.52,282.51
+OFF-AP-10000390,Euro Pro Shark Stick Mini Vacuum,Office Supplies,Appliances,3,3,170.744,-325.6332,11,60.0,80.0,2,-190.71,15.52
+TEC-MA-10000904,"Brother MFC-9340CDW LED All-In-One Printer, Copier Scanner",Technology,Machines,1,1,341.991,-319.1916,3,70.0,70.0,1,-93.33,114.0
+OFF-BI-10004632,Ibico Hi-Tech Manual Binding System,Office Supplies,Binders,11,11,5398.323,-304.99,34,42.73,80.0,5,-5.65,158.77
+FUR-TA-10002645,Hon Rectangular Conference Tables,Furniture,Tables,4,4,3481.515,-295.815,20,32.5,50.0,3,-8.5,174.08
+FUR-BO-10002268,Sauder Barrister Bookcases,Furniture,Bookcases,3,3,754.7336,-294.7672,16,40.67,70.0,3,-39.06,47.17
+FUR-BO-10003965,O'Sullivan Manor Hill 2-Door Library in Brianna Oak,Furniture,Bookcases,4,4,1646.918,-285.9484,12,24.75,32.0,4,-17.36,137.24
+TEC-MA-10001856,Okidata C610n Printer,Technology,Machines,1,1,649.0,-272.58,2,50.0,50.0,1,-42.0,324.5
+FUR-FU-10004904,"Eldon ""L"" Workstation Diamond Chairmat",Furniture,Furnishings,4,4,1002.936,-267.4496,19,30.0,60.0,4,-26.67,52.79
+OFF-SU-10000151,High Speed Automatic Electric Letter Opener,Office Supplies,Supplies,3,3,17030.312,-262.0048,11,6.67,20.0,1,-1.54,1548.21
+FUR-FU-10002918,Eldon ClusterMat Chair Mat with Cordless Antistatic Protection,Furniture,Furnishings,5,5,1200.936,-256.5636,18,16.0,60.0,2,-21.36,66.72
+TEC-MA-10003353,Xerox WorkCentre 6505DN Laser Multifunction Printer,Technology,Machines,1,1,2519.958,-251.9958,7,40.0,40.0,1,-10.0,359.99
+TEC-MA-10003337,Okidata B401 Printer,Technology,Machines,1,1,179.991,-251.9874,3,70.0,70.0,1,-140.0,60.0
+FUR-CH-10004860,Global Low Back Tilter Chair,Furniture,Chairs,8,8,1746.954,-246.3912,21,18.75,30.0,7,-14.1,83.19
+OFF-BI-10004224,Catalog Binders with Expanding Posts,Office Supplies,Binders,8,8,1089.936,-242.208,36,51.25,80.0,5,-22.22,30.28
+FUR-TA-10004575,Hon 5100 Series Wood Tables,Furniture,Tables,7,7,5965.09,-238.6036,26,21.43,50.0,4,-4.0,229.43
+FUR-CH-10001973,Office Star Flex Back Scooter Chair with White Frame,Furniture,Chairs,7,7,1775.68,-228.6188,21,21.43,30.0,5,-12.88,84.56
+FUR-TA-10001039,KI Adjustable-Height Table,Furniture,Tables,11,11,2764.257,-226.1274,47,22.27,50.0,6,-8.18,58.81
+FUR-FU-10002116,"Tenex Carpeted, Granite-Look or Clear Contemporary Contour Shape Chair Mats",Furniture,Furnishings,5,5,763.668,-222.7365,15,24.0,60.0,2,-29.17,50.91
+OFF-ST-10004123,Safco Industrial Wire Shelving System,Office Supplies,Storage,8,8,2511.048,-218.352,30,10.0,20.0,4,-8.7,83.7
+FUR-CH-10003396,Global Deluxe Steno Chair,Furniture,Chairs,10,10,1770.54,-216.3138,29,21.0,30.0,8,-12.22,61.05
+FUR-TA-10001857,Balt Solid Wood Rectangular Table,Furniture,Tables,4,4,828.0965,-216.2545,11,26.25,45.0,3,-26.11,75.28
+TEC-PH-10002789,LG Exalt,Technology,Phones,3,3,1154.326,-212.1464,12,33.33,40.0,2,-18.38,96.19
+FUR-BO-10004218,"Bush Heritage Pine Collection 5-Shelf Bookcase, Albany Pine Finish, *Special Order",Furniture,Bookcases,8,8,3626.0056,-208.6504,34,23.38,50.0,3,-5.75,106.65
+FUR-TA-10002774,Laminate Occasional Tables,Furniture,Tables,3,3,2096.168,-206.5342,18,23.33,30.0,3,-9.85,116.45
+OFF-BI-10002429,"Premier Elliptical Ring Binder, Black",Office Supplies,Binders,9,9,526.612,-201.5128,46,64.44,80.0,8,-38.27,11.45
+FUR-CH-10000513,High-Back Leather Manager's Chair,Furniture,Chairs,9,9,4770.633,-197.5848,42,16.67,30.0,6,-4.14,113.59
+FUR-TA-10002903,"Bevis Round Bullnose 29"" High Table Top",Furniture,Tables,5,5,4544.925,-192.1854,24,26.0,40.0,3,-4.23,189.37
+FUR-BO-10003546,Hon 4-Shelf Metal Bookcases,Furniture,Bookcases,4,4,1474.308,-191.862,22,25.0,70.0,2,-13.01,67.01
+FUR-BO-10001567,"Bush Westfield Collection Bookcases, Dark Cherry Finish, Fully Assembled",Furniture,Bookcases,1,1,90.882,-190.8522,3,70.0,70.0,1,-210.0,30.29
+FUR-TA-10001095,Chromcraft Round Conference Tables,Furniture,Tables,13,13,8209.059,-189.9761,61,25.77,45.0,7,-2.31,134.57
+OFF-ST-10004804,"Belkin 19"" Vented Equipment Shelf, Black",Office Supplies,Storage,10,10,1400.256,-179.6652,31,12.0,20.0,6,-12.83,45.17
+FUR-TA-10004175,"Hon 30"" x 60"" Table with Locking Drawer",Furniture,Tables,3,3,1296.028,-177.3512,6,33.33,40.0,2,-13.68,216.0
+OFF-AP-10004233,Honeywell Enviracaire Portable Air Cleaner for up to 8 x 10 Room,Office Supplies,Appliances,2,2,299.208,-177.2232,9,45.0,80.0,1,-59.23,33.25
+FUR-FU-10002298,"Rubbermaid ClusterMat Chairmats, Mat Size- 66"" x 60"", Lip 20"" x 11"" -90 Degree Angle",Furniture,Furnishings,5,5,2064.228,-173.1288,24,20.0,60.0,3,-8.39,86.01
+OFF-ST-10001522,"Gould Plastics 18-Pocket Panel Bin, 34w x 5-1/4d x 20-1/2h",Office Supplies,Storage,10,10,2299.75,-172.9412,28,12.0,20.0,6,-7.52,82.13
+TEC-MA-10004521,Epson Perfection V600 Photo Scanner,Technology,Machines,1,1,206.991,-172.4925,3,70.0,70.0,1,-83.33,69.0
+FUR-BO-10004357,O'Sullivan Living Dimensions 3-Shelf Bookcases,Furniture,Bookcases,4,4,2904.161,-170.833,17,20.0,50.0,3,-5.88,170.83
+OFF-ST-10001097,Office Impressions Heavy Duty Welded Shelving & Multimedia Storage Drawers,Office Supplies,Storage,5,5,3178.13,-167.27,20,4.0,20.0,1,-5.26,158.91
+FUR-CH-10000225,"Global Geo Office Task Chair, Gray",Furniture,Chairs,7,7,1757.266,-166.009,25,17.14,30.0,6,-9.45,70.29
+TEC-MA-10003589,Cisco 8961 IP Phone Charcoal,Technology,Machines,1,1,224.937,-164.9538,3,70.0,70.0,1,-73.33,74.98
+FUR-TA-10004534,Bevis 44 x 96 Conference Tables,Furniture,Tables,5,5,3253.22,-164.72,20,18.0,50.0,2,-5.06,162.66
+FUR-CH-10002044,"Office Star - Contemporary Task Swivel chair with 2-way adjustable arms, Plum",Furniture,Chairs,2,2,694.194,-158.4858,7,25.0,30.0,2,-22.83,99.17
+FUR-CH-10001190,Global Deluxe High-Back Office Chair in Storm,Furniture,Chairs,3,3,1087.92,-149.589,10,20.0,20.0,3,-13.75,108.79
+FUR-TA-10001676,Hon 61000 Series Interactive Training Tables,Furniture,Tables,9,9,653.121,-148.3962,22,31.11,50.0,9,-22.72,29.69
+FUR-TA-10002622,"Bush Andora Conference Table, Maple/Graphite Gray Finish",Furniture,Tables,4,4,1436.232,-143.6232,12,30.0,40.0,3,-10.0,119.69
+FUR-CH-10003956,Novimex High-Tech Fabric Mesh Task Chair,Furniture,Chairs,4,4,922.74,-133.4424,16,15.0,20.0,3,-14.46,57.67
+FUR-BO-10000468,O'Sullivan 2-Shelf Heavy-Duty Bookcases,Furniture,Bookcases,6,6,723.842,-133.1092,21,18.33,70.0,3,-18.39,34.47
+FUR-CH-10003833,Novimex Fabric Task Chair,Furniture,Chairs,9,9,1890.38,-131.107,39,18.89,30.0,8,-6.94,48.47
+FUR-CH-10001482,Office Star - Mesh Screen back chair with Vinyl seat,Furniture,Chairs,7,7,2200.464,-130.98,20,14.29,30.0,4,-5.95,110.02
+FUR-FU-10000193,Tenex Chairmats For Use with Hard Floors,Furniture,Furnishings,6,6,467.712,-129.92,20,26.67,60.0,4,-27.78,23.39
+TEC-PH-10002200,Samsung Galaxy Note 2,Technology,Phones,2,2,4507.902,-128.7972,14,30.0,40.0,1,-2.86,321.99
+OFF-ST-10003656,Safco Industrial Wire Shelving,Office Supplies,Storage,5,5,1363.058,-126.7068,16,16.0,20.0,4,-9.3,85.19
+FUR-BO-10002613,"Atlantic Metals Mobile 4-Shelf Bookcases, Custom Colors",Furniture,Bookcases,6,6,5184.081,-126.441,27,26.67,70.0,1,-2.44,192.0
+FUR-BO-10001601,"Sauder Mission Library with Doors, Fruitwood Finish",Furniture,Bookcases,3,3,935.1972,-125.7408,10,26.33,32.0,2,-13.45,93.52
+FUR-FU-10000723,"Deflect-o EconoMat Studded, No Bevel Mat for Low Pile Carpeting",Furniture,Furnishings,9,9,1115.64,-125.1996,33,17.78,60.0,4,-11.22,33.81
+OFF-ST-10001418,Carina Media Storage Towers in Natural & Black,Office Supplies,Storage,5,5,1073.248,-121.96,20,12.0,20.0,3,-11.36,53.66
+OFF-AP-10000055,Belkin F9S820V06 8 Outlet Surge,Office Supplies,Appliances,4,4,266.336,-120.176,17,40.0,80.0,2,-45.12,15.67
+TEC-PH-10003580,Cisco IP Phone 7961G-GE VoIP phone,Technology,Phones,4,4,2252.432,-119.119,15,35.0,40.0,3,-5.29,150.16
+FUR-BO-10000112,"Bush Birmingham Collection Bookcase, Dark Cherry",Furniture,Bookcases,1,1,825.174,-117.882,9,30.0,30.0,1,-14.29,91.69
+FUR-TA-10004607,Hon 2111 Invitation Series Straight Table,Furniture,Tables,7,7,2040.054,-115.3074,18,27.14,50.0,6,-5.65,113.34
+FUR-CH-10001714,"Global Leather & Oak Executive Chair, Burgundy",Furniture,Chairs,5,5,1689.968,-114.6764,13,18.0,30.0,4,-6.79,130.0
+OFF-AP-10001947,Acco 6 Outlet Guardian Premium Plus Surge Suppressor,Office Supplies,Appliances,6,6,289.456,-113.7672,31,40.0,80.0,3,-39.3,9.34
+FUR-BO-10002202,"Atlantic Metals Mobile 2-Shelf Bookcases, Custom Colors",Furniture,Bookcases,2,2,400.0268,-113.2606,3,51.0,70.0,2,-28.31,133.34
+FUR-FU-10003773,Eldon Cleatmat Plus Chair Mats for High Pile Carpets,Furniture,Furnishings,5,5,1304.128,-111.328,20,16.0,60.0,2,-8.54,65.21
+OFF-ST-10002344,"Carina 42""Hx23 3/4""W Media Storage Unit",Office Supplies,Storage,8,8,1635.796,-110.1328,22,10.0,20.0,4,-6.73,74.35
+OFF-ST-10002554,Tennsco Industrial Shelving,Office Supplies,Storage,9,9,1281.442,-108.5802,29,11.11,20.0,5,-8.47,44.19
+FUR-TA-10004152,"Barricks 18"" x 48"" Non-Folding Utility Table with Bottom Storage Shelf",Furniture,Tables,5,5,1088.64,-104.832,16,32.0,40.0,4,-9.63,68.04
+OFF-ST-10002790,Safco Industrial Shelving,Office Supplies,Storage,5,5,827.12,-104.1285,13,12.0,20.0,3,-12.59,63.62
+FUR-BO-10003893,Sauder Camden County Collection Library,Furniture,Bookcases,2,2,1368.262,-103.482,16,23.5,32.0,1,-7.56,85.52
+OFF-BI-10001098,Acco D-Ring Binder w/DublLock,Office Supplies,Binders,9,9,235.18,-102.8378,31,62.22,80.0,7,-43.73,7.59
+FUR-BO-10003450,"Bush Westfield Collection Bookcases, Dark Cherry Finish",Furniture,Bookcases,3,3,649.376,-97.4064,14,23.33,70.0,1,-15.0,46.38
+TEC-PH-10003555,Motorola HK250 Universal Bluetooth Headset,Technology,Phones,9,9,832.238,-91.5002,41,13.33,20.0,6,-10.99,20.3
+OFF-BI-10001575,GBC Linen Binding Covers,Office Supplies,Binders,6,6,207.566,-82.4068,18,55.0,80.0,4,-39.7,11.53
+OFF-BI-10002133,"Wilson Jones Elliptical Ring 3 1/2"" Capacity Binders, 800 sheets",Office Supplies,Binders,8,8,834.6,-82.176,42,51.25,80.0,5,-9.85,19.87
+FUR-BO-10003433,Sauder Cornerstone Collection Library,Furniture,Bookcases,3,3,322.192,-81.1676,14,23.33,50.0,2,-25.19,23.01
+FUR-CH-10001146,"Global Task Chair, Black",Furniture,Chairs,5,5,463.099,-80.4062,12,24.0,30.0,5,-17.36,38.59
+FUR-BO-10001337,O'Sullivan Living Dimensions 2-Shelf Bookcases,Furniture,Bookcases,10,10,2970.059,-78.637,28,11.0,20.0,7,-2.65,106.07
+FUR-FU-10003919,Eldon Executive Woodline II Cherry Finish Desk Accessories,Furniture,Furnishings,2,2,98.136,-78.5088,6,60.0,60.0,2,-80.0,16.36
+FUR-BO-10004690,O'Sullivan Cherrywood Estates Traditional Barrister Bookcase,Furniture,Bookcases,2,2,1072.344,-78.3636,9,15.0,30.0,1,-7.31,119.15
+FUR-BO-10003159,"Sauder Camden County Collection Libraries, Planked Cherry Finish",Furniture,Bookcases,7,7,1909.8178,-78.1864,19,14.57,32.0,5,-4.09,100.52
+OFF-ST-10001370,Sensible Storage WireTech Storage Systems,Office Supplies,Storage,8,8,2484.3,-78.078,38,7.5,20.0,3,-3.14,65.38
+OFF-AP-10002867,Fellowes Command Center 5-outlet power strip,Office Supplies,Appliances,4,4,664.832,-78.016,15,25.0,80.0,1,-11.73,44.32
+OFF-ST-10001511,Space Solutions Commercial Steel Shelving,Office Supplies,Storage,7,7,1952.43,-74.3475,33,2.86,20.0,1,-3.81,59.16
+TEC-MA-10002694,Hewlett-Packard Deskjet F4180 All-in-One Color Ink-jet - Printer / copier / scanner,Technology,Machines,1,1,101.994,-71.3958,2,70.0,70.0,1,-70.0,51.0
+FUR-BO-10004360,Rush Hierlooms Collection Rich Wood Bookcases,Furniture,Bookcases,2,2,489.3792,-70.8312,4,16.0,32.0,1,-14.47,122.34
+FUR-BO-10002213,"Sauder Forest Hills Library, Woodland Oak Finish",Furniture,Bookcases,4,4,1875.034,-70.49,15,12.5,20.0,3,-3.76,125.0
+OFF-BI-10000474,Avery Recycled Flexi-View Covers for Binding Systems,Office Supplies,Binders,7,7,197.169,-69.5702,32,52.86,80.0,5,-35.28,6.16
+OFF-ST-10001128,"Carina Mini System Audio Rack, Model AR050B",Office Supplies,Storage,6,6,2730.108,-68.8076,26,6.67,20.0,2,-2.52,105.0
+OFF-BI-10003166,GBC Plasticlear Binding Covers,Office Supplies,Binders,7,7,68.88,-68.4208,23,72.86,80.0,7,-99.33,2.99
+FUR-BO-10003034,"O'Sullivan Elevations Bookcase, Cherry Finish",Furniture,Bookcases,5,5,1912.308,-68.1096,18,20.0,30.0,3,-3.56,106.24
+FUR-TA-10004915,"Office Impressions End Table, 20-1/2""H x 24""W x 20""D",Furniture,Tables,5,5,5801.816,-66.8272,23,18.0,30.0,3,-1.15,252.25
+OFF-ST-10001713,"Gould Plastics 9-Pocket Panel Bin, 18-3/8w x 5-1/4d x 20-1/2h, Black",Office Supplies,Storage,6,6,953.82,-63.588,20,10.0,20.0,3,-6.67,47.69
+TEC-PH-10003800,i.Sound Portable Power - 8000 mAh,Technology,Phones,5,5,413.322,-58.8189,9,12.0,20.0,3,-14.23,45.92
+TEC-AC-10004855,V7 USB Numeric Keypad,Technology,Accessories,4,4,461.868,-58.7832,16,15.0,20.0,3,-12.73,28.87
+OFF-ST-10000934,"Contico 72""H Heavy-Duty Storage System",Office Supplies,Storage,5,5,598.308,-57.372,16,8.0,20.0,2,-9.59,37.39
+OFF-SU-10000157,Compact Automatic Electric Letter Opener,Office Supplies,Supplies,8,8,2982.75,-57.2688,26,5.0,20.0,2,-1.92,114.72
+FUR-BO-10001798,Bush Somerset Collection Bookcase,Furniture,Bookcases,4,4,1263.957,-56.3214,12,21.25,50.0,2,-4.46,105.33
+OFF-ST-10000676,Fellowes Econo/Stor Drawers,Office Supplies,Storage,2,2,581.58,-56.2194,7,10.0,20.0,1,-9.67,83.08
+TEC-PH-10004188,OtterBox Commuter Series Case - Samsung Galaxy S4,Technology,Phones,4,4,384.846,-55.9776,18,15.0,20.0,3,-14.55,21.38
+TEC-MA-10002178,Cisco CP-7937G Unified IP Conference Station Phone,Technology,Machines,2,2,1391.4,-55.656,4,50.0,50.0,2,-4.0,347.85
+OFF-ST-10003479,"Eldon Base for stackable storage shelf, platinum",Office Supplies,Storage,7,7,872.256,-52.569,25,8.57,20.0,3,-6.03,34.89
+TEC-PH-10000127,iOttie XL Car Mount,Technology,Phones,2,2,223.888,-50.3748,14,20.0,20.0,2,-22.5,15.99
+TEC-PH-10000141,Clearsounds A400,Technology,Phones,3,3,488.326,-48.8326,11,33.33,40.0,2,-10.0,44.39
+FUR-CH-10002126,Hon Deluxe Fabric Upholstered Stacking Chairs,Furniture,Chairs,4,4,2586.188,-48.796,15,27.5,30.0,3,-1.89,172.41
+FUR-FU-10004622,Eldon Advantage Foldable Chair Mats for Low Pile Carpets,Furniture,Furnishings,3,3,379.4,-48.78,10,20.0,60.0,1,-12.86,37.94
+OFF-ST-10002301,Tennsco Commercial Shelving,Office Supplies,Storage,9,9,374.256,-48.6126,21,11.11,20.0,5,-12.99,17.82
+TEC-AC-10004227,SanDisk Ultra 16 GB MicroSDHC Class 10 Memory Card,Technology,Accessories,7,7,329.946,-48.5826,31,14.29,20.0,5,-14.72,10.64
+OFF-ST-10003994,"Belkin 19"" Center-Weighted Shelf, Gray",Office Supplies,Storage,4,4,849.312,-47.184,16,10.0,20.0,2,-5.56,53.08
+FUR-FU-10002703,"Tenex Traditional Chairmats for Hard Floors, Average Lip, 36"" x 48""",Furniture,Furnishings,2,2,180.46,-46.404,4,30.0,60.0,1,-25.71,45.12
+OFF-ST-10002182,"Iris 3-Drawer Stacking Bin, Black",Office Supplies,Storage,3,3,284.104,-43.4512,16,13.33,20.0,2,-15.29,17.76
+FUR-FU-10004597,Eldon Cleatmat Chair Mats for Medium Pile Carpets,Furniture,Furnishings,4,4,344.1,-42.18,8,30.0,60.0,2,-12.26,43.01
+FUR-CH-10002372,Office Star - Ergonomically Designed Knee Chair,Furniture,Chairs,7,7,1311.876,-42.1096,19,17.14,30.0,4,-3.21,69.05
+FUR-FU-10003394,"Tenex ""The Solids"" Textured Chair Mats",Furniture,Furnishings,7,7,1469.16,-40.5768,26,20.0,60.0,3,-2.76,56.51
+FUR-FU-10003247,36X48 HARDFLOOR CHAIRMAT,Furniture,Furnishings,6,6,369.248,-40.4914,21,23.33,60.0,3,-10.97,17.58
+OFF-BI-10000773,Insertable Tab Post Binder Dividers,Office Supplies,Binders,8,8,66.566,-39.699,25,57.5,80.0,6,-59.64,2.66
+FUR-TA-10001866,Bevis Round Conference Room Tables and Bases,Furniture,Tables,2,2,519.941,-39.4438,4,25.0,30.0,1,-7.59,129.99
+TEC-PH-10004897,Mediabridge Sport Armband iPhone 5s,Technology,Phones,7,7,257.742,-38.961,30,14.29,40.0,4,-15.12,8.59
+OFF-AP-10004136,Kensington 6 Outlet SmartSocket Surge Protector,Office Supplies,Appliances,2,2,147.528,-36.882,6,40.0,80.0,1,-25.0,24.59
+OFF-ST-10002756,"Tennsco Stur-D-Stor Boltless Shelving, 5 Shelves, 24"" Deep, Sand",Office Supplies,Storage,7,7,4384.044,-36.5337,33,2.86,20.0,1,-0.83,132.85
+FUR-CH-10001545,Hon Comfortask Task/Swivel Chairs,Furniture,Chairs,6,6,1686.904,-36.4736,18,15.0,30.0,3,-2.16,93.72
+OFF-ST-10002485,Rogers Deluxe File Chest,Office Supplies,Storage,8,8,443.996,-34.7284,22,10.0,20.0,4,-7.82,20.18
+FUR-CH-10003968,Novimex Turbo Task Chair,Furniture,Chairs,6,6,1341.522,-32.6508,22,13.33,20.0,3,-2.43,60.98
+TEC-AC-10002550,"Memorex 25GB 6X Branded Blu-Ray Recordable Disc, 30/Pack",Technology,Accessories,4,4,472.86,-32.2695,17,10.0,20.0,2,-6.82,27.82
+TEC-PH-10003187,Anker Astro Mini 3000mAh Ultra-Compact Portable Charger,Technology,Phones,4,4,147.926,-31.984,9,20.0,40.0,3,-21.62,16.44
+TEC-PH-10000562,Samsung Convoy 3,Technology,Phones,2,2,688.138,-31.0772,9,20.0,40.0,1,-4.52,76.46
+TEC-PH-10004833,Macally Suction Cup Mount,Technology,Phones,4,4,279.63,-31.07,26,15.0,20.0,3,-11.11,10.76
+OFF-ST-10001469,Fellowes Bankers Box Recycled Super Stor/Drawer,Office Supplies,Storage,7,7,1187.56,-30.2288,24,8.57,20.0,3,-2.55,49.48
+OFF-BI-10003676,"GBC Standard Recycled Report Covers, Clear Plastic Sheets",Office Supplies,Binders,12,12,258.72,-27.1656,51,49.17,80.0,7,-10.5,5.07
+FUR-BO-10001608,"Hon Metal Bookcases, Black",Furniture,Bookcases,5,5,1570.0776,-26.9724,30,24.4,70.0,2,-1.72,52.34
+OFF-ST-10000642,"Tennsco Lockers, Gray",Office Supplies,Storage,6,6,402.816,-26.4348,22,10.0,20.0,3,-6.56,18.31
+OFF-ST-10004337,"SAFCO Commercial Wire Shelving, 72h",Office Supplies,Storage,5,5,1445.264,-24.496,24,4.0,20.0,1,-1.69,60.22
+TEC-PH-10001448,Anker Astro 15000mAh USB Portable Charger,Technology,Phones,5,5,599.88,-23.9952,13,8.0,20.0,2,-4.0,46.14
+OFF-BI-10004099,GBC VeloBinder Strips,Office Supplies,Binders,4,4,52.992,-23.808,20,55.0,80.0,3,-44.93,2.65
+OFF-BI-10004465,Avery Durable Slant Ring Binders,Office Supplies,Binders,5,5,51.48,-23.76,19,62.0,80.0,4,-46.15,2.71
+TEC-MA-10003356,Panasonic KX MC6040 Color Laser Multifunction Printer,Technology,Machines,2,2,1619.82,-22.4975,5,35.0,70.0,1,-1.39,323.96
+FUR-TA-10004086,KI Adjustable-Height Table,Furniture,Tables,7,7,1788.384,-22.3548,27,25.71,50.0,4,-1.25,66.24
+OFF-SU-10003567,Stiletto Hand Letter Openers,Office Supplies,Supplies,4,4,136.32,-21.984,17,15.0,20.0,3,-16.13,8.02
+TEC-MA-10004086,Plantronics Single Ear Headset,Technology,Machines,1,1,29.925,-21.945,5,70.0,70.0,1,-73.33,5.98
+FUR-CH-10003535,"Global Armless Task Chair, Royal Blue",Furniture,Chairs,8,8,1396.442,-20.7332,28,17.5,30.0,4,-1.48,49.87
+TEC-PH-10000148,Cyber Acoustics AC-202b Speech Recognition Stereo Headset,Technology,Phones,5,5,119.508,-20.5242,11,16.0,40.0,3,-17.17,10.86
+TEC-MA-10000752,Texas Instrument TI-15 Fraction Calculator,Technology,Machines,2,2,41.905,-20.519,8,45.0,70.0,1,-48.97,5.24
+OFF-ST-10003641,Space Solutions Industrial Galvanized Steel Shelving.,Office Supplies,Storage,3,3,520.08,-20.488,7,6.67,20.0,1,-3.94,74.3
+OFF-AP-10004980,3M Replacement Filter for Office Air Cleaner for 20' x 33' Room,Office Supplies,Appliances,4,4,303.36,-20.4768,14,25.0,80.0,1,-6.75,21.67
+FUR-BO-10004709,"Bush Westfield Collection Bookcases, Medium Cherry Finish",Furniture,Bookcases,9,9,1426.8878,-20.293,32,23.0,50.0,3,-1.42,44.59
+OFF-BI-10003196,Accohide Poly Flexible Ring Binders,Office Supplies,Binders,8,8,43.758,-19.822,34,53.75,80.0,5,-45.3,1.29
+OFF-BI-10001982,Wilson Jones Custom Binder Spines & Labels,Office Supplies,Binders,7,7,41.344,-19.6928,22,62.86,70.0,6,-47.63,1.88
+TEC-AC-10004396,Logitech Keyboard K120,Technology,Accessories,3,3,174.24,-19.602,12,20.0,20.0,3,-11.25,14.52
+TEC-MA-10003230,Okidata C610n Printer,Technology,Machines,1,1,1362.9,-19.47,3,30.0,30.0,1,-1.43,454.3
+OFF-BI-10003719,Large Capacity Hanging Post Binders,Office Supplies,Binders,5,5,276.945,-19.461,22,46.0,70.0,3,-7.03,12.59
+OFF-BI-10004781,GBC Wire Binding Strips,Office Supplies,Binders,5,5,212.658,-18.4092,14,50.0,70.0,3,-8.66,15.19
+TEC-PH-10002844,Speck Products Candyshell Flip Case,Technology,Phones,4,4,188.946,-18.1948,8,30.0,40.0,2,-9.63,23.62
+OFF-ST-10002583,Fellowes Neat Ideas Storage Cubes,Office Supplies,Storage,7,7,480.704,-18.1888,16,8.57,20.0,3,-3.78,30.04
+FUR-TA-10003837,Anderson Hickey Conga Table Tops & Accessories,Furniture,Tables,2,2,51.782,-17.5145,5,30.0,40.0,2,-33.82,10.36
+OFF-AP-10002439,Tripp Lite Isotel 8 Ultra 8 Outlet Metal Surge,Office Supplies,Appliances,3,3,823.252,-17.0328,16,33.33,80.0,1,-2.07,51.45
+FUR-FU-10002553,"Electrix Incandescent Magnifying Lamp, Black",Furniture,Furnishings,2,2,117.28,-16.4925,5,40.0,60.0,1,-14.06,23.46
+OFF-BI-10002813,Avery Reinforcements for Hole-Punch Pages,Office Supplies,Binders,8,8,28.512,-16.137,41,57.5,80.0,6,-56.6,0.7
+OFF-BI-10002827,Avery Durable Poly Binders,Office Supplies,Binders,6,6,82.95,-15.5946,33,53.33,80.0,4,-18.8,2.51
+TEC-PH-10000169,ARKON Windshield Dashboard Air Vent Car Mount Holder,Technology,Phones,4,4,216.96,-15.594,14,10.0,20.0,2,-7.19,15.5
+TEC-PH-10004522,Dexim XPower Skin Super-Thin Power Case for iPhone 5 - Black,Technology,Phones,3,3,467.92,-14.6225,11,20.0,40.0,1,-3.12,42.54
+OFF-BI-10003694,"Avery 3 1/2"" Diskette Storage Pages, 10/Pack",Office Supplies,Binders,6,6,137.808,-14.4072,27,38.33,70.0,3,-10.45,5.1
+OFF-BI-10001525,"Acco Pressboard Covers with Storage Hooks, 14 7/8"" x 11"", Executive Red",Office Supplies,Binders,8,8,63.627,-13.9065,37,56.25,80.0,6,-21.86,1.72
+OFF-BI-10004140,Avery Non-Stick Binders,Office Supplies,Binders,13,13,75.432,-13.47,36,46.15,80.0,6,-17.86,2.1
+TEC-PH-10003092,Motorola L804,Technology,Phones,6,6,607.068,-13.3371,19,26.67,40.0,2,-2.2,31.95
+OFF-BI-10000285,XtraLife ClearVue Slant-D Ring Binders by Cardinal,Office Supplies,Binders,5,5,72.912,-13.328,22,50.0,80.0,3,-18.28,3.31
+OFF-BI-10002414,GBC ProClick Spines for 32-Hole Punch,Office Supplies,Binders,5,5,66.409,-13.2818,12,44.0,80.0,3,-20.0,5.53
+OFF-SU-10004498,Martin-Yale Premier Letter Opener,Office Supplies,Supplies,7,7,236.992,-12.88,20,8.57,20.0,3,-5.43,11.85
+OFF-ST-10000563,Fellowes Bankers Box Stor/Drawer Steel Plus,Office Supplies,Storage,12,12,1426.308,-12.792,50,10.0,20.0,6,-0.9,28.53
+FUR-BO-10002206,"Bush Saratoga Collection 5-Shelf Bookcase, Hanover Cherry, *Special Order",Furniture,Bookcases,1,1,119.833,-12.6882,1,15.0,15.0,1,-10.59,119.83
+OFF-BI-10002194,Cardinal Hold-It CD Pocket,Office Supplies,Binders,4,4,38.304,-12.4488,12,50.0,80.0,2,-32.5,3.19
+OFF-BI-10001679,GBC Instant Index System for Binding Systems,Office Supplies,Binders,5,5,71.928,-12.432,19,48.0,80.0,3,-17.28,3.79
+FUR-BO-10002853,O'Sullivan 5-Shelf Heavy-Duty Bookcases,Furniture,Bookcases,4,4,540.804,-12.291,9,17.5,50.0,1,-2.27,60.09
+FUR-TA-10001520,"Lesro Sheffield Collection Coffee Table, End Table, Center Table, Corner Table",Furniture,Tables,9,9,2298.114,-12.1329,39,17.78,30.0,7,-0.53,58.93
+TEC-AC-10001314,Case Logic 2.4GHz Wireless Keyboard,Technology,Accessories,8,8,1229.754,-11.9976,27,7.5,20.0,3,-0.98,45.55
+TEC-PH-10002583,iOttie HLCRIO102 Car Mount,Technology,Phones,5,5,215.892,-11.994,12,16.0,40.0,3,-5.56,17.99
+TEC-PH-10004774,Gear Head AU3700S Headset,Technology,Phones,3,3,189.654,-11.9508,16,6.67,20.0,1,-6.3,11.85
+OFF-BI-10000343,"Pressboard Covers with Storage Hooks, 9 1/2"" x 11"", Light Blue",Office Supplies,Binders,12,12,102.619,-11.8822,44,45.0,80.0,6,-11.58,2.33
+OFF-BI-10004817,GBC Personal VeloBind Strips,Office Supplies,Binders,7,7,156.938,-11.2612,27,42.86,80.0,3,-7.18,5.81
+FUR-FU-10001546,Dana Swing-Arm Lamps,Furniture,Furnishings,7,7,108.936,-11.214,15,34.29,60.0,3,-10.29,7.26
+TEC-PH-10004080,Avaya 5410 Digital phone,Technology,Phones,4,4,625.508,-10.8784,13,30.0,40.0,2,-1.74,48.12
+OFF-AP-10004868,Hoover Commercial Soft Guard Upright Vacuum And Disposable Filtration Bags,Office Supplies,Appliances,4,4,91.686,-10.4118,18,25.0,80.0,1,-11.36,5.09
+OFF-FA-10001883,"Alliance Super-Size Bands, Assorted Sizes",Office Supplies,Fasteners,4,4,197.612,-10.3474,27,5.0,20.0,1,-5.24,7.32
+OFF-BI-10001757,Pressboard Hanging Data Binders for Unburst Sheets,Office Supplies,Binders,10,10,112.668,-10.1352,48,44.0,80.0,5,-9.0,2.35
+TEC-PH-10000307,Shocksock Galaxy S4 Armband,Technology,Phones,3,3,63.51,-10.074,7,13.33,20.0,2,-15.86,9.07
+FUR-BO-10004409,"Safco Value Mate Series Steel Bookcases, Baked Enamel Finish on Steel, Gray",Furniture,Bookcases,6,6,858.858,-9.9372,17,24.5,50.0,3,-1.16,50.52
+OFF-AP-10001564,Hoover Commercial Lightweight Upright Vacuum with E-Z Empty Dirt Cup,Office Supplies,Appliances,3,3,1023.352,-9.3032,6,26.67,80.0,1,-0.91,170.56
+OFF-BI-10004330,"GBC Velobind Prepunched Cover Sets, Regency Series",Office Supplies,Binders,7,7,661.942,-9.245,33,41.43,70.0,3,-1.4,20.06
+OFF-BI-10001116,"Wilson Jones 1"" Hanging DublLock Ring Binders",Office Supplies,Binders,10,10,117.744,-8.5536,46,50.0,80.0,6,-7.26,2.56
+FUR-BO-10003966,"Sauder Facets Collection Library, Sky Alder Finish",Furniture,Bookcases,4,4,1427.683,-8.549,10,15.0,30.0,1,-0.6,142.77
+OFF-SU-10000432,Acco Side-Punched Conventional Columnar Pads,Office Supplies,Supplies,4,4,41.64,-7.8075,15,20.0,20.0,4,-18.75,2.78
+OFF-ST-10002486,Eldon Shelf Savers Cubes and Bins,Office Supplies,Storage,8,8,300.14,-7.678,45,5.0,20.0,2,-2.56,6.67
+FUR-FU-10001756,"Eldon Expressions Desk Accessory, Wood Photo Frame, Mahogany",Furniture,Furnishings,6,6,262.752,-7.616,20,30.0,60.0,2,-2.9,13.14
+OFF-ST-10004180,Safco Commercial Shelving,Office Supplies,Storage,5,5,483.704,-7.4416,11,8.0,20.0,2,-1.54,43.97
+OFF-AP-10002403,Acco Smartsocket Color-Coded Six-Outlet AC Adapter Model Surge Protectors,Office Supplies,Appliances,4,4,448.902,-7.0416,14,30.0,80.0,1,-1.57,32.06
+OFF-BI-10002609,Avery Hidden Tab Dividers for Binding Systems,Office Supplies,Binders,7,7,31.588,-7.0328,24,61.43,80.0,5,-22.26,1.32
+OFF-ST-10000321,Akro Stacking Bins,Office Supplies,Storage,6,6,91.524,-6.9432,13,10.0,20.0,3,-7.59,7.04
+TEC-PH-10001527,Plantronics MX500i Earset,Technology,Phones,7,7,618.48,-6.4425,15,5.71,20.0,2,-1.04,41.23
+OFF-ST-10002957,Sterilite Show Offs Storage Containers,Office Supplies,Storage,5,5,78.144,-6.336,16,8.0,20.0,2,-8.11,4.88
+OFF-SU-10001225,Staple remover,Office Supplies,Supplies,8,8,80.224,-6.3296,24,10.0,20.0,4,-7.89,3.34
+OFF-ST-10001963,Tennsco Regal Shelving Units,Office Supplies,Storage,4,4,1764.534,-6.0846,18,5.0,20.0,1,-0.34,98.03
+FUR-FU-10001967,Telescoping Adjustable Floor Lamp,Furniture,Furnishings,6,6,143.928,-5.997,10,30.0,60.0,2,-4.17,14.39
+OFF-BI-10000494,Acco Economy Flexible Poly Round Ring Binder,Office Supplies,Binders,4,4,11.484,-5.742,6,60.0,80.0,3,-50.0,1.91
+OFF-FA-10000053,Revere Boxed Rubber Bands by Revere,Office Supplies,Fasteners,6,6,48.006,-5.7078,29,10.0,20.0,3,-11.89,1.66
+OFF-BI-10002049,UniKeep View Case Binders,Office Supplies,Binders,5,5,28.851,-5.4768,13,50.0,80.0,3,-18.98,2.22
+OFF-BI-10000201,"Avery Triangle Shaped Sheet Lifters, Black, 2/Pack",Office Supplies,Binders,6,6,25.83,-4.92,25,61.67,80.0,5,-19.05,1.03
+OFF-BI-10004022,Acco Suede Grain Vinyl Round Ring Binder,Office Supplies,Binders,8,8,38.642,-4.8928,29,53.75,80.0,5,-12.66,1.33
+OFF-ST-10000419,"Rogers Jumbo File, Granite",Office Supplies,Storage,7,7,317.772,-4.8888,24,2.86,20.0,1,-1.54,13.24
+FUR-FU-10002505,Eldon 100 Class Desk Accessories,Furniture,Furnishings,4,4,36.396,-4.8528,18,30.0,60.0,2,-13.33,2.02
+OFF-BI-10004141,Insertable Tab Indexes For Data Binders,Office Supplies,Binders,5,5,17.49,-4.8336,13,60.0,80.0,4,-27.64,1.35
+OFF-AP-10002203,Eureka Disposable Bags for Sanitaire Vibra Groomer I Upright Vac,Office Supplies,Appliances,1,1,1.624,-4.466,2,80.0,80.0,1,-275.0,0.81
+OFF-BI-10002071,Fellowes Black Plastic Comb Bindings,Office Supplies,Binders,9,9,102.256,-4.4156,34,41.11,80.0,4,-4.32,3.01
+OFF-SU-10002301,Serrated Blade or Curved Handle Hand Letter Openers,Office Supplies,Supplies,2,2,23.864,-4.1134,9,10.0,20.0,1,-17.24,2.65
+OFF-BI-10000216,"Mead 1st Gear 2"" Zipper Binder, Asst. Colors",Office Supplies,Binders,3,3,54.474,-3.891,9,53.33,70.0,2,-7.14,6.05
+OFF-SU-10001935,Staple remover,Office Supplies,Supplies,6,6,29.648,-3.8368,16,13.33,20.0,4,-12.94,1.85
+OFF-FA-10000254,Sterling Rubber Bands by Alliance,Office Supplies,Fasteners,2,2,19.782,-3.768,5,10.0,20.0,1,-19.05,3.96
+OFF-AP-10000124,Acco 6 Outlet Guardian Basic Surge Suppressor,Office Supplies,Appliances,2,2,38.272,-3.6608,7,40.0,80.0,1,-9.57,5.47
+OFF-SU-10002189,Acme Rosewood Handle Letter Opener,Office Supplies,Supplies,3,3,43.67,-3.4936,12,6.67,20.0,1,-8.0,3.64
+OFF-FA-10004395,Plymouth Boxed Rubber Bands by Plymouth,Office Supplies,Fasteners,5,5,77.244,-3.297,18,8.0,20.0,2,-4.27,4.29
+OFF-ST-10000736,Carina Double Wide Media Storage Towers in Natural & Black,Office Supplies,Storage,12,12,3028.652,-3.2392,39,6.67,20.0,4,-0.11,77.66
+OFF-BI-10004209,"Fellowes Twister Kit, Gray/Clear, 3/pkg",Office Supplies,Binders,10,10,182.508,-3.216,42,43.0,80.0,5,-1.76,4.35
+OFF-BI-10004094,GBC Standard Plastic Binding Systems Combs,Office Supplies,Binders,5,5,55.755,-2.9205,13,50.0,80.0,3,-5.24,4.29
+FUR-FU-10004415,"Stacking Tray, Side-Loading, Legal, Smoke",Furniture,Furnishings,4,4,46.592,-2.8672,16,25.0,60.0,1,-6.15,2.91
+OFF-FA-10004838,"Super Bands, 12/Pack",Office Supplies,Fasteners,4,4,33.48,-2.604,20,10.0,20.0,2,-7.78,1.67
+OFF-AP-10001634,Hoover Commercial Lightweight Upright Vacuum,Office Supplies,Appliances,2,2,18.096,-2.5056,8,50.0,80.0,1,-13.85,2.26
+OFF-BI-10000309,"GBC Twin Loop Wire Binding Elements, 9/16"" Spine, Black",Office Supplies,Binders,9,9,269.394,-2.283,35,38.89,80.0,4,-0.85,7.7
+OFF-BI-10002982,Avery Self-Adhesive Photo Pockets for Polaroid Photos,Office Supplies,Binders,11,11,143.01,-2.1792,41,53.64,80.0,7,-1.52,3.49
+TEC-PH-10004875,PNY Rapid USB Car Charger - Black,Technology,Phones,1,1,9.588,-2.0774,2,40.0,40.0,1,-21.67,4.79
+TEC-AC-10000199,Kingston Digital DataTraveler 8GB USB 2.0,Technology,Accessories,3,3,44.03,-2.023,9,13.33,20.0,2,-4.59,4.89
+OFF-BI-10003784,Computer Printout Index Tabs,Office Supplies,Binders,4,4,11.088,-2.016,15,50.0,80.0,2,-18.18,0.74
+OFF-BI-10000831,Storex Flexible Poly Binders with Double Pockets,Office Supplies,Binders,3,3,10.824,-2.0064,9,46.67,70.0,2,-18.54,1.2
+OFF-BI-10000848,Angle-D Ring Binders,Office Supplies,Binders,6,6,39.384,-1.9692,14,53.33,70.0,4,-5.0,2.81
+TEC-MA-10003493,Penpower WorldCard Pro Card Scanner,Technology,Machines,1,1,91.475,-1.8295,1,50.0,50.0,1,-2.0,91.48
+FUR-FU-10002030,"Executive Impressions 14"" Contract Wall Clock with Quartz Movement",Furniture,Furnishings,2,2,97.812,-1.7784,8,40.0,60.0,1,-1.82,12.23
+OFF-SU-10003936,Acme Serrated Blade Letter Opener,Office Supplies,Supplies,2,2,13.992,-1.749,5,10.0,20.0,1,-12.5,2.8
+TEC-AC-10004127,SanDisk Cruzer 8 GB USB Flash Drive,Technology,Accessories,1,1,27.168,-1.3584,4,20.0,20.0,1,-5.0,6.79
+FUR-FU-10001379,"Executive Impressions 16-1/2"" Circular Wall Clock",Furniture,Furnishings,2,2,58.784,-1.0688,4,30.0,60.0,1,-1.82,14.7
+OFF-BI-10004967,Round Ring Binders,Office Supplies,Binders,6,6,29.952,-0.9152,28,46.67,80.0,3,-3.06,1.07
+OFF-BI-10002571,"Avery Framed View Binder, EZD Ring (Locking), Navy, 1 1/2""",Office Supplies,Binders,6,6,99.8,-0.6986,19,45.0,80.0,3,-0.7,5.25
+OFF-ST-10004963,Eldon Gobal File Keepers,Office Supplies,Storage,6,6,348.22,-0.6056,24,6.67,20.0,2,-0.17,14.51
+OFF-FA-10001135,"Brites Rubber Bands, 1 1/2 oz. Box",Office Supplies,Fasteners,3,3,13.068,-0.5148,7,6.67,20.0,1,-3.94,1.87
+OFF-FA-10004968,Rubber Band Ball,Office Supplies,Fasteners,4,4,58.344,-0.2992,16,5.0,20.0,1,-0.51,3.65
+OFF-BI-10001132,"Acco PRESSTEX Data Binder with Storage Hooks, Dark Blue, 9 1/2"" X 11""",Office Supplies,Binders,4,4,62.946,-0.1614,23,55.0,80.0,3,-0.26,2.74

@@ -1,0 +1,738 @@
+row_id,order_id,product_id,action,column,old_value,new_value,reason
+12,CA-2014-115812,TEC-PH-10002033,modified,Product Name,Konftel 250 Conference phone - Charcoal black,Konftel 250 Conference phone - Charcoal black,replaced non-breaking space
+27,CA-2016-121755,TEC-AC-10003027,modified,Product Name,Imation 8GB Mini TravelDrive USB 2.0 Flash Drive,Imation 8GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+48,CA-2016-169194,TEC-AC-10002167,modified,Product Name,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,replaced non-breaking space
+60,CA-2016-111682,TEC-AC-10002167,modified,Product Name,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,replaced non-breaking space
+81,CA-2016-127208,OFF-BI-10002309,modified,Product Name,Avery Heavy-Duty EZD  Binder With Locking Rings,Avery Heavy-Duty EZD Binder With Locking Rings,collapsed consecutive spaces
+87,CA-2017-155558,TEC-AC-10001998,modified,Product Name,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,replaced non-breaking space
+110,CA-2015-129476,TEC-AC-10000844,modified,Product Name,Logitech Gaming G510s - Keyboard,Logitech Gaming G510s - Keyboard,replaced non-breaking space
+117,CA-2014-115259,OFF-EN-10002504,modified,Product Name,"Tyvek  Top-Opening Peel & Seel Envelopes, Plain White","Tyvek Top-Opening Peel & Seel Envelopes, Plain White",collapsed consecutive spaces
+148,CA-2016-114489,TEC-PH-10000215,modified,Product Name,Plantronics Cordless Phone Headset with In-line Volume - M214C,Plantronics Cordless Phone Headset with In-line Volume - M214C,replaced non-breaking space
+153,CA-2016-158834,TEC-PH-10001254,modified,Product Name,Jabra BIZ 2300 Duo QD Duo Corded Headset,Jabra BIZ 2300 Duo QD Duo Corded Headset,replaced non-breaking space
+182,CA-2014-166191,TEC-AC-10004659,modified,Product Name,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,replaced non-breaking space
+204,US-2017-116701,OFF-AP-10003217,modified,Product Name,Eureka Sanitaire  Commercial Upright,Eureka Sanitaire Commercial Upright,collapsed consecutive spaces
+236,US-2017-100930,TEC-AC-10003832,modified,Product Name,Logitech P710e Mobile Speakerphone,Logitech P710e Mobile Speakerphone,replaced non-breaking space
+252,CA-2016-145625,TEC-AC-10003832,modified,Product Name,Logitech P710e Mobile Speakerphone,Logitech P710e Mobile Speakerphone,replaced non-breaking space
+258,US-2015-159982,TEC-PH-10001580,modified,Product Name,Logitech Mobile Speakerphone P710e - speaker phone,Logitech Mobile Speakerphone P710e - speaker phone,replaced non-breaking space
+374,US-2014-119137,TEC-AC-10003911,modified,Product Name,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,replaced non-breaking space
+391,CA-2017-101798,TEC-AC-10001998,modified,Product Name,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,replaced non-breaking space
+422,CA-2014-142048,TEC-AC-10004114,modified,Product Name,KeyTronic 6101 Series - Keyboard - Black,KeyTronic 6101 Series - Keyboard - Black,replaced non-breaking space
+431,US-2016-123750,TEC-AC-10004659,modified,Product Name,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,replaced non-breaking space
+432,US-2016-123750,TEC-AC-10004659,modified,Product Name,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,replaced non-breaking space
+443,CA-2016-115756,OFF-ST-10003058,modified,Product Name,Eldon Mobile Mega Data Cart  Mega Stackable  Add-On Trays,Eldon Mobile Mega Data Cart Mega Stackable Add-On Trays,collapsed consecutive spaces
+482,CA-2014-134677,TEC-AC-10001445,modified,Product Name,Imation USB 2.0 Swivel Flash Drive USB flash drive - 4 GB - Pink,Imation USB 2.0 Swivel Flash Drive USB flash drive - 4 GB - Pink,replaced non-breaking space
+525,US-2016-139486,TEC-AC-10003832,modified,Product Name,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+545,CA-2014-103849,TEC-PH-10002597,modified,Product Name,Xblue XB-1670-86 X16 Small Office Telephone - Titanium,Xblue XB-1670-86 X16 Small Office Telephone - Titanium,replaced non-breaking space
+586,CA-2017-145233,TEC-PH-10001254,modified,Product Name,Jabra BIZ 2300 Duo QD Duo Corded Headset,Jabra BIZ 2300 Duo QD Duo Corded Headset,replaced non-breaking space
+632,US-2016-135720,TEC-AC-10001267,modified,Product Name,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,replaced non-breaking space
+644,CA-2017-106103,TEC-AC-10003832,modified,Product Name,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+668,CA-2017-132682,TEC-PH-10004042,modified,Product Name,ClearOne Communications CHAT 70 OC Speaker Phone,ClearOne Communications CHAT 70 OC Speaker Phone,replaced non-breaking space
+676,CA-2017-130351,TEC-AC-10003832,modified,Product Name,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+686,CA-2014-157784,TEC-AC-10003911,modified,Product Name,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,replaced non-breaking space
+691,US-2014-117135,TEC-PH-10002033,modified,Product Name,Konftel 250 Conference phone - Charcoal black,Konftel 250 Conference phone - Charcoal black,replaced non-breaking space
+693,CA-2015-131534,TEC-AC-10002253,modified,Product Name,Imation Bio 8GB USB Flash Drive Imation Corp,Imation Bio 8GB USB Flash Drive Imation Corp,replaced non-breaking space
+734,CA-2017-131954,TEC-AC-10003610,modified,Product Name,Logitech Illuminated - Keyboard,Logitech Illuminated - Keyboard,replaced non-breaking space
+758,CA-2014-106803,TEC-AC-10001267,modified,Product Name,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,replaced non-breaking space
+783,US-2015-157014,TEC-AC-10002167,modified,Product Name,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,replaced non-breaking space
+802,CA-2017-105809,TEC-PH-10001580,modified,Product Name,Logitech Mobile Speakerphone P710e - speaker phone,Logitech Mobile Speakerphone P710e - speaker phone,replaced non-breaking space
+807,CA-2014-134313,TEC-PH-10001795,modified,Product Name,ClearOne CHATAttach 160 - speaker phone,ClearOne CHATAttach 160 - speaker phone,replaced non-breaking space
+809,CA-2015-140921,TEC-AC-10004901,modified,Product Name,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver ,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver,trimmed leading/trailing whitespace
+863,CA-2016-134474,TEC-AC-10001714,modified,Product Name,Logitech MX Performance Wireless Mouse,Logitech MX Performance Wireless Mouse,replaced non-breaking space
+865,CA-2016-134474,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+890,CA-2017-132934,TEC-AC-10000927,modified,Product Name,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand ,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand,trimmed leading/trailing whitespace
+911,CA-2017-137596,TEC-AC-10004666,modified,Product Name,Maxell iVDR EX 500GB Cartridge,Maxell iVDR EX 500GB Cartridge,replaced non-breaking space
+938,US-2017-111745,TEC-AC-10003911,modified,Product Name,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,replaced non-breaking space
+957,CA-2017-102414,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+1020,CA-2015-108665,OFF-ST-10001526,modified,Product Name,Iceberg Mobile Mega Data/Printer Cart ,Iceberg Mobile Mega Data/Printer Cart,trimmed leading/trailing whitespace
+1116,CA-2017-140585,TEC-AC-10003610,modified,Product Name,Logitech Illuminated - Keyboard,Logitech Illuminated - Keyboard,replaced non-breaking space
+1137,CA-2016-152170,OFF-EN-10002831,modified,Product Name,"Tyvek  Top-Opening Peel & Seel  Envelopes, Gray","Tyvek Top-Opening Peel & Seel Envelopes, Gray",collapsed consecutive spaces
+1183,CA-2017-138779,OFF-EN-10002504,modified,Product Name,"Tyvek  Top-Opening Peel & Seel Envelopes, Plain White","Tyvek Top-Opening Peel & Seel Envelopes, Plain White",collapsed consecutive spaces
+1190,CA-2017-117212,TEC-PH-10004447,modified,Product Name,Toshiba IPT2010-SD IP Telephone,Toshiba IPT2010-SD IP Telephone,replaced non-breaking space
+1264,CA-2016-155992,TEC-PH-10000215,modified,Product Name,Plantronics Cordless Phone Headset with In-line Volume - M214C,Plantronics Cordless Phone Headset with In-line Volume - M214C,replaced non-breaking space
+1306,CA-2016-101966,TEC-PH-10003437,modified,Product Name,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,replaced non-breaking space
+1389,US-2016-108504,TEC-PH-10000215,modified,Product Name,Plantronics Cordless Phone Headset with In-line Volume - M214C,Plantronics Cordless Phone Headset with In-line Volume - M214C,replaced non-breaking space
+1407,US-2014-118486,TEC-AC-10004659,modified,Product Name,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,replaced non-breaking space
+1593,CA-2015-122826,TEC-PH-10004830,modified,Product Name,Pyle PRT45 Retro Home Telephone,Pyle PRT45 Retro Home Telephone,replaced non-breaking space
+1654,US-2017-132444,TEC-AC-10003832,modified,Product Name,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+1790,CA-2015-154326,TEC-AC-10004568,modified,Product Name,Maxell LTO Ultrium - 800 GB,Maxell LTO Ultrium - 800 GB,replaced non-breaking space
+1845,US-2017-113852,TEC-AC-10003027,modified,Product Name,Imation 8GB Mini TravelDrive USB 2.0 Flash Drive,Imation 8GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+1851,CA-2015-160472,TEC-AC-10002253,modified,Product Name,Imation Bio 8GB USB Flash Drive Imation Corp,Imation Bio 8GB USB Flash Drive Imation Corp,replaced non-breaking space
+1860,CA-2015-121608,TEC-PH-10004959,modified,Product Name,Classic Ivory Antique Telephone ZL1810,Classic Ivory Antique Telephone ZL1810,replaced non-breaking space
+1911,CA-2016-105963,TEC-AC-10003832,modified,Product Name,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+1962,CA-2017-110905,TEC-AC-10002217,modified,Product Name,Imation Clip USB flash drive - 8 GB,Imation Clip USB flash drive - 8 GB,replaced non-breaking space
+1970,CA-2017-117485,TEC-AC-10004659,modified,Product Name,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,replaced non-breaking space
+1972,CA-2017-140242,TEC-AC-10004659,modified,Product Name,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,replaced non-breaking space
+1983,CA-2014-122749,TEC-PH-10003811,modified,Product Name,Jabra Supreme Plus Driver Edition Headset,Jabra Supreme Plus Driver Edition Headset,replaced non-breaking space
+2058,CA-2017-120376,TEC-AC-10000844,modified,Product Name,Logitech Gaming G510s - Keyboard,Logitech Gaming G510s - Keyboard,replaced non-breaking space
+2067,CA-2014-106439,TEC-AC-10004568,modified,Product Name,Maxell LTO Ultrium - 800 GB,Maxell LTO Ultrium - 800 GB,replaced non-breaking space
+2075,CA-2017-122504,TEC-PH-10002468,modified,Product Name,"Plantronics CS 50-USB - headset - Convertible, Monaural","Plantronics CS 50-USB - headset - Convertible, Monaural",replaced non-breaking space
+2114,CA-2015-164882,TEC-PH-10001578,modified,Product Name,Polycom SoundStation2 EX Conference phone,Polycom SoundStation2 EX Conference phone,replaced non-breaking space
+2170,CA-2017-117870,TEC-AC-10000927,modified,Product Name,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand ,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand,trimmed leading/trailing whitespace
+2222,CA-2015-131884,TEC-PH-10001578,modified,Product Name,Polycom SoundStation2 EX Conference phone,Polycom SoundStation2 EX Conference phone,replaced non-breaking space
+2262,US-2015-137960,TEC-AC-10002253,modified,Product Name,Imation Bio 8GB USB Flash Drive Imation Corp,Imation Bio 8GB USB Flash Drive Imation Corp,replaced non-breaking space
+2288,US-2017-112928,OFF-AP-10002287,modified,Product Name,"Eureka Sanitaire  Multi-Pro Heavy-Duty Upright, Disposable Bags","Eureka Sanitaire Multi-Pro Heavy-Duty Upright, Disposable Bags",collapsed consecutive spaces
+2300,CA-2015-113145,TEC-PH-10002597,modified,Product Name,Xblue XB-1670-86 X16 Small Office Telephone - Titanium,Xblue XB-1670-86 X16 Small Office Telephone - Titanium,replaced non-breaking space
+2321,CA-2017-165491,TEC-AC-10000358,modified,Product Name,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,replaced non-breaking space
+2343,US-2014-143231,TEC-AC-10000358,modified,Product Name,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,replaced non-breaking space
+2392,US-2015-127040,TEC-AC-10002637,modified,Product Name,Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),replaced non-breaking space
+2395,CA-2015-137897,TEC-AC-10002217,modified,Product Name,Imation Clip USB flash drive - 8 GB,Imation Clip USB flash drive - 8 GB,replaced non-breaking space
+2396,CA-2015-137897,TEC-AC-10001267,modified,Product Name,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,replaced non-breaking space
+2443,CA-2016-146934,OFF-AP-10003217,modified,Product Name,Eureka Sanitaire  Commercial Upright,Eureka Sanitaire Commercial Upright,collapsed consecutive spaces
+2534,CA-2014-111500,TEC-AC-10000844,modified,Product Name,Logitech Gaming G510s - Keyboard,Logitech Gaming G510s - Keyboard,replaced non-breaking space
+2558,US-2015-112508,OFF-AP-10002287,modified,Product Name,"Eureka Sanitaire  Multi-Pro Heavy-Duty Upright, Disposable Bags","Eureka Sanitaire Multi-Pro Heavy-Duty Upright, Disposable Bags",collapsed consecutive spaces
+2564,CA-2015-110632,TEC-AC-10000387,modified,Product Name,KeyTronic KT800P2 - Keyboard - Black,KeyTronic KT800P2 - Keyboard - Black,replaced non-breaking space
+2608,CA-2014-127446,TEC-AC-10001635,modified,Product Name,KeyTronic KT400U2 - Keyboard - Black,KeyTronic KT400U2 - Keyboard - Black,replaced non-breaking space
+2642,CA-2015-169740,TEC-AC-10000927,modified,Product Name,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand ,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand,trimmed leading/trailing whitespace
+2650,CA-2014-131002,TEC-PH-10000215,modified,Product Name,Plantronics Cordless Phone Headset with In-line Volume - M214C,Plantronics Cordless Phone Headset with In-line Volume - M214C,replaced non-breaking space
+2667,CA-2016-111794,TEC-AC-10003832,modified,Product Name,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+2726,CA-2017-149888,TEC-PH-10003811,modified,Product Name,Jabra Supreme Plus Driver Edition Headset,Jabra Supreme Plus Driver Edition Headset,replaced non-breaking space
+2733,CA-2014-107594,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+2760,CA-2016-146171,OFF-ST-10001526,modified,Product Name,Iceberg Mobile Mega Data/Printer Cart ,Iceberg Mobile Mega Data/Printer Cart,trimmed leading/trailing whitespace
+2840,US-2015-104185,OFF-ST-10001526,modified,Product Name,Iceberg Mobile Mega Data/Printer Cart ,Iceberg Mobile Mega Data/Printer Cart,trimmed leading/trailing whitespace
+2844,CA-2017-112865,TEC-AC-10000387,modified,Product Name,KeyTronic KT800P2 - Keyboard - Black,KeyTronic KT800P2 - Keyboard - Black,replaced non-breaking space
+2880,CA-2016-152072,TEC-AC-10000844,modified,Product Name,Logitech Gaming G510s - Keyboard,Logitech Gaming G510s - Keyboard,replaced non-breaking space
+2992,CA-2016-139010,OFF-BI-10002309,modified,Product Name,Avery Heavy-Duty EZD  Binder With Locking Rings,Avery Heavy-Duty EZD Binder With Locking Rings,collapsed consecutive spaces
+3114,CA-2016-150350,OFF-EN-10002504,modified,Product Name,"Tyvek  Top-Opening Peel & Seel Envelopes, Plain White","Tyvek Top-Opening Peel & Seel Envelopes, Plain White",collapsed consecutive spaces
+3139,CA-2017-164168,TEC-AC-10004568,modified,Product Name,Maxell LTO Ultrium - 800 GB,Maxell LTO Ultrium - 800 GB,replaced non-breaking space
+3147,CA-2017-131828,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+3183,CA-2017-152912,TEC-AC-10004666,modified,Product Name,Maxell iVDR EX 500GB Cartridge,Maxell iVDR EX 500GB Cartridge,replaced non-breaking space
+3255,CA-2016-155474,TEC-PH-10001580,modified,Product Name,Logitech Mobile Speakerphone P710e - speaker phone,Logitech Mobile Speakerphone P710e - speaker phone,replaced non-breaking space
+3269,CA-2014-143840,TEC-PH-10003171,modified,Product Name,Plantronics Encore H101 Dual Earpieces Headset,Plantronics Encore H101 Dual Earpieces Headset,replaced non-breaking space
+3306,CA-2014-104738,TEC-PH-10002468,modified,Product Name,"Plantronics CS 50-USB - headset - Convertible, Monaural","Plantronics CS 50-USB - headset - Convertible, Monaural",replaced non-breaking space
+3331,CA-2014-165309,TEC-PH-10004959,modified,Product Name,Classic Ivory Antique Telephone ZL1810,Classic Ivory Antique Telephone ZL1810,replaced non-breaking space
+3371,CA-2016-134887,TEC-AC-10003832,modified,Product Name,Logitech P710e Mobile Speakerphone,Logitech P710e Mobile Speakerphone,replaced non-breaking space
+3388,CA-2017-148404,TEC-PH-10004447,modified,Product Name,Toshiba IPT2010-SD IP Telephone,Toshiba IPT2010-SD IP Telephone,replaced non-breaking space
+3399,CA-2014-102274,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+3423,CA-2016-134803,TEC-AC-10002217,modified,Product Name,Imation Clip USB flash drive - 8 GB,Imation Clip USB flash drive - 8 GB,replaced non-breaking space
+3453,CA-2014-157609,TEC-PH-10002415,modified,Product Name,Polycom VoiceStation 500 Conference phone,Polycom VoiceStation 500 Conference phone,replaced non-breaking space
+3478,CA-2014-143385,TEC-AC-10001635,modified,Product Name,KeyTronic KT400U2 - Keyboard - Black,KeyTronic KT400U2 - Keyboard - Black,replaced non-breaking space
+3494,CA-2017-142034,TEC-AC-10002305,modified,Product Name,KeyTronic E03601U1 - Keyboard - Beige,KeyTronic E03601U1 - Keyboard - Beige,replaced non-breaking space
+3495,CA-2017-142034,TEC-AC-10000990,modified,Product Name,Imation Bio 2GB USB Flash Drive Imation Corp,Imation Bio 2GB USB Flash Drive Imation Corp,replaced non-breaking space
+3504,CA-2017-125115,TEC-AC-10001714,modified,Product Name,Logitech MX Performance Wireless Mouse,Logitech MX Performance Wireless Mouse,replaced non-breaking space
+3523,CA-2016-114482,TEC-PH-10001580,modified,Product Name,Logitech Mobile Speakerphone P710e - speaker phone,Logitech Mobile Speakerphone P710e - speaker phone,replaced non-breaking space
+3553,CA-2016-152555,TEC-PH-10001254,modified,Product Name,Jabra BIZ 2300 Duo QD Duo Corded Headset,Jabra BIZ 2300 Duo QD Duo Corded Headset,replaced non-breaking space
+3591,CA-2017-146535,OFF-ST-10001526,modified,Product Name,Iceberg Mobile Mega Data/Printer Cart ,Iceberg Mobile Mega Data/Printer Cart,trimmed leading/trailing whitespace
+3657,CA-2017-158036,TEC-AC-10002558,modified,Product Name,Imation Swivel Flash Drive USB flash drive - 8 GB,Imation Swivel Flash Drive USB flash drive - 8 GB,replaced non-breaking space
+3700,CA-2017-160416,TEC-AC-10004114,modified,Product Name,KeyTronic 6101 Series - Keyboard - Black,KeyTronic 6101 Series - Keyboard - Black,replaced non-breaking space
+3746,CA-2016-149979,OFF-ST-10003058,modified,Product Name,Eldon Mobile Mega Data Cart  Mega Stackable  Add-On Trays,Eldon Mobile Mega Data Cart Mega Stackable Add-On Trays,collapsed consecutive spaces
+3887,CA-2016-167759,TEC-PH-10003171,modified,Product Name,Plantronics Encore H101 Dual Earpieces Headset,Plantronics Encore H101 Dual Earpieces Headset,replaced non-breaking space
+3894,US-2016-144547,TEC-AC-10004901,modified,Product Name,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver ,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver,trimmed leading/trailing whitespace
+4019,CA-2015-165624,TEC-AC-10004568,modified,Product Name,Maxell LTO Ultrium - 800 GB,Maxell LTO Ultrium - 800 GB,replaced non-breaking space
+4069,CA-2014-102673,TEC-PH-10004434,modified,Product Name,Cisco IP Phone 7961G VoIP phone - Dark gray,Cisco IP Phone 7961G VoIP phone - Dark gray,replaced non-breaking space
+4110,CA-2015-153717,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+4165,US-2017-106131,TEC-AC-10003027,modified,Product Name,Imation 8GB Mini TravelDrive USB 2.0 Flash Drive,Imation 8GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+4194,CA-2015-150875,TEC-PH-10001254,modified,Product Name,Jabra BIZ 2300 Duo QD Duo Corded Headset,Jabra BIZ 2300 Duo QD Duo Corded Headset,replaced non-breaking space
+4226,US-2014-102631,FUR-FU-10003930,modified,Product Name,Howard Miller 12-3/4 Diameter Accuwave DS  Wall Clock,Howard Miller 12-3/4 Diameter Accuwave DS Wall Clock,collapsed consecutive spaces
+4271,CA-2015-166975,FUR-FU-10003930,modified,Product Name,Howard Miller 12-3/4 Diameter Accuwave DS  Wall Clock,Howard Miller 12-3/4 Diameter Accuwave DS Wall Clock,collapsed consecutive spaces
+4332,CA-2017-107909,TEC-AC-10001998,modified,Product Name,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,replaced non-breaking space
+4380,CA-2015-140830,OFF-EN-10002831,modified,Product Name,"Tyvek  Top-Opening Peel & Seel  Envelopes, Gray","Tyvek Top-Opening Peel & Seel Envelopes, Gray",collapsed consecutive spaces
+4562,CA-2015-118871,TEC-PH-10000193,modified,Product Name,Jensen SMPS-640 - speaker phone,Jensen SMPS-640 - speaker phone,replaced non-breaking space
+4618,CA-2015-117800,TEC-PH-10002415,modified,Product Name,Polycom VoiceStation 500 Conference phone,Polycom VoiceStation 500 Conference phone,replaced non-breaking space
+4673,CA-2016-133550,TEC-PH-10004042,modified,Product Name,ClearOne Communications CHAT 70 OC Speaker Phone,ClearOne Communications CHAT 70 OC Speaker Phone,replaced non-breaking space
+4679,CA-2014-114510,TEC-AC-10004877,modified,Product Name,Imation 30456 USB Flash Drive 8GB,Imation 30456 USB Flash Drive 8GB,replaced non-breaking space
+4683,CA-2016-127698,TEC-PH-10003811,modified,Product Name,Jabra Supreme Plus Driver Edition Headset,Jabra Supreme Plus Driver Edition Headset,replaced non-breaking space
+4775,CA-2017-119746,TEC-PH-10004447,modified,Product Name,Toshiba IPT2010-SD IP Telephone,Toshiba IPT2010-SD IP Telephone,replaced non-breaking space
+4803,US-2016-148901,OFF-BI-10002309,modified,Product Name,Avery Heavy-Duty EZD  Binder With Locking Rings,Avery Heavy-Duty EZD Binder With Locking Rings,collapsed consecutive spaces
+4870,CA-2017-131366,TEC-PH-10003437,modified,Product Name,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,replaced non-breaking space
+4876,CA-2014-132864,TEC-AC-10001267,modified,Product Name,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,replaced non-breaking space
+4901,CA-2017-120936,OFF-ST-10001526,modified,Product Name,Iceberg Mobile Mega Data/Printer Cart ,Iceberg Mobile Mega Data/Printer Cart,trimmed leading/trailing whitespace
+5019,CA-2014-127558,TEC-AC-10003832,modified,Product Name,Logitech P710e Mobile Speakerphone,Logitech P710e Mobile Speakerphone,replaced non-breaking space
+5023,CA-2016-133795,TEC-AC-10003832,modified,Product Name,Logitech P710e Mobile Speakerphone,Logitech P710e Mobile Speakerphone,replaced non-breaking space
+5038,CA-2017-141719,TEC-AC-10003610,modified,Product Name,Logitech Illuminated - Keyboard,Logitech Illuminated - Keyboard,replaced non-breaking space
+5050,US-2014-104759,TEC-AC-10004901,modified,Product Name,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver ,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver,trimmed leading/trailing whitespace
+5150,CA-2014-141796,TEC-PH-10001578,modified,Product Name,Polycom SoundStation2 EX Conference phone,Polycom SoundStation2 EX Conference phone,replaced non-breaking space
+5210,CA-2015-102015,OFF-EN-10002504,modified,Product Name,"Tyvek  Top-Opening Peel & Seel Envelopes, Plain White","Tyvek Top-Opening Peel & Seel Envelopes, Plain White",collapsed consecutive spaces
+5342,CA-2015-146486,TEC-AC-10002637,modified,Product Name,Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),replaced non-breaking space
+5367,CA-2017-158071,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+5414,CA-2016-153157,TEC-PH-10003171,modified,Product Name,Plantronics Encore H101 Dual Earpieces Headset,Plantronics Encore H101 Dual Earpieces Headset,replaced non-breaking space
+5426,CA-2016-153598,TEC-AC-10003870,modified,Product Name,Logitech Z-906 Speaker sys - home theater - 5.1-CH,Logitech Z-906 Speaker sys - home theater - 5.1-CH,replaced non-breaking space
+5465,CA-2014-146591,OFF-EN-10002504,modified,Product Name,"Tyvek  Top-Opening Peel & Seel Envelopes, Plain White","Tyvek Top-Opening Peel & Seel Envelopes, Plain White",collapsed consecutive spaces
+5482,CA-2017-105487,TEC-AC-10002305,modified,Product Name,KeyTronic E03601U1 - Keyboard - Beige,KeyTronic E03601U1 - Keyboard - Beige,replaced non-breaking space
+5483,CA-2017-105487,TEC-AC-10003610,modified,Product Name,Logitech Illuminated - Keyboard,Logitech Illuminated - Keyboard,replaced non-breaking space
+5517,US-2016-138408,TEC-AC-10003870,modified,Product Name,Logitech Z-906 Speaker sys - home theater - 5.1-CH,Logitech Z-906 Speaker sys - home theater - 5.1-CH,replaced non-breaking space
+5531,CA-2017-160885,TEC-PH-10001795,modified,Product Name,ClearOne CHATAttach 160 - speaker phone,ClearOne CHATAttach 160 - speaker phone,replaced non-breaking space
+5553,US-2014-159618,TEC-AC-10003832,modified,Product Name,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+5586,CA-2017-105333,TEC-PH-10001468,modified,Product Name,Panasonic Business Telephones KX-T7736,Panasonic Business Telephones KX-T7736,replaced non-breaking space
+5613,CA-2017-121027,TEC-AC-10002253,modified,Product Name,Imation Bio 8GB USB Flash Drive Imation Corp,Imation Bio 8GB USB Flash Drive Imation Corp,replaced non-breaking space
+5625,CA-2016-121748,TEC-AC-10002637,modified,Product Name,Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),replaced non-breaking space
+5677,CA-2014-135993,TEC-AC-10004877,modified,Product Name,Imation 30456 USB Flash Drive 8GB,Imation 30456 USB Flash Drive 8GB,replaced non-breaking space
+5722,CA-2015-138674,TEC-AC-10000358,modified,Product Name,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,replaced non-breaking space
+5749,CA-2016-113733,TEC-AC-10004877,modified,Product Name,Imation 30456 USB Flash Drive 8GB,Imation 30456 USB Flash Drive 8GB,replaced non-breaking space
+5760,US-2016-111528,OFF-ST-10001526,modified,Product Name,Iceberg Mobile Mega Data/Printer Cart ,Iceberg Mobile Mega Data/Printer Cart,trimmed leading/trailing whitespace
+5766,US-2014-126340,TEC-PH-10004447,modified,Product Name,Toshiba IPT2010-SD IP Telephone,Toshiba IPT2010-SD IP Telephone,replaced non-breaking space
+5813,US-2015-163279,TEC-PH-10001795,modified,Product Name,ClearOne CHATAttach 160 - speaker phone,ClearOne CHATAttach 160 - speaker phone,replaced non-breaking space
+5887,US-2014-109456,TEC-AC-10003610,modified,Product Name,Logitech Illuminated - Keyboard,Logitech Illuminated - Keyboard,replaced non-breaking space
+5917,US-2015-126977,OFF-ST-10003058,modified,Product Name,Eldon Mobile Mega Data Cart  Mega Stackable  Add-On Trays,Eldon Mobile Mega Data Cart Mega Stackable Add-On Trays,collapsed consecutive spaces
+5939,CA-2017-122077,TEC-PH-10003811,modified,Product Name,Jabra Supreme Plus Driver Edition Headset,Jabra Supreme Plus Driver Edition Headset,replaced non-breaking space
+5967,CA-2017-119011,TEC-PH-10003171,modified,Product Name,Plantronics Encore H101 Dual Earpieces Headset,Plantronics Encore H101 Dual Earpieces Headset,replaced non-breaking space
+6085,US-2016-132577,TEC-AC-10000387,modified,Product Name,KeyTronic KT800P2 - Keyboard - Black,KeyTronic KT800P2 - Keyboard - Black,replaced non-breaking space
+6092,CA-2017-100111,TEC-AC-10002647,modified,Product Name,"Logitech Wireless Boombox Speaker - portable - wireless, wired","Logitech Wireless Boombox Speaker - portable - wireless, wired",replaced non-breaking space
+6103,CA-2017-100111,TEC-PH-10000215,modified,Product Name,Plantronics Cordless Phone Headset with In-line Volume - M214C,Plantronics Cordless Phone Headset with In-line Volume - M214C,replaced non-breaking space
+6104,CA-2017-100111,TEC-AC-10001998,modified,Product Name,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,replaced non-breaking space
+6158,CA-2016-104150,OFF-EN-10002504,modified,Product Name,"Tyvek  Top-Opening Peel & Seel Envelopes, Plain White","Tyvek Top-Opening Peel & Seel Envelopes, Plain White",collapsed consecutive spaces
+6167,CA-2014-103989,TEC-AC-10002647,modified,Product Name,"Logitech Wireless Boombox Speaker - portable - wireless, wired","Logitech Wireless Boombox Speaker - portable - wireless, wired",replaced non-breaking space
+6187,CA-2015-138954,OFF-ST-10003058,modified,Product Name,Eldon Mobile Mega Data Cart  Mega Stackable  Add-On Trays,Eldon Mobile Mega Data Cart Mega Stackable Add-On Trays,collapsed consecutive spaces
+6228,CA-2014-148782,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+6293,CA-2015-151253,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+6457,CA-2014-110065,TEC-PH-10002468,modified,Product Name,"Plantronics CS 50-USB - headset - Convertible, Monaural","Plantronics CS 50-USB - headset - Convertible, Monaural",replaced non-breaking space
+6478,CA-2017-140872,TEC-AC-10003832,modified,Product Name,Logitech P710e Mobile Speakerphone,Logitech P710e Mobile Speakerphone,replaced non-breaking space
+6481,CA-2017-140872,OFF-AP-10002287,modified,Product Name,"Eureka Sanitaire  Multi-Pro Heavy-Duty Upright, Disposable Bags","Eureka Sanitaire Multi-Pro Heavy-Duty Upright, Disposable Bags",collapsed consecutive spaces
+6495,CA-2017-111262,TEC-AC-10002167,modified,Product Name,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,replaced non-breaking space
+6539,CA-2015-109862,TEC-PH-10004042,modified,Product Name,ClearOne Communications CHAT 70 OC Speaker Phone,ClearOne Communications CHAT 70 OC Speaker Phone,replaced non-breaking space
+6543,US-2017-107888,TEC-PH-10003171,modified,Product Name,Plantronics Encore H101 Dual Earpieces Headset,Plantronics Encore H101 Dual Earpieces Headset,replaced non-breaking space
+6576,CA-2017-123085,TEC-AC-10000990,modified,Product Name,Imation Bio 2GB USB Flash Drive Imation Corp,Imation Bio 2GB USB Flash Drive Imation Corp,replaced non-breaking space
+6583,CA-2016-148516,TEC-AC-10003610,modified,Product Name,Logitech Illuminated - Keyboard,Logitech Illuminated - Keyboard,replaced non-breaking space
+6642,CA-2017-128328,TEC-AC-10001714,modified,Product Name,Logitech MX Performance Wireless Mouse,Logitech MX Performance Wireless Mouse,replaced non-breaking space
+6655,CA-2017-135937,TEC-PH-10004447,modified,Product Name,Toshiba IPT2010-SD IP Telephone,Toshiba IPT2010-SD IP Telephone,replaced non-breaking space
+6665,CA-2017-162173,OFF-EN-10002831,modified,Product Name,"Tyvek  Top-Opening Peel & Seel  Envelopes, Gray","Tyvek Top-Opening Peel & Seel Envelopes, Gray",collapsed consecutive spaces
+6678,CA-2015-109337,TEC-AC-10000990,modified,Product Name,Imation Bio 2GB USB Flash Drive Imation Corp,Imation Bio 2GB USB Flash Drive Imation Corp,replaced non-breaking space
+6689,CA-2017-140494,TEC-AC-10004568,modified,Product Name,Maxell LTO Ultrium - 800 GB,Maxell LTO Ultrium - 800 GB,replaced non-breaking space
+6704,CA-2015-139164,TEC-PH-10002468,modified,Product Name,"Plantronics CS 50-USB - headset - Convertible, Monaural","Plantronics CS 50-USB - headset - Convertible, Monaural",replaced non-breaking space
+6802,CA-2016-109827,TEC-AC-10002217,modified,Product Name,Imation Clip USB flash drive - 8 GB,Imation Clip USB flash drive - 8 GB,replaced non-breaking space
+6832,US-2017-123204,OFF-AP-10002287,modified,Product Name,"Eureka Sanitaire  Multi-Pro Heavy-Duty Upright, Disposable Bags","Eureka Sanitaire Multi-Pro Heavy-Duty Upright, Disposable Bags",collapsed consecutive spaces
+6842,CA-2016-123946,TEC-AC-10004877,modified,Product Name,Imation 30456 USB Flash Drive 8GB,Imation 30456 USB Flash Drive 8GB,replaced non-breaking space
+6867,US-2016-126452,TEC-AC-10000844,modified,Product Name,Logitech Gaming G510s - Keyboard,Logitech Gaming G510s - Keyboard,replaced non-breaking space
+6913,US-2017-128398,TEC-AC-10001714,modified,Product Name,Logitech MX Performance Wireless Mouse,Logitech MX Performance Wireless Mouse,replaced non-breaking space
+6966,CA-2016-157161,TEC-AC-10000358,modified,Product Name,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,replaced non-breaking space
+6973,CA-2017-153822,TEC-PH-10002415,modified,Product Name,Polycom VoiceStation 500 Conference phone,Polycom VoiceStation 500 Conference phone,replaced non-breaking space
+7031,CA-2016-145548,TEC-AC-10002305,modified,Product Name,KeyTronic E03601U1 - Keyboard - Beige,KeyTronic E03601U1 - Keyboard - Beige,replaced non-breaking space
+7150,CA-2015-166583,TEC-PH-10001578,modified,Product Name,Polycom SoundStation2 EX Conference phone,Polycom SoundStation2 EX Conference phone,replaced non-breaking space
+7160,CA-2015-145835,TEC-PH-10004447,modified,Product Name,Toshiba IPT2010-SD IP Telephone,Toshiba IPT2010-SD IP Telephone,replaced non-breaking space
+7169,CA-2014-117464,OFF-ST-10003058,modified,Product Name,Eldon Mobile Mega Data Cart  Mega Stackable  Add-On Trays,Eldon Mobile Mega Data Cart Mega Stackable Add-On Trays,collapsed consecutive spaces
+7219,CA-2015-150770,TEC-AC-10000844,modified,Product Name,Logitech Gaming G510s - Keyboard,Logitech Gaming G510s - Keyboard,replaced non-breaking space
+7222,US-2017-104437,TEC-PH-10000193,modified,Product Name,Jensen SMPS-640 - speaker phone,Jensen SMPS-640 - speaker phone,replaced non-breaking space
+7251,CA-2015-158491,TEC-AC-10003870,modified,Product Name,Logitech Z-906 Speaker sys - home theater - 5.1-CH,Logitech Z-906 Speaker sys - home theater - 5.1-CH,replaced non-breaking space
+7272,CA-2016-123337,OFF-AP-10002287,modified,Product Name,"Eureka Sanitaire  Multi-Pro Heavy-Duty Upright, Disposable Bags","Eureka Sanitaire Multi-Pro Heavy-Duty Upright, Disposable Bags",collapsed consecutive spaces
+7280,CA-2016-108224,TEC-AC-10003832,modified,Product Name,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+7287,CA-2016-149965,TEC-AC-10004877,modified,Product Name,Imation 30456 USB Flash Drive 8GB,Imation 30456 USB Flash Drive 8GB,replaced non-breaking space
+7307,CA-2016-144092,TEC-AC-10002305,modified,Product Name,KeyTronic E03601U1 - Keyboard - Beige,KeyTronic E03601U1 - Keyboard - Beige,replaced non-breaking space
+7398,CA-2014-141649,OFF-AP-10003217,modified,Product Name,Eureka Sanitaire  Commercial Upright,Eureka Sanitaire Commercial Upright,collapsed consecutive spaces
+7453,CA-2017-105669,TEC-PH-10002415,modified,Product Name,Polycom VoiceStation 500 Conference phone,Polycom VoiceStation 500 Conference phone,replaced non-breaking space
+7457,CA-2015-137974,TEC-PH-10002033,modified,Product Name,Konftel 250 Conference phone - Charcoal black,Konftel 250 Conference phone - Charcoal black,replaced non-breaking space
+7552,CA-2014-140396,TEC-PH-10004447,modified,Product Name,Toshiba IPT2010-SD IP Telephone,Toshiba IPT2010-SD IP Telephone,replaced non-breaking space
+7564,CA-2017-157672,TEC-AC-10001714,modified,Product Name,Logitech MX Performance Wireless Mouse,Logitech MX Performance Wireless Mouse,replaced non-breaking space
+7567,CA-2017-140802,TEC-AC-10001998,modified,Product Name,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,replaced non-breaking space
+7621,US-2014-144078,TEC-PH-10001580,modified,Product Name,Logitech Mobile Speakerphone P710e - speaker phone,Logitech Mobile Speakerphone P710e - speaker phone,replaced non-breaking space
+7706,CA-2016-114601,TEC-AC-10003911,modified,Product Name,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,replaced non-breaking space
+7730,US-2016-109260,TEC-AC-10002637,modified,Product Name,Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),replaced non-breaking space
+7827,CA-2017-117114,TEC-PH-10004042,modified,Product Name,ClearOne Communications CHAT 70 OC Speaker Phone,ClearOne Communications CHAT 70 OC Speaker Phone,replaced non-breaking space
+7870,US-2017-166233,TEC-AC-10002167,modified,Product Name,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,replaced non-breaking space
+7925,CA-2016-125843,OFF-BI-10002309,modified,Product Name,Avery Heavy-Duty EZD  Binder With Locking Rings,Avery Heavy-Duty EZD Binder With Locking Rings,collapsed consecutive spaces
+8004,CA-2014-143210,TEC-PH-10004434,modified,Product Name,Cisco IP Phone 7961G VoIP phone - Dark gray,Cisco IP Phone 7961G VoIP phone - Dark gray,replaced non-breaking space
+8014,CA-2017-120168,TEC-AC-10002167,modified,Product Name,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,replaced non-breaking space
+8028,CA-2015-132465,TEC-AC-10001998,modified,Product Name,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,replaced non-breaking space
+8064,CA-2016-132997,TEC-PH-10003811,modified,Product Name,Jabra Supreme Plus Driver Edition Headset,Jabra Supreme Plus Driver Edition Headset,replaced non-breaking space
+8098,CA-2017-122798,OFF-ST-10003058,modified,Product Name,Eldon Mobile Mega Data Cart  Mega Stackable  Add-On Trays,Eldon Mobile Mega Data Cart Mega Stackable Add-On Trays,collapsed consecutive spaces
+8182,CA-2015-119879,TEC-PH-10002923,modified,Product Name,"Logitech B530 USB Headset - headset - Full size, Binaural","Logitech B530 USB Headset - headset - Full size, Binaural",replaced non-breaking space
+8197,CA-2017-102736,TEC-AC-10004568,modified,Product Name,Maxell LTO Ultrium - 800 GB,Maxell LTO Ultrium - 800 GB,replaced non-breaking space
+8249,CA-2016-133816,TEC-PH-10001795,modified,Product Name,ClearOne CHATAttach 160 - speaker phone,ClearOne CHATAttach 160 - speaker phone,replaced non-breaking space
+8281,CA-2017-134810,OFF-EN-10002504,modified,Product Name,"Tyvek  Top-Opening Peel & Seel Envelopes, Plain White","Tyvek Top-Opening Peel & Seel Envelopes, Plain White",collapsed consecutive spaces
+8302,US-2017-167318,TEC-AC-10003870,modified,Product Name,Logitech Z-906 Speaker sys - home theater - 5.1-CH,Logitech Z-906 Speaker sys - home theater - 5.1-CH,replaced non-breaking space
+8393,CA-2016-142594,TEC-PH-10000193,modified,Product Name,Jensen SMPS-640 - speaker phone,Jensen SMPS-640 - speaker phone,replaced non-breaking space
+8422,CA-2017-150091,TEC-AC-10002167,modified,Product Name,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,replaced non-breaking space
+8468,CA-2016-168557,OFF-BI-10002309,modified,Product Name,Avery Heavy-Duty EZD  Binder With Locking Rings,Avery Heavy-Duty EZD Binder With Locking Rings,collapsed consecutive spaces
+8536,US-2014-163146,TEC-AC-10002217,modified,Product Name,Imation Clip USB flash drive - 8 GB,Imation Clip USB flash drive - 8 GB,replaced non-breaking space
+8554,US-2017-102904,TEC-AC-10000927,modified,Product Name,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand ,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand,trimmed leading/trailing whitespace
+8587,CA-2017-162015,TEC-AC-10003832,modified,Product Name,Logitech P710e Mobile Speakerphone,Logitech P710e Mobile Speakerphone,replaced non-breaking space
+8604,US-2016-116365,TEC-AC-10002217,modified,Product Name,Imation Clip USB flash drive - 8 GB,Imation Clip USB flash drive - 8 GB,replaced non-breaking space
+8625,CA-2015-136147,TEC-AC-10004568,modified,Product Name,Maxell LTO Ultrium - 800 GB,Maxell LTO Ultrium - 800 GB,replaced non-breaking space
+8628,CA-2015-164084,TEC-AC-10002305,modified,Product Name,KeyTronic E03601U1 - Keyboard - Beige,KeyTronic E03601U1 - Keyboard - Beige,replaced non-breaking space
+8680,CA-2016-112739,TEC-AC-10001714,modified,Product Name,Logitech MX Performance Wireless Mouse,Logitech MX Performance Wireless Mouse,replaced non-breaking space
+8685,CA-2016-155446,TEC-AC-10001445,modified,Product Name,Imation USB 2.0 Swivel Flash Drive USB flash drive - 4 GB - Pink,Imation USB 2.0 Swivel Flash Drive USB flash drive - 4 GB - Pink,replaced non-breaking space
+8735,CA-2017-116988,TEC-AC-10003832,modified,Product Name,Logitech P710e Mobile Speakerphone,Logitech P710e Mobile Speakerphone,replaced non-breaking space
+8788,CA-2017-145765,TEC-AC-10000844,modified,Product Name,Logitech Gaming G510s - Keyboard,Logitech Gaming G510s - Keyboard,replaced non-breaking space
+8835,US-2017-132675,TEC-PH-10003171,modified,Product Name,Plantronics Encore H101 Dual Earpieces Headset,Plantronics Encore H101 Dual Earpieces Headset,replaced non-breaking space
+8855,US-2015-115343,TEC-AC-10003832,modified,Product Name,Logitech P710e Mobile Speakerphone,Logitech P710e Mobile Speakerphone,replaced non-breaking space
+8860,US-2017-114356,TEC-PH-10003171,modified,Product Name,Plantronics Encore H101 Dual Earpieces Headset,Plantronics Encore H101 Dual Earpieces Headset,replaced non-breaking space
+8906,US-2016-126431,TEC-AC-10001635,modified,Product Name,KeyTronic KT400U2 - Keyboard - Black,KeyTronic KT400U2 - Keyboard - Black,replaced non-breaking space
+8959,CA-2017-150266,TEC-PH-10003437,modified,Product Name,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,replaced non-breaking space
+9044,CA-2016-168830,TEC-AC-10003911,modified,Product Name,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,replaced non-breaking space
+9046,CA-2017-137463,TEC-AC-10000358,modified,Product Name,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,replaced non-breaking space
+9134,CA-2015-157805,TEC-PH-10004447,modified,Product Name,Toshiba IPT2010-SD IP Telephone,Toshiba IPT2010-SD IP Telephone,replaced non-breaking space
+9140,CA-2014-106971,TEC-AC-10000844,modified,Product Name,Logitech Gaming G510s - Keyboard,Logitech Gaming G510s - Keyboard,replaced non-breaking space
+9149,US-2016-165505,OFF-ST-10001526,modified,Product Name,Iceberg Mobile Mega Data/Printer Cart ,Iceberg Mobile Mega Data/Printer Cart,trimmed leading/trailing whitespace
+9180,CA-2017-156776,TEC-PH-10002415,modified,Product Name,Polycom VoiceStation 500 Conference phone,Polycom VoiceStation 500 Conference phone,replaced non-breaking space
+9277,CA-2016-113236,TEC-AC-10001267,modified,Product Name,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,replaced non-breaking space
+9309,CA-2014-128237,TEC-AC-10002558,modified,Product Name,Imation Swivel Flash Drive USB flash drive - 8 GB,Imation Swivel Flash Drive USB flash drive - 8 GB,replaced non-breaking space
+9328,US-2017-130687,TEC-PH-10002033,modified,Product Name,Konftel 250 Conference phone - Charcoal black,Konftel 250 Conference phone - Charcoal black,replaced non-breaking space
+9374,CA-2017-102820,TEC-PH-10003437,modified,Product Name,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,replaced non-breaking space
+9425,CA-2014-145254,TEC-AC-10002167,modified,Product Name,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,replaced non-breaking space
+9433,CA-2015-119627,TEC-AC-10002217,modified,Product Name,Imation Clip USB flash drive - 8 GB,Imation Clip USB flash drive - 8 GB,replaced non-breaking space
+9552,CA-2015-147690,OFF-ST-10001526,modified,Product Name,Iceberg Mobile Mega Data/Printer Cart ,Iceberg Mobile Mega Data/Printer Cart,trimmed leading/trailing whitespace
+9553,CA-2015-163923,TEC-AC-10000358,modified,Product Name,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,replaced non-breaking space
+9559,CA-2016-129280,TEC-AC-10003832,modified,Product Name,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,replaced non-breaking space
+9562,CA-2016-129280,TEC-AC-10002637,modified,Product Name,Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),replaced non-breaking space
+9598,CA-2017-104619,TEC-PH-10000193,modified,Product Name,Jensen SMPS-640 - speaker phone,Jensen SMPS-640 - speaker phone,replaced non-breaking space
+9765,CA-2014-123855,TEC-PH-10000215,modified,Product Name,Plantronics Cordless Phone Headset with In-line Volume - M214C,Plantronics Cordless Phone Headset with In-line Volume - M214C,replaced non-breaking space
+9774,CA-2016-160234,TEC-PH-10004434,modified,Product Name,Cisco IP Phone 7961G VoIP phone - Dark gray,Cisco IP Phone 7961G VoIP phone - Dark gray,replaced non-breaking space
+9790,CA-2017-144491,TEC-AC-10004901,modified,Product Name,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver ,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver,trimmed leading/trailing whitespace
+9804,CA-2015-122973,TEC-PH-10002468,modified,Product Name,"Plantronics CS 50-USB - headset - Convertible, Monaural","Plantronics CS 50-USB - headset - Convertible, Monaural",replaced non-breaking space
+9825,US-2014-164406,OFF-BI-10002309,modified,Product Name,Avery Heavy-Duty EZD  Binder With Locking Rings,Avery Heavy-Duty EZD Binder With Locking Rings,collapsed consecutive spaces
+9863,CA-2017-113278,TEC-AC-10001445,modified,Product Name,Imation USB 2.0 Swivel Flash Drive USB flash drive - 4 GB - Pink,Imation USB 2.0 Swivel Flash Drive USB flash drive - 4 GB - Pink,replaced non-breaking space
+9950,CA-2017-121559,TEC-AC-10004568,modified,Product Name,Maxell LTO Ultrium - 800 GB,Maxell LTO Ultrium - 800 GB,replaced non-breaking space
+9951,CA-2017-121559,TEC-AC-10001714,modified,Product Name,Logitech MX Performance Wireless Mouse,Logitech MX Performance Wireless Mouse,replaced non-breaking space
+9961,CA-2017-141446,TEC-AC-10002305,modified,Product Name,KeyTronic E03601U1 - Keyboard - Beige,KeyTronic E03601U1 - Keyboard - Beige,replaced non-breaking space
+186,CA-2016-105018,OFF-BI-10001890,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+198,CA-2017-107720,OFF-ST-10001414,modified,Postal Code,7090,07090,zero-padded Postal Code to 5-digit string to preserve leading zero
+268,CA-2016-111010,OFF-FA-10003472,modified,Postal Code,7960,07960,zero-padded Postal Code to 5-digit string to preserve leading zero
+299,CA-2016-142545,OFF-PA-10002105,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+300,CA-2016-142545,OFF-ST-10002756,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+301,CA-2016-142545,OFF-PA-10004243,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+302,CA-2016-142545,FUR-FU-10001861,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+303,CA-2016-142545,OFF-BI-10002706,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+307,CA-2014-111003,OFF-BI-10001072,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+308,CA-2014-111003,OFF-AR-10002135,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+314,CA-2014-120887,FUR-FU-10001588,modified,Postal Code,7601,07601,zero-padded Postal Code to 5-digit string to preserve leading zero
+347,CA-2017-134306,OFF-AR-10004027,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+348,CA-2017-134306,OFF-PA-10000249,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+349,CA-2017-134306,OFF-AR-10001374,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+367,CA-2016-155516,OFF-BI-10002412,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+368,CA-2016-155516,OFF-SU-10001225,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+369,CA-2016-155516,OFF-ST-10002406,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+370,CA-2016-155516,FUR-BO-10002545,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+378,US-2017-134481,FUR-TA-10004915,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+396,CA-2017-165603,OFF-ST-10000798,modified,Postal Code,2886,02886,zero-padded Postal Code to 5-digit string to preserve leading zero
+397,CA-2017-165603,OFF-PA-10002552,modified,Postal Code,2886,02886,zero-padded Postal Code to 5-digit string to preserve leading zero
+423,CA-2017-125388,FUR-FU-10004712,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+424,CA-2017-125388,OFF-ST-10000918,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+434,CA-2016-127369,OFF-ST-10003306,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+526,CA-2015-158792,OFF-FA-10002815,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+645,US-2017-127719,OFF-PA-10001934,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+823,CA-2017-101434,TEC-AC-10002402,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+824,CA-2017-101434,OFF-LA-10003223,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+850,CA-2014-107755,TEC-AC-10000710,modified,Postal Code,7036,07036,zero-padded Postal Code to 5-digit string to preserve leading zero
+859,CA-2017-161984,OFF-PA-10004569,modified,Postal Code,8901,08901,zero-padded Postal Code to 5-digit string to preserve leading zero
+860,CA-2017-161984,OFF-FA-10000624,modified,Postal Code,8901,08901,zero-padded Postal Code to 5-digit string to preserve leading zero
+872,CA-2015-131128,OFF-PA-10003591,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+876,CA-2016-116736,FUR-FU-10004017,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+877,CA-2016-116736,TEC-AC-10003628,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+878,CA-2016-116736,TEC-AC-10002049,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+913,CA-2015-133627,FUR-FU-10001935,modified,Postal Code,6360,06360,zero-padded Postal Code to 5-digit string to preserve leading zero
+1029,CA-2014-163552,OFF-PA-10000474,modified,Postal Code,7601,07601,zero-padded Postal Code to 5-digit string to preserve leading zero
+1030,CA-2014-163552,TEC-PH-10003885,modified,Postal Code,7601,07601,zero-padded Postal Code to 5-digit string to preserve leading zero
+1031,CA-2014-163552,FUR-CH-10003379,modified,Postal Code,7601,07601,zero-padded Postal Code to 5-digit string to preserve leading zero
+1032,CA-2014-163552,FUR-FU-10000629,modified,Postal Code,7601,07601,zero-padded Postal Code to 5-digit string to preserve leading zero
+1033,CA-2014-163552,OFF-LA-10001175,modified,Postal Code,7601,07601,zero-padded Postal Code to 5-digit string to preserve leading zero
+1176,CA-2016-161207,OFF-SU-10000381,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+1181,CA-2014-128146,TEC-PH-10004539,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+1182,CA-2014-128146,OFF-AR-10001919,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+1286,CA-2016-119445,OFF-ST-10000617,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+1312,CA-2016-141082,OFF-LA-10001404,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+1313,CA-2016-141082,OFF-LA-10001474,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+1325,CA-2014-107153,OFF-ST-10001321,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+1328,CA-2016-128258,OFF-PA-10004156,modified,Postal Code,6360,06360,zero-padded Postal Code to 5-digit string to preserve leading zero
+1336,CA-2016-122133,OFF-ST-10002574,modified,Postal Code,6457,06457,zero-padded Postal Code to 5-digit string to preserve leading zero
+1440,CA-2017-122735,OFF-BI-10004364,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+1441,CA-2017-122735,OFF-PA-10001712,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+1458,CA-2015-111297,OFF-BI-10002412,modified,Postal Code,2740,02740,zero-padded Postal Code to 5-digit string to preserve leading zero
+1460,CA-2014-155271,FUR-FU-10001473,modified,Postal Code,6457,06457,zero-padded Postal Code to 5-digit string to preserve leading zero
+1462,US-2016-128902,FUR-TA-10001095,modified,Postal Code,8360,08360,zero-padded Postal Code to 5-digit string to preserve leading zero
+1536,CA-2016-112389,OFF-ST-10000419,modified,Postal Code,8302,08302,zero-padded Postal Code to 5-digit string to preserve leading zero
+1537,CA-2016-112389,OFF-AP-10001626,modified,Postal Code,8302,08302,zero-padded Postal Code to 5-digit string to preserve leading zero
+1538,CA-2017-121888,TEC-PH-10000439,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+1539,CA-2017-121888,OFF-AR-10003478,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+1540,CA-2017-121888,FUR-BO-10002545,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+1541,CA-2017-121888,OFF-BI-10001765,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+1695,CA-2015-156335,TEC-AC-10002006,modified,Postal Code,7002,07002,zero-padded Postal Code to 5-digit string to preserve leading zero
+1696,CA-2015-156335,OFF-BI-10003314,modified,Postal Code,7002,07002,zero-padded Postal Code to 5-digit string to preserve leading zero
+1697,CA-2015-156335,TEC-PH-10002726,modified,Postal Code,7002,07002,zero-padded Postal Code to 5-digit string to preserve leading zero
+1782,CA-2015-111094,OFF-PA-10001609,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+1783,CA-2015-111094,OFF-BI-10001597,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+1836,CA-2014-141278,OFF-AR-10003056,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+1859,CA-2015-121608,OFF-AP-10002311,modified,Postal Code,6010,06010,zero-padded Postal Code to 5-digit string to preserve leading zero
+1860,CA-2015-121608,TEC-PH-10004959,modified,Postal Code,6010,06010,zero-padded Postal Code to 5-digit string to preserve leading zero
+1918,CA-2015-105634,OFF-AR-10001573,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+1967,CA-2017-165841,TEC-PH-10002103,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+1968,CA-2017-165841,OFF-SU-10000898,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+1969,CA-2017-165841,OFF-PA-10001144,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+2021,CA-2016-168354,OFF-ST-10001490,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+2022,CA-2016-168354,OFF-PA-10002377,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+2023,CA-2016-168354,OFF-BI-10004826,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+2024,CA-2016-168354,FUR-CH-10004675,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+2029,CA-2015-117961,OFF-BI-10000343,modified,Postal Code,1453,01453,zero-padded Postal Code to 5-digit string to preserve leading zero
+2030,CA-2015-117961,OFF-ST-10001172,modified,Postal Code,1453,01453,zero-padded Postal Code to 5-digit string to preserve leading zero
+2031,CA-2015-117961,OFF-BI-10003707,modified,Postal Code,1453,01453,zero-padded Postal Code to 5-digit string to preserve leading zero
+2032,CA-2015-117961,OFF-PA-10001274,modified,Postal Code,1453,01453,zero-padded Postal Code to 5-digit string to preserve leading zero
+2046,CA-2016-131835,OFF-AP-10004487,modified,Postal Code,8861,08861,zero-padded Postal Code to 5-digit string to preserve leading zero
+2047,CA-2016-131835,TEC-PH-10001760,modified,Postal Code,8861,08861,zero-padded Postal Code to 5-digit string to preserve leading zero
+2048,CA-2016-131835,OFF-PA-10004071,modified,Postal Code,8861,08861,zero-padded Postal Code to 5-digit string to preserve leading zero
+2130,US-2014-114188,OFF-AP-10000124,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+2131,US-2014-114188,OFF-AR-10004511,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+2132,US-2014-114188,FUR-FU-10000076,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+2153,CA-2015-123505,OFF-PA-10002586,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+2210,CA-2014-125556,TEC-PH-10001079,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+2211,CA-2014-125556,OFF-BI-10003460,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+2235,CA-2017-104066,TEC-AC-10001013,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+2256,CA-2016-164091,TEC-PH-10001944,modified,Postal Code,4401,04401,zero-padded Postal Code to 5-digit string to preserve leading zero
+2257,CA-2016-164091,FUR-FU-10004952,modified,Postal Code,4401,04401,zero-padded Postal Code to 5-digit string to preserve leading zero
+2283,CA-2016-132143,OFF-PA-10002713,modified,Postal Code,6457,06457,zero-padded Postal Code to 5-digit string to preserve leading zero
+2295,CA-2017-127929,FUR-FU-10003708,modified,Postal Code,6457,06457,zero-padded Postal Code to 5-digit string to preserve leading zero
+2336,CA-2017-152695,OFF-EN-10004030,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+2337,CA-2017-152695,OFF-AP-10000026,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+2342,US-2014-143231,FUR-FU-10002501,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+2343,US-2014-143231,TEC-AC-10000358,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+2371,CA-2017-155152,TEC-AC-10004353,modified,Postal Code,2886,02886,zero-padded Postal Code to 5-digit string to preserve leading zero
+2394,CA-2016-128111,OFF-AR-10000588,modified,Postal Code,2148,02148,zero-padded Postal Code to 5-digit string to preserve leading zero
+2416,CA-2015-146087,FUR-BO-10002824,modified,Postal Code,1040,01040,zero-padded Postal Code to 5-digit string to preserve leading zero
+2441,CA-2016-146934,TEC-PH-10004614,modified,Postal Code,7055,07055,zero-padded Postal Code to 5-digit string to preserve leading zero
+2442,CA-2016-146934,FUR-TA-10003748,modified,Postal Code,7055,07055,zero-padded Postal Code to 5-digit string to preserve leading zero
+2443,CA-2016-146934,OFF-AP-10003217,modified,Postal Code,7055,07055,zero-padded Postal Code to 5-digit string to preserve leading zero
+2444,CA-2016-146934,TEC-AC-10002399,modified,Postal Code,7055,07055,zero-padded Postal Code to 5-digit string to preserve leading zero
+2445,CA-2016-146934,OFF-EN-10002973,modified,Postal Code,7055,07055,zero-padded Postal Code to 5-digit string to preserve leading zero
+2446,CA-2016-146934,TEC-PH-10001336,modified,Postal Code,7055,07055,zero-padded Postal Code to 5-digit string to preserve leading zero
+2460,CA-2017-138548,OFF-AP-10002578,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+2518,CA-2017-123134,FUR-FU-10003975,modified,Postal Code,7090,07090,zero-padded Postal Code to 5-digit string to preserve leading zero
+2544,US-2016-114174,FUR-BO-10003450,modified,Postal Code,2148,02148,zero-padded Postal Code to 5-digit string to preserve leading zero
+2545,US-2016-114174,OFF-LA-10000248,modified,Postal Code,2148,02148,zero-padded Postal Code to 5-digit string to preserve leading zero
+2671,CA-2014-126403,OFF-PA-10001144,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+2672,CA-2014-126403,FUR-CH-10003761,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+2673,CA-2014-126403,OFF-PA-10004665,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+2674,CA-2014-126403,OFF-ST-10000078,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+2733,CA-2014-107594,TEC-PH-10002923,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+2734,CA-2014-107594,OFF-AR-10000716,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+2747,CA-2014-155887,FUR-TA-10002228,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+2816,CA-2015-104626,OFF-BI-10001510,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+2817,CA-2015-104626,FUR-CH-10003817,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+2818,CA-2015-104626,FUR-FU-10000308,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+2819,CA-2015-104626,OFF-ST-10003208,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+2846,CA-2017-138163,OFF-AR-10001958,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+2855,CA-2017-137344,OFF-ST-10000344,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+2878,CA-2016-152072,OFF-EN-10003040,modified,Postal Code,7090,07090,zero-padded Postal Code to 5-digit string to preserve leading zero
+2879,CA-2016-152072,OFF-AR-10001573,modified,Postal Code,7090,07090,zero-padded Postal Code to 5-digit string to preserve leading zero
+2880,CA-2016-152072,TEC-AC-10000844,modified,Postal Code,7090,07090,zero-padded Postal Code to 5-digit string to preserve leading zero
+2881,CA-2016-102932,OFF-BI-10000756,modified,Postal Code,7050,07050,zero-padded Postal Code to 5-digit string to preserve leading zero
+2882,CA-2016-102932,OFF-SU-10000381,modified,Postal Code,7050,07050,zero-padded Postal Code to 5-digit string to preserve leading zero
+3102,CA-2017-119578,OFF-SU-10003505,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+3103,CA-2017-119578,FUR-BO-10003660,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+3188,CA-2017-159352,TEC-PH-10004700,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+3220,US-2015-137008,OFF-PA-10001295,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+3221,US-2015-137008,OFF-EN-10002500,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+3222,US-2015-137008,TEC-AC-10000892,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+3236,CA-2016-140746,FUR-TA-10002903,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+3342,CA-2016-145982,OFF-PA-10000675,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3343,CA-2016-145982,FUR-TA-10001307,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3344,CA-2016-145982,TEC-PH-10000011,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3345,CA-2016-145982,OFF-PA-10002666,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3346,CA-2016-145982,OFF-FA-10000735,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3347,CA-2016-145982,OFF-BI-10000174,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3354,US-2014-150434,TEC-PH-10000895,modified,Postal Code,6010,06010,zero-padded Postal Code to 5-digit string to preserve leading zero
+3355,US-2014-150434,FUR-TA-10004152,modified,Postal Code,6010,06010,zero-padded Postal Code to 5-digit string to preserve leading zero
+3356,US-2014-150434,OFF-BI-10003694,modified,Postal Code,6010,06010,zero-padded Postal Code to 5-digit string to preserve leading zero
+3357,US-2014-150434,OFF-BI-10002160,modified,Postal Code,6010,06010,zero-padded Postal Code to 5-digit string to preserve leading zero
+3363,CA-2015-139962,OFF-PA-10004451,modified,Postal Code,2151,02151,zero-padded Postal Code to 5-digit string to preserve leading zero
+3364,CA-2015-139962,OFF-BI-10004738,modified,Postal Code,2151,02151,zero-padded Postal Code to 5-digit string to preserve leading zero
+3463,CA-2015-152611,OFF-AR-10003903,modified,Postal Code,8861,08861,zero-padded Postal Code to 5-digit string to preserve leading zero
+3466,US-2015-147242,OFF-AP-10003842,modified,Postal Code,2151,02151,zero-padded Postal Code to 5-digit string to preserve leading zero
+3467,US-2015-147242,FUR-BO-10004695,modified,Postal Code,2151,02151,zero-padded Postal Code to 5-digit string to preserve leading zero
+3468,US-2015-147242,OFF-PA-10003039,modified,Postal Code,2151,02151,zero-padded Postal Code to 5-digit string to preserve leading zero
+3663,US-2017-129777,TEC-AC-10003590,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3664,US-2017-129777,OFF-PA-10001970,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3762,CA-2017-104577,OFF-PA-10000659,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+3852,CA-2015-127593,FUR-FU-10004006,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3954,CA-2017-152961,OFF-PA-10004675,modified,Postal Code,2169,02169,zero-padded Postal Code to 5-digit string to preserve leading zero
+3987,CA-2017-112333,OFF-ST-10001780,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+3988,CA-2017-112333,OFF-AP-10001962,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+3990,CA-2014-122588,FUR-FU-10001095,modified,Postal Code,2895,02895,zero-padded Postal Code to 5-digit string to preserve leading zero
+4163,CA-2015-163587,OFF-LA-10004484,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+4164,CA-2015-163587,OFF-BI-10003091,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+4185,CA-2016-143749,FUR-BO-10002853,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+4204,CA-2014-145387,OFF-AR-10001683,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+4205,CA-2014-145387,OFF-PA-10002195,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+4206,CA-2014-145387,FUR-FU-10002364,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+4207,CA-2014-145387,OFF-BI-10004001,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+4208,CA-2014-145387,FUR-FU-10000023,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+4209,CA-2014-145387,FUR-CH-10002320,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+4210,CA-2014-145387,FUR-TA-10003238,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+4249,CA-2016-157336,OFF-BI-10004236,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+4250,CA-2016-157336,FUR-CH-10004997,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+4261,CA-2017-164819,OFF-LA-10001045,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+4278,US-2016-107440,TEC-MA-10001047,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+4279,US-2016-107440,FUR-FU-10000550,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+4280,US-2016-107440,OFF-BI-10002432,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+4327,CA-2016-153346,OFF-AR-10000315,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+4328,CA-2016-153346,OFF-PA-10000007,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+4361,CA-2016-127642,OFF-PA-10000565,modified,Postal Code,2886,02886,zero-padded Postal Code to 5-digit string to preserve leading zero
+4415,CA-2017-132339,OFF-BI-10003925,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+4430,CA-2017-147725,OFF-AR-10001725,modified,Postal Code,7050,07050,zero-padded Postal Code to 5-digit string to preserve leading zero
+4540,CA-2015-104129,TEC-PH-10003800,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+4541,CA-2015-104129,FUR-TA-10004152,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+4551,US-2017-107636,OFF-LA-10003388,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+4618,CA-2015-117800,TEC-PH-10002415,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+4619,CA-2015-117800,FUR-CH-10000785,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+4653,CA-2017-132647,OFF-PA-10001838,modified,Postal Code,8861,08861,zero-padded Postal Code to 5-digit string to preserve leading zero
+4654,CA-2017-132647,OFF-ST-10003123,modified,Postal Code,8861,08861,zero-padded Postal Code to 5-digit string to preserve leading zero
+4705,CA-2016-158435,OFF-SU-10000381,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+4706,CA-2016-158435,OFF-LA-10002475,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+4707,CA-2016-158435,FUR-FU-10003975,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+4736,CA-2015-155054,OFF-BI-10004970,modified,Postal Code,4240,04240,zero-padded Postal Code to 5-digit string to preserve leading zero
+4737,CA-2015-155054,OFF-BI-10002824,modified,Postal Code,4240,04240,zero-padded Postal Code to 5-digit string to preserve leading zero
+4738,CA-2015-155054,TEC-AC-10003657,modified,Postal Code,4240,04240,zero-padded Postal Code to 5-digit string to preserve leading zero
+4820,CA-2017-117436,OFF-BI-10004040,modified,Postal Code,6360,06360,zero-padded Postal Code to 5-digit string to preserve leading zero
+4844,US-2016-139388,OFF-FA-10004968,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+4861,CA-2016-101546,OFF-BI-10001359,modified,Postal Code,7960,07960,zero-padded Postal Code to 5-digit string to preserve leading zero
+4906,US-2014-146353,OFF-BI-10003476,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+4907,US-2014-146353,OFF-ST-10001469,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+4926,CA-2017-126438,OFF-AR-10003338,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+4928,CA-2017-143245,OFF-PA-10001972,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+4929,CA-2017-143245,FUR-CH-10000155,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+4967,CA-2015-122406,TEC-PH-10001527,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+4968,CA-2015-122406,OFF-PA-10001307,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+4969,CA-2015-122406,TEC-AC-10004571,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+4970,CA-2015-122406,FUR-CH-10001973,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+5033,CA-2016-155166,FUR-CH-10003968,modified,Postal Code,8360,08360,zero-padded Postal Code to 5-digit string to preserve leading zero
+5034,CA-2016-155166,OFF-AP-10002765,modified,Postal Code,8360,08360,zero-padded Postal Code to 5-digit string to preserve leading zero
+5085,CA-2016-108350,OFF-PA-10003656,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+5093,CA-2015-119102,OFF-ST-10004507,modified,Postal Code,2895,02895,zero-padded Postal Code to 5-digit string to preserve leading zero
+5182,CA-2017-108749,OFF-PA-10003797,modified,Postal Code,2895,02895,zero-padded Postal Code to 5-digit string to preserve leading zero
+5183,CA-2017-108749,OFF-BI-10003707,modified,Postal Code,2895,02895,zero-padded Postal Code to 5-digit string to preserve leading zero
+5275,CA-2015-162887,FUR-CH-10000595,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+5327,CA-2015-152681,OFF-AR-10003183,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+5425,US-2017-120649,OFF-AR-10001545,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+5546,CA-2017-102967,OFF-ST-10001590,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+5592,CA-2014-164742,FUR-CH-10002880,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+5593,CA-2014-164742,OFF-BI-10004738,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+5595,CA-2017-160325,TEC-PH-10000984,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+5596,CA-2017-160325,TEC-PH-10001944,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+5597,CA-2015-159779,OFF-BI-10002735,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+5642,CA-2017-106355,OFF-AR-10000246,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+5646,CA-2017-127117,FUR-FU-10004018,modified,Postal Code,7960,07960,zero-padded Postal Code to 5-digit string to preserve leading zero
+5706,CA-2014-155593,OFF-SU-10002522,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+5733,CA-2017-143574,FUR-BO-10002598,modified,Postal Code,6460,06460,zero-padded Postal Code to 5-digit string to preserve leading zero
+5734,CA-2017-143574,OFF-SU-10002537,modified,Postal Code,6460,06460,zero-padded Postal Code to 5-digit string to preserve leading zero
+5735,CA-2017-143574,FUR-FU-10003976,modified,Postal Code,6460,06460,zero-padded Postal Code to 5-digit string to preserve leading zero
+5769,CA-2015-154900,OFF-LA-10001641,modified,Postal Code,1453,01453,zero-padded Postal Code to 5-digit string to preserve leading zero
+5770,CA-2015-154900,OFF-PA-10002377,modified,Postal Code,1453,01453,zero-padded Postal Code to 5-digit string to preserve leading zero
+5865,US-2014-117968,OFF-AP-10002765,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+5866,US-2014-117968,OFF-AR-10004165,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+5867,US-2014-117968,FUR-CH-10002335,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+5877,CA-2014-152443,OFF-BI-10001071,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+5878,CA-2014-152443,OFF-PA-10003022,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+5879,CA-2014-152443,OFF-AP-10001293,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+5888,CA-2017-151596,OFF-ST-10001837,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+5902,CA-2016-159639,FUR-FU-10001889,modified,Postal Code,7090,07090,zero-padded Postal Code to 5-digit string to preserve leading zero
+6007,CA-2017-129581,TEC-PH-10001527,modified,Postal Code,2740,02740,zero-padded Postal Code to 5-digit string to preserve leading zero
+6024,US-2017-128832,TEC-AC-10004855,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+6032,CA-2016-101168,FUR-FU-10003142,modified,Postal Code,3060,03060,zero-padded Postal Code to 5-digit string to preserve leading zero
+6141,CA-2017-121083,OFF-PA-10001497,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+6142,CA-2017-121083,OFF-ST-10002554,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+6143,CA-2017-121083,TEC-PH-10001336,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+6144,CA-2017-121083,OFF-AR-10002987,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+6242,CA-2017-141572,FUR-FU-10001185,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+6268,CA-2015-115392,TEC-PH-10002496,modified,Postal Code,2138,02138,zero-padded Postal Code to 5-digit string to preserve leading zero
+6269,CA-2015-115392,OFF-BI-10000829,modified,Postal Code,2138,02138,zero-padded Postal Code to 5-digit string to preserve leading zero
+6296,CA-2014-141313,OFF-AP-10002651,modified,Postal Code,1915,01915,zero-padded Postal Code to 5-digit string to preserve leading zero
+6297,CA-2014-141313,OFF-ST-10000689,modified,Postal Code,1915,01915,zero-padded Postal Code to 5-digit string to preserve leading zero
+6298,CA-2014-141313,OFF-PA-10003302,modified,Postal Code,1915,01915,zero-padded Postal Code to 5-digit string to preserve leading zero
+6313,CA-2017-120019,OFF-ST-10001932,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+6314,CA-2017-120019,TEC-PH-10000923,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+6379,CA-2017-150623,TEC-AC-10004571,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+6380,CA-2017-150623,OFF-ST-10003692,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+6399,CA-2017-151981,TEC-PH-10003601,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+6400,CA-2017-151981,OFF-LA-10002195,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+6401,CA-2017-151981,OFF-AR-10000380,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+6425,CA-2017-115777,OFF-PA-10000552,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+6450,CA-2015-156510,OFF-BI-10000822,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+6451,CA-2015-156510,OFF-PA-10002222,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+6452,CA-2015-156510,OFF-AR-10004930,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+6468,CA-2016-163804,OFF-ST-10000142,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+6469,CA-2016-163804,TEC-PH-10000441,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+6470,CA-2016-163804,FUR-FU-10004864,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+6528,CA-2016-157791,TEC-CO-10002095,modified,Postal Code,2886,02886,zero-padded Postal Code to 5-digit string to preserve leading zero
+6563,CA-2014-166086,OFF-BI-10001078,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+6564,CA-2014-166086,FUR-TA-10003469,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+6565,CA-2014-166086,OFF-AR-10002578,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+6566,CA-2014-166086,FUR-CH-10004675,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+6574,CA-2016-160535,OFF-ST-10000689,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+6575,CA-2016-160535,TEC-MA-10004255,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+6661,CA-2015-129322,OFF-AR-10004587,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+6662,CA-2015-129322,OFF-AP-10004336,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+6663,CA-2015-129322,OFF-BI-10001718,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+6667,CA-2017-122175,FUR-FU-10000719,modified,Postal Code,8360,08360,zero-padded Postal Code to 5-digit string to preserve leading zero
+6668,CA-2017-122175,OFF-LA-10002271,modified,Postal Code,8360,08360,zero-padded Postal Code to 5-digit string to preserve leading zero
+6669,CA-2017-122175,OFF-SU-10004661,modified,Postal Code,8360,08360,zero-padded Postal Code to 5-digit string to preserve leading zero
+6670,CA-2017-122175,TEC-AC-10004859,modified,Postal Code,8360,08360,zero-padded Postal Code to 5-digit string to preserve leading zero
+6680,CA-2017-145037,OFF-ST-10000918,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+6681,CA-2017-145037,OFF-PA-10000157,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+6682,CA-2017-145037,OFF-PA-10002499,modified,Postal Code,6450,06450,zero-padded Postal Code to 5-digit string to preserve leading zero
+6724,US-2017-166394,OFF-FA-10001843,modified,Postal Code,3060,03060,zero-padded Postal Code to 5-digit string to preserve leading zero
+6744,CA-2015-156923,OFF-PA-10002751,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+6751,CA-2016-154767,FUR-CH-10003535,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+6752,CA-2016-154767,OFF-AP-10000595,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+6753,CA-2016-154767,OFF-PA-10003039,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+6754,CA-2016-154767,OFF-BI-10002003,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+6755,CA-2016-154767,OFF-AP-10002311,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+6756,CA-2017-124205,FUR-FU-10002445,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+6757,CA-2017-124205,FUR-CH-10003606,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+6758,CA-2017-124205,TEC-PH-10002115,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+6759,CA-2017-124205,OFF-ST-10000934,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+6769,CA-2014-109302,OFF-BI-10002854,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+6793,CA-2014-141005,OFF-BI-10001989,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+6838,CA-2015-116260,OFF-AR-10003732,modified,Postal Code,8360,08360,zero-padded Postal Code to 5-digit string to preserve leading zero
+7157,CA-2017-126718,OFF-LA-10004055,modified,Postal Code,7050,07050,zero-padded Postal Code to 5-digit string to preserve leading zero
+7166,CA-2016-158610,OFF-ST-10000604,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7231,CA-2017-153843,OFF-BI-10002353,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+7232,CA-2017-153843,OFF-AP-10001564,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+7233,CA-2017-153843,OFF-PA-10003673,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+7487,US-2015-134558,OFF-PA-10001184,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+7488,US-2015-134558,TEC-AC-10004145,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+7489,US-2015-134558,FUR-TA-10003473,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+7505,CA-2016-158043,OFF-EN-10003134,modified,Postal Code,8401,08401,zero-padded Postal Code to 5-digit string to preserve leading zero
+7580,CA-2015-123113,OFF-AP-10000275,modified,Postal Code,7960,07960,zero-padded Postal Code to 5-digit string to preserve leading zero
+7581,CA-2015-123113,OFF-AR-10004999,modified,Postal Code,7960,07960,zero-padded Postal Code to 5-digit string to preserve leading zero
+7604,CA-2016-152520,OFF-PA-10000289,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7666,US-2016-140158,OFF-BI-10000977,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7667,US-2016-140158,TEC-CO-10001449,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7668,US-2016-140158,OFF-ST-10000136,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7669,CA-2015-130974,OFF-PA-10000743,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+7670,CA-2015-130974,OFF-PA-10001019,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+7671,CA-2015-130974,TEC-AC-10003095,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+7672,CA-2015-130974,FUR-BO-10002916,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+7673,CA-2015-130974,FUR-FU-10002506,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+7674,CA-2015-130974,OFF-PA-10003823,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+7675,CA-2015-130974,FUR-TA-10004619,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+7678,CA-2014-133592,OFF-PA-10003228,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7679,CA-2014-133592,OFF-PA-10002586,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7680,CA-2014-133592,TEC-AC-10002049,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7681,CA-2014-133592,FUR-BO-10000362,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7682,CA-2014-133592,FUR-CH-10004218,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+7698,CA-2017-151799,TEC-CO-10002313,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+7699,CA-2017-151799,OFF-ST-10002790,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+7700,CA-2017-151799,OFF-SU-10001664,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+7701,CA-2017-151799,OFF-FA-10001332,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+7702,CA-2017-151799,FUR-TA-10003473,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+7744,CA-2016-133613,OFF-BI-10002003,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+7745,CA-2016-133613,TEC-PH-10004539,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+7746,CA-2016-133613,OFF-AR-10003829,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+7797,US-2015-145121,OFF-BI-10001078,modified,Postal Code,6457,06457,zero-padded Postal Code to 5-digit string to preserve leading zero
+7821,CA-2017-152436,OFF-ST-10000036,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+7920,CA-2017-139822,OFF-ST-10000943,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+7921,CA-2017-139822,TEC-AC-10001090,modified,Postal Code,6708,06708,zero-padded Postal Code to 5-digit string to preserve leading zero
+7954,CA-2014-138359,OFF-ST-10000636,modified,Postal Code,2151,02151,zero-padded Postal Code to 5-digit string to preserve leading zero
+7955,CA-2014-138359,OFF-BI-10000145,modified,Postal Code,2151,02151,zero-padded Postal Code to 5-digit string to preserve leading zero
+7982,CA-2014-113383,OFF-AP-10004532,modified,Postal Code,7011,07011,zero-padded Postal Code to 5-digit string to preserve leading zero
+7983,CA-2014-113383,FUR-FU-10001986,modified,Postal Code,7011,07011,zero-padded Postal Code to 5-digit string to preserve leading zero
+8004,CA-2014-143210,TEC-PH-10004434,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+8005,CA-2014-143210,FUR-FU-10003878,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+8006,CA-2014-143210,FUR-FU-10002268,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+8037,CA-2015-153738,OFF-BI-10001308,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+8043,US-2017-133081,TEC-AC-10001772,modified,Postal Code,2138,02138,zero-padded Postal Code to 5-digit string to preserve leading zero
+8044,US-2017-133081,FUR-FU-10001379,modified,Postal Code,2138,02138,zero-padded Postal Code to 5-digit string to preserve leading zero
+8155,US-2017-143770,TEC-AC-10002842,modified,Postal Code,6457,06457,zero-padded Postal Code to 5-digit string to preserve leading zero
+8156,US-2017-143770,OFF-PA-10001125,modified,Postal Code,6457,06457,zero-padded Postal Code to 5-digit string to preserve leading zero
+8160,CA-2016-120803,TEC-AC-10004469,modified,Postal Code,6460,06460,zero-padded Postal Code to 5-digit string to preserve leading zero
+8161,CA-2016-134138,FUR-CH-10001545,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+8226,CA-2017-104136,OFF-PA-10004243,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+8227,CA-2017-104136,OFF-PA-10001033,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+8329,CA-2017-118577,OFF-PA-10001357,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+8330,CA-2017-118577,OFF-PA-10004888,modified,Postal Code,7109,07109,zero-padded Postal Code to 5-digit string to preserve leading zero
+8332,CA-2016-153269,OFF-ST-10004634,modified,Postal Code,1810,01810,zero-padded Postal Code to 5-digit string to preserve leading zero
+8333,CA-2016-153269,FUR-CH-10002647,modified,Postal Code,1810,01810,zero-padded Postal Code to 5-digit string to preserve leading zero
+8334,CA-2016-153269,OFF-PA-10001801,modified,Postal Code,1810,01810,zero-padded Postal Code to 5-digit string to preserve leading zero
+8335,CA-2016-153269,OFF-BI-10004632,modified,Postal Code,1810,01810,zero-padded Postal Code to 5-digit string to preserve leading zero
+8347,US-2015-115238,FUR-FU-10002960,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+8348,US-2015-115238,FUR-FU-10002445,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+8349,US-2015-115238,TEC-PH-10001300,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+8350,US-2015-115238,FUR-FU-10001025,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+8351,US-2015-115238,OFF-PA-10002689,modified,Postal Code,1841,01841,zero-padded Postal Code to 5-digit string to preserve leading zero
+8384,CA-2016-145135,TEC-AC-10003447,modified,Postal Code,6484,06484,zero-padded Postal Code to 5-digit string to preserve leading zero
+8385,CA-2016-145135,OFF-PA-10004285,modified,Postal Code,6484,06484,zero-padded Postal Code to 5-digit string to preserve leading zero
+8387,CA-2015-149601,OFF-ST-10001558,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+8388,CA-2015-149601,OFF-ST-10001328,modified,Postal Code,6040,06040,zero-padded Postal Code to 5-digit string to preserve leading zero
+8389,CA-2014-139423,OFF-AP-10004708,modified,Postal Code,7050,07050,zero-padded Postal Code to 5-digit string to preserve leading zero
+8392,CA-2017-110625,FUR-FU-10001473,modified,Postal Code,6810,06810,zero-padded Postal Code to 5-digit string to preserve leading zero
+8393,CA-2016-142594,TEC-PH-10000193,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+8394,CA-2016-142594,FUR-FU-10002045,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+8395,CA-2016-142594,OFF-AP-10002945,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+8396,CA-2016-142594,FUR-TA-10001095,modified,Postal Code,2038,02038,zero-padded Postal Code to 5-digit string to preserve leading zero
+8422,CA-2017-150091,TEC-AC-10002167,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+8423,CA-2017-150091,OFF-FA-10000621,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+8424,CA-2017-150091,FUR-FU-10004053,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+8425,CA-2017-150091,FUR-BO-10003404,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+8446,CA-2017-125451,FUR-TA-10001039,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+8447,CA-2017-125451,FUR-FU-10004963,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+8448,CA-2017-125451,FUR-FU-10000277,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+8449,CA-2017-125451,FUR-TA-10004915,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+8450,CA-2017-125451,OFF-PA-10003724,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+8451,CA-2017-125451,OFF-AP-10002906,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+8461,CA-2014-146500,OFF-BI-10002432,modified,Postal Code,6010,06010,zero-padded Postal Code to 5-digit string to preserve leading zero
+8462,CA-2014-146500,OFF-ST-10000563,modified,Postal Code,6010,06010,zero-padded Postal Code to 5-digit string to preserve leading zero
+8467,CA-2015-101000,OFF-AP-10000179,modified,Postal Code,6360,06360,zero-padded Postal Code to 5-digit string to preserve leading zero
+8519,CA-2017-118003,FUR-FU-10002506,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+8520,CA-2017-118003,FUR-CH-10003817,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+8521,CA-2017-118003,FUR-CH-10004860,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+8577,CA-2017-106747,FUR-FU-10004188,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+8607,CA-2017-162936,TEC-AC-10003614,modified,Postal Code,2740,02740,zero-padded Postal Code to 5-digit string to preserve leading zero
+8745,CA-2015-162376,OFF-AR-10003056,modified,Postal Code,2138,02138,zero-padded Postal Code to 5-digit string to preserve leading zero
+8746,CA-2015-162376,OFF-PA-10000300,modified,Postal Code,2138,02138,zero-padded Postal Code to 5-digit string to preserve leading zero
+8799,US-2016-150140,TEC-PH-10002555,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+8861,CA-2015-125934,OFF-LA-10000414,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+8862,CA-2015-125934,FUR-FU-10002107,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+8863,CA-2015-125934,OFF-BI-10004593,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+8864,CA-2015-125934,OFF-AP-10003860,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+8865,CA-2015-125934,OFF-PA-10000556,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+8878,CA-2017-126928,TEC-MA-10004626,modified,Postal Code,7960,07960,zero-padded Postal Code to 5-digit string to preserve leading zero
+8879,CA-2017-126928,OFF-ST-10000615,modified,Postal Code,7960,07960,zero-padded Postal Code to 5-digit string to preserve leading zero
+8910,CA-2017-160661,OFF-LA-10002475,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+8947,CA-2017-148355,OFF-PA-10001972,modified,Postal Code,2740,02740,zero-padded Postal Code to 5-digit string to preserve leading zero
+8948,CA-2017-148355,OFF-BI-10000201,modified,Postal Code,2740,02740,zero-padded Postal Code to 5-digit string to preserve leading zero
+8979,CA-2014-119529,OFF-BI-10000546,modified,Postal Code,7050,07050,zero-padded Postal Code to 5-digit string to preserve leading zero
+9028,US-2016-152415,FUR-FU-10002597,modified,Postal Code,1752,01752,zero-padded Postal Code to 5-digit string to preserve leading zero
+9029,US-2016-152415,FUR-FU-10004864,modified,Postal Code,1752,01752,zero-padded Postal Code to 5-digit string to preserve leading zero
+9147,US-2016-165505,TEC-AC-10002926,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+9148,US-2016-165505,OFF-AR-10003477,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+9149,US-2016-165505,OFF-ST-10001526,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+9157,CA-2014-134215,OFF-AP-10001271,modified,Postal Code,4401,04401,zero-padded Postal Code to 5-digit string to preserve leading zero
+9158,CA-2014-134215,OFF-PA-10004353,modified,Postal Code,4401,04401,zero-padded Postal Code to 5-digit string to preserve leading zero
+9159,CA-2014-134215,TEC-AC-10002473,modified,Postal Code,4401,04401,zero-padded Postal Code to 5-digit string to preserve leading zero
+9201,CA-2016-152688,FUR-BO-10001337,modified,Postal Code,8861,08861,zero-padded Postal Code to 5-digit string to preserve leading zero
+9202,CA-2016-152688,OFF-BI-10004584,modified,Postal Code,8861,08861,zero-padded Postal Code to 5-digit string to preserve leading zero
+9206,CA-2016-146423,OFF-AR-10004817,modified,Postal Code,6460,06460,zero-padded Postal Code to 5-digit string to preserve leading zero
+9207,CA-2016-146423,OFF-PA-10003797,modified,Postal Code,6460,06460,zero-padded Postal Code to 5-digit string to preserve leading zero
+9369,CA-2016-154998,OFF-PA-10004243,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+9377,CA-2017-108756,TEC-AC-10003237,modified,Postal Code,7017,07017,zero-padded Postal Code to 5-digit string to preserve leading zero
+9387,US-2017-127292,OFF-PA-10000157,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+9388,US-2017-127292,OFF-PA-10001970,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+9389,US-2017-127292,OFF-AP-10000828,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+9390,US-2017-127292,OFF-EN-10001509,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+9488,US-2017-125213,OFF-FA-10001561,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+9539,US-2017-169488,OFF-PA-10002659,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+9540,US-2017-169488,OFF-PA-10000157,modified,Postal Code,2908,02908,zero-padded Postal Code to 5-digit string to preserve leading zero
+9557,CA-2015-156853,OFF-PA-10003656,modified,Postal Code,3301,03301,zero-padded Postal Code to 5-digit string to preserve leading zero
+9634,CA-2014-151330,TEC-AC-10000865,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+9635,CA-2014-151330,OFF-ST-10000615,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+9636,CA-2014-151330,FUR-CH-10000749,modified,Postal Code,2149,02149,zero-padded Postal Code to 5-digit string to preserve leading zero
+9693,CA-2015-107902,OFF-ST-10001837,modified,Postal Code,6824,06824,zero-padded Postal Code to 5-digit string to preserve leading zero
+9727,CA-2017-167395,OFF-AP-10001293,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+9728,CA-2017-167395,TEC-PH-10004977,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+9729,CA-2017-167395,OFF-SU-10001935,modified,Postal Code,1852,01852,zero-padded Postal Code to 5-digit string to preserve leading zero
+9742,CA-2015-117086,FUR-BO-10004834,modified,Postal Code,5408,05408,zero-padded Postal Code to 5-digit string to preserve leading zero
+9750,CA-2016-158358,TEC-AC-10002567,modified,Postal Code,3820,03820,zero-padded Postal Code to 5-digit string to preserve leading zero
+9766,CA-2017-101959,OFF-BI-10001757,modified,Postal Code,6457,06457,zero-padded Postal Code to 5-digit string to preserve leading zero
+9767,CA-2017-101959,OFF-PA-10002137,modified,Postal Code,6457,06457,zero-padded Postal Code to 5-digit string to preserve leading zero
+9783,CA-2015-149748,OFF-PA-10002120,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+9784,CA-2015-149748,OFF-ST-10004340,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+9785,CA-2015-149748,FUR-FU-10001847,modified,Postal Code,7501,07501,zero-padded Postal Code to 5-digit string to preserve leading zero
+9812,CA-2016-117583,OFF-PA-10001246,modified,Postal Code,7017,07017,zero-padded Postal Code to 5-digit string to preserve leading zero
+9813,CA-2016-117583,OFF-AR-10000658,modified,Postal Code,7017,07017,zero-padded Postal Code to 5-digit string to preserve leading zero
+9814,CA-2016-117583,OFF-PA-10000100,modified,Postal Code,7017,07017,zero-padded Postal Code to 5-digit string to preserve leading zero
+9815,CA-2016-117583,OFF-BI-10004233,modified,Postal Code,7017,07017,zero-padded Postal Code to 5-digit string to preserve leading zero
+9890,CA-2017-166499,OFF-AR-10002467,modified,Postal Code,8701,08701,zero-padded Postal Code to 5-digit string to preserve leading zero
+9937,CA-2017-132955,OFF-BI-10002735,modified,Postal Code,2920,02920,zero-padded Postal Code to 5-digit string to preserve leading zero
+9968,CA-2017-153871,OFF-BI-10004209,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+9969,CA-2017-153871,OFF-BI-10004600,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+9970,CA-2017-153871,OFF-AP-10003622,modified,Postal Code,7060,07060,zero-padded Postal Code to 5-digit string to preserve leading zero
+3407,US-2014-150119,FUR-CH-10002965,removed,ALL_BUSINESS_COLUMNS,"Row ID=3407 (Sales=281.372, Qty=2, Profit=-12.0588)",Retained Row ID=3406,exact duplicate transaction across all columns excluding Row ID; retained first occurrence (Row ID 3406)
+351,CA-2016-129714,OFF-PA-10001970,flagged,"Order ID, Product ID","Qty=2, Sales=24.56, Discount=0.0, Profit=11.5432",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+353,CA-2016-129714,OFF-PA-10001970,flagged,"Order ID, Product ID","Qty=4, Sales=49.12, Discount=0.0, Profit=23.0864",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+431,US-2016-123750,TEC-AC-10004659,flagged,"Order ID, Product ID","Qty=7, Sales=408.744, Discount=0.2, Profit=76.6395",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+432,US-2016-123750,TEC-AC-10004659,flagged,"Order ID, Product ID","Qty=5, Sales=291.96, Discount=0.2, Profit=54.7425",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+1301,CA-2016-137043,FUR-FU-10003664,flagged,"Order ID, Product ID","Qty=6, Sales=572.76, Discount=0.0, Profit=166.1004",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+1302,CA-2016-137043,FUR-FU-10003664,flagged,"Order ID, Product ID","Qty=3, Sales=286.38, Discount=0.0, Profit=83.0502",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+3184,CA-2017-152912,OFF-ST-10003208,flagged,"Order ID, Product ID","Qty=9, Sales=1633.14, Discount=0.0, Profit=473.6106",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+3185,CA-2017-152912,OFF-ST-10003208,flagged,"Order ID, Product ID","Qty=3, Sales=544.38, Discount=0.0, Profit=157.8702",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+6499,CA-2015-103135,OFF-BI-10000069,flagged,"Order ID, Product ID","Qty=9, Sales=135.09, Discount=0.0, Profit=62.1414",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+6501,CA-2015-103135,OFF-BI-10000069,flagged,"Order ID, Product ID","Qty=6, Sales=90.06, Discount=0.0, Profit=41.4276",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+7882,CA-2017-118017,TEC-AC-10002006,flagged,"Order ID, Product ID","Qty=6, Sales=76.752, Discount=0.2, Profit=10.5534",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+7883,CA-2017-118017,TEC-AC-10002006,flagged,"Order ID, Product ID","Qty=8, Sales=102.336, Discount=0.2, Profit=14.0712",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+9169,CA-2016-140571,OFF-PA-10001954,flagged,"Order ID, Product ID","Qty=14, Sales=319.76, Discount=0.0, Profit=147.0896",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"
+9170,CA-2016-140571,OFF-PA-10001954,flagged,"Order ID, Product ID","Qty=2, Sales=45.68, Discount=0.0, Profit=21.0128",retained,"repeated (Order ID, Product ID) with distinct transaction values; retained as legitimate split line item"

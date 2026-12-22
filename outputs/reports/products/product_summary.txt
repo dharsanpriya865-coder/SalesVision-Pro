@@ -1,0 +1,37 @@
+SALESVISION PRO - PHASE 8 PRODUCT ANALYSIS SUMMARY
+=================================================================
+Distinct (Product ID, Product Name) pairs: 1,894
+Ambiguous Product IDs (>1 Name)          : 32
+Ambiguous Product Names (>1 ID)          : 16
+Grouping Policy: (Product ID, Product Name, Category, Sub-Category)
+                 Preserves source records without forced SKU merging.
+
+CATEGORY PERFORMANCE
+-----------------------------------------------------------------
+       Category  total_sales  total_profit  profit_margin_pct  sales_share_pct  avg_discount_pct
+     Technology    836154.03     145454.95              17.40            36.40             13.23
+      Furniture    741718.42      18463.33               2.49            32.29             17.39
+Office Supplies    719047.03     122490.80              17.04            31.30             15.73
+
+SUB-CATEGORY PERFORMANCE (TOP 5 & BOTTOM 5 BY PROFIT)
+-----------------------------------------------------------------
+Sub-Category  total_sales  total_profit  profit_margin_pct  avg_discount_pct
+     Copiers    149528.03      55617.82              37.20             16.18
+      Phones    330007.05      44515.73              13.49             15.46
+ Accessories    167380.32      41936.64              25.05              7.85
+       Paper     78479.21      34053.57              43.39              7.49
+     Binders    203412.73      30221.76              14.86             37.23
+...
+Sub-Category  total_sales  total_profit  profit_margin_pct  avg_discount_pct
+      Tables    206965.53     -17725.48              -8.56             26.13
+   Bookcases    114880.00      -3472.56              -3.02             21.11
+    Supplies     46673.54      -1189.10              -2.55              7.68
+   Fasteners      3024.28        949.52              31.40              8.20
+    Machines    189238.63       3384.76               1.79             30.61
+
+KEY PRODUCT HIGHLIGHTS
+-----------------------------------------------------------------
+Top product by sales     : Canon imageCLASS 2200 Advanced Copier [TEC-CO-10004722] ($61,599.82)
+Worst product by profit  : Cubify CubeX 3D Printer Double Head Print [TEC-MA-10000418] (-$8,879.97)
+Loss-making products     : 304 (16.05%)
+High-sales / low-profit  : 163 (Sales >= 75th pct & Margin < 5% or Profit <= 0)

@@ -1,0 +1,11 @@
+city_state,City,State,Region,orders,customers,line_items,total_sales,total_profit,profit_margin_pct,avg_order_value,total_quantity,avg_discount_pct,loss_making_rows
+"Philadelphia, Pennsylvania",Philadelphia,Pennsylvania,East,265,239,537,109077.01,-13837.77,-12.69,411.61,1981,32.68,250
+"Houston, Texas",Houston,Texas,Central,188,172,377,64504.76,-10153.55,-15.74,343.11,1466,37.97,185
+"San Antonio, Texas",San Antonio,Texas,Central,27,27,59,21843.53,-7299.05,-33.42,809.02,247,38.31,33
+"Lancaster, Ohio",Lancaster,Ohio,East,15,15,31,8202.62,-7149.62,-87.16,546.84,121,31.29,13
+"Chicago, Illinois",Chicago,Illinois,Central,171,155,314,48539.54,-6654.57,-13.71,283.86,1132,38.38,155
+"Burlington, North Carolina",Burlington,North Carolina,South,7,7,11,12681.28,-5894.53,-46.48,1811.61,46,30.91,4
+"Louisville, Colorado",Louisville,Colorado,West,12,12,24,5070.42,-3406.21,-67.18,422.53,90,33.75,8
+"Dallas, Texas",Dallas,Texas,Central,80,77,157,20131.93,-2846.53,-14.14,251.65,555,35.86,73
+"Phoenix, Arizona",Phoenix,Arizona,West,29,28,63,11000.26,-2790.88,-25.37,379.32,224,35.4,27
+"Jacksonville, Florida",Jacksonville,Florida,South,38,38,75,39133.33,-2445.66,-6.25,1029.82,248,28.47,26

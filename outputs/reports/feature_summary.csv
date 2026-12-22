@@ -1,0 +1,29 @@
+column,dtype,role,missing_count,unique_count,ml_transform_strategy,leakage_and_notes
+Row ID,int64,identifier,0,9993,dropped_in_ml_pipeline,Excluded to avoid memorization and sparse ID encoding
+Order ID,str,identifier,0,5009,dropped_in_ml_pipeline,Excluded to avoid memorization and sparse ID encoding
+Order Date,datetime64[us],raw_datetime,0,1237,replaced_by_date_features,Decomposed into calendar features
+Ship Date,datetime64[us],raw_datetime,0,1334,replaced_by_date_features,Post-shipment timestamp; excluded from order-time ML
+Ship Mode,str,ml_categorical_feature,0,4,SimpleImputer(most_frequent) + OneHotEncoder,Fit strictly on training split
+Customer ID,str,identifier,0,793,dropped_in_ml_pipeline,Excluded to avoid memorization and sparse ID encoding
+Customer Name,str,identifier,0,793,dropped_in_ml_pipeline,Excluded to avoid memorization and sparse ID encoding
+Segment,str,ml_categorical_feature,0,3,SimpleImputer(most_frequent) + OneHotEncoder,Fit strictly on training split
+Country,str,constant_categorical,0,1,dropped_in_ml_pipeline,Zero variance (single value: United States)
+City,str,high_cardinality_categorical,0,531,analytical_only,High cardinality; omitted from baseline one-hot pipeline
+State,str,high_cardinality_categorical,0,49,analytical_only,High cardinality; omitted from baseline one-hot pipeline
+Postal Code,str,identifier,0,631,dropped_in_ml_pipeline,Excluded to avoid memorization and sparse ID encoding
+Region,str,ml_categorical_feature,0,4,SimpleImputer(most_frequent) + OneHotEncoder,Fit strictly on training split
+Product ID,str,identifier,0,1862,dropped_in_ml_pipeline,Excluded to avoid memorization and sparse ID encoding
+Category,str,ml_categorical_feature,0,3,SimpleImputer(most_frequent) + OneHotEncoder,Fit strictly on training split
+Sub-Category,str,ml_categorical_feature,0,17,SimpleImputer(most_frequent) + OneHotEncoder,Fit strictly on training split
+Product Name,str,identifier,0,1850,dropped_in_ml_pipeline,Excluded to avoid memorization and sparse ID encoding
+Sales,float64,ml_numerical_feature,0,5825,SimpleImputer(median) + StandardScaler,Fit strictly on training split
+Quantity,int64,ml_numerical_feature,0,14,SimpleImputer(median) + StandardScaler,Fit strictly on training split
+Discount,float64,ml_numerical_feature,0,12,SimpleImputer(median) + StandardScaler,Fit strictly on training split
+Profit,float64,target,0,7287,excluded_from_X,Target variable (never included in features)
+Order Year,int64,ml_numerical_feature,0,4,SimpleImputer(median) + StandardScaler,Fit strictly on training split
+Order Month,str,ml_categorical_feature,0,12,SimpleImputer(most_frequent) + OneHotEncoder,Fit strictly on training split
+Month Number,int64,ml_numerical_feature,0,12,SimpleImputer(median) + StandardScaler,Fit strictly on training split
+Quarter,str,ml_categorical_feature,0,4,SimpleImputer(most_frequent) + OneHotEncoder,Fit strictly on training split
+Day,int64,ml_numerical_feature,0,31,SimpleImputer(median) + StandardScaler,Fit strictly on training split
+Day of Week,str,ml_categorical_feature,0,7,SimpleImputer(most_frequent) + OneHotEncoder,Fit strictly on training split
+Shipping Days,int64,post_shipment_feature,0,8,analytical_only,Known only after shipment; excluded from order-time ML

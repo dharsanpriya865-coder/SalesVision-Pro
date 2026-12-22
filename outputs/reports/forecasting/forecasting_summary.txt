@@ -1,0 +1,25 @@
+SALESVISION PRO - CHRONOLOGICAL SALES FORECASTING REPORT
+====================================================================
+Total monthly periods      : 48
+Post-lag train window      : 2015-01 to 2016-12 (24 months)
+Chronological test window  : 2017-01 to 2017-12 (12 months)
+Leakage safeguard          : Strict chronological split (train_end < test_start);
+                             all lag/rolling features use shift(>=1); scalers fit on train only.
+Best model by RMSE         : Random Forest (Lag + Calendar)
+Best RMSE / MAE            : $14,994.15 / $11,990.81
+
+MODEL COMPARISON (ONE-STEP-AHEAD HOLDOUT)
+--------------------------------------------------------------------
+                            model  train_months  test_months  mae_usd  rmse_usd  mean_actual_test_usd  mae_pct_of_mean
+   Random Forest (Lag + Calendar)            24           12 11990.81  14994.15              61101.27            19.62
+          Seasonal Naive (Lag 12)            24           12 15467.89  18985.70              61101.27            25.32
+Ridge Regression (Lag + Calendar)            24           12 16516.78  19588.04              61101.27            27.03
+           3-Month Moving Average            24           12 18787.40  25181.42              61101.27            30.75
+               Naive (Last Month)            24           12 24148.23  28048.46              61101.27            39.52
+
+METHODOLOGY NOTE
+--------------------------------------------------------------------
+- First 12 months (2014) initialize lag_12 history; models train on
+  2015-01..2016-12 (24 observations) and evaluate on 2017-01..2017-12.
+- With only 24 training months, simple seasonal baselines remain competitive
+  against ML models and must always be benchmarked honestly.

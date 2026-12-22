@@ -1,0 +1,11 @@
+metric,value,notes
+total_sales_usd,2296919.49,Sum of Sales across retained line items
+total_profit_usd,286409.08,Sum of Profit across retained line items
+profit_margin_pct,12.4693,Revenue-weighted (Profit / Sales) * 100
+total_unique_orders,5009.0,Distinct Order ID count
+total_line_items,9993.0,Total retained transaction rows
+total_units_sold,37871.0,Sum of Quantity
+total_unique_customers,793.0,Distinct Customer ID count
+average_order_value_usd,458.56,Total Sales / unique Order IDs
+avg_units_per_order,7.56,Units / unique Order IDs
+avg_discount_pct,15.62,Mean line-item discount

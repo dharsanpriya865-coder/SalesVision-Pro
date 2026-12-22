@@ -1,0 +1,31 @@
+SALESVISION PRO - PHASE 9 CUSTOMER ANALYSIS & RFM SUMMARY
+=================================================================
+Total unique customers   : 793
+Repeat customers (>1 ord): 781 (98.49%)
+Avg orders per customer  : 6.32
+Avg customer lifetime rev: $2,896.49
+Top 20% customer rev shr : 48.14%
+Top customer by sales    : Sean Miller [SM-20320] ($25,043.05)
+Customers w/ loss orders : 638
+RFM snapshot date        : 2017-12-31 (max Order Date + 1 day)
+Value tiers              : {'Mid Value': 332, 'Low Value': 272, 'High Value': 189}
+
+RFM METHODOLOGY & LEAKAGE SAFEGUARD
+-----------------------------------------------------------------
+- Scoring: 1-5 quintiles using deterministic rank(method='first')
+  to resolve discrete Frequency ties cleanly.
+- Recency inverted so more recent orders receive score 5.
+- Leakage safeguard: Full-period RFM is descriptive only; do NOT
+  use these retrospective scores as order-time ML predictors.
+
+RFM SEGMENT SUMMARY
+-----------------------------------------------------------------
+             rfm_segment  customer_count  customer_share_pct  total_sales  sales_share_pct  total_profit
+               Champions              92               11.60    478518.79            20.83      61927.09
+         Loyal Customers             151               19.04    391314.90            17.04      42396.06
+         Needs Attention             157               19.80    367804.06            16.01      32697.67
+     Potential Loyalists              84               10.59    351212.81            15.29      49643.87
+At Risk (High Frequency)              74                9.33    282907.90            12.32      45843.86
+    At Risk (High Value)              52                6.56    273619.24            11.91      44522.51
+ Hibernating / Low Value             116               14.63     94827.43             4.13       4028.16
+      Recent / Promising              67                8.45     56714.37             2.47       5349.98
